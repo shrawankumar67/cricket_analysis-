@@ -1,0 +1,19 @@
+main link
+table of matches
+loop on table 
+iteration number 1
+row1 ---> link --> batting|bowling
+    loop on batting|bowling
+        iteration 1
+        data scrap (push in a array) (you scrap whole table data then go for player details link (scrap both table data))
+        write in file 
+
+    loop on batting|bowling
+    iteration 1
+    player column has playler details link
+        redirect on that link
+        data scrap
+        file write with flag `A`
+    iteration 1
+        same process for player two
+        keep track of one thig is player should not duplicate - means you have to keep track of already processed player
