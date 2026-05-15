@@ -1,0 +1,295 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/safyaan-sharif-414970",
+  "scraped_at": "2026-05-11T13:10:49.314821Z",
+  "player_info": {
+    "name": "Safyaan Sharif",
+    "career_span": "INTL CAREER: 2011 - 2026",
+    "full_name": "Safyaan Mohammed Sharif",
+    "born": "May 24, 1991, Huddersfield, Yorkshire",
+    "age": "34y 352d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Medium fast",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Safyaan Sharif Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "92",
+        "Inns": "91",
+        "Balls": "4222",
+        "Runs": "3502",
+        "Wkts": "117",
+        "BBI": "5/33",
+        "BBM": "5/33",
+        "Ave": "29.93",
+        "Econ": "4.97",
+        "SR": "36.0",
+        "4w": "3",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "78",
+        "Inns": "77",
+        "Balls": "1570",
+        "Runs": "2124",
+        "Wkts": "87",
+        "BBI": "4/24",
+        "BBM": "4/24",
+        "Ave": "24.41",
+        "Econ": "8.11",
+        "SR": "18.0",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "9",
+        "Inns": "14",
+        "Balls": "1213",
+        "Runs": "654",
+        "Wkts": "18",
+        "BBI": "4/94",
+        "BBM": "5/88",
+        "Ave": "36.33",
+        "Econ": "3.23",
+        "SR": "67.3",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "123",
+        "Inns": "122",
+        "Balls": "5551",
+        "Runs": "4666",
+        "Wkts": "156",
+        "BBI": "5/33",
+        "BBM": "5/33",
+        "Ave": "29.91",
+        "Econ": "5.04",
+        "SR": "35.5",
+        "4w": "4",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "101",
+        "Inns": "100",
+        "Balls": "2019",
+        "Runs": "2641",
+        "Wkts": "113",
+        "BBI": "4/24",
+        "BBM": "4/24",
+        "Ave": "23.37",
+        "Econ": "7.84",
+        "SR": "17.8",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "92",
+        "Inns": "59",
+        "NO": "27",
+        "Runs": "619",
+        "HS": "40*",
+        "Ave": "19.34",
+        "BF": "818",
+        "SR": "75.67",
+        "100s": "0",
+        "50s": "0",
+        "4s": "40",
+        "6s": "10",
+        "Ct": "22",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "78",
+        "Inns": "35",
+        "NO": "19",
+        "Runs": "193",
+        "HS": "26",
+        "Ave": "12.06",
+        "BF": "187",
+        "SR": "103.20",
+        "100s": "0",
+        "50s": "0",
+        "4s": "10",
+        "6s": "5",
+        "Ct": "17",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "9",
+        "Inns": "12",
+        "NO": "4",
+        "Runs": "229",
+        "HS": "60",
+        "Ave": "28.62",
+        "BF": "465",
+        "SR": "49.24",
+        "100s": "0",
+        "50s": "1",
+        "4s": "29",
+        "6s": "1",
+        "Ct": "5",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "123",
+        "Inns": "80",
+        "NO": "35",
+        "Runs": "800",
+        "HS": "40*",
+        "Ave": "17.77",
+        "BF": "1082",
+        "SR": "73.93",
+        "100s": "0",
+        "50s": "0",
+        "4s": "53",
+        "6s": "12",
+        "Ct": "26",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "101",
+        "Inns": "42",
+        "NO": "23",
+        "Runs": "245",
+        "HS": "26",
+        "Ave": "12.89",
+        "BF": "233",
+        "SR": "105.15",
+        "100s": "0",
+        "50s": "0",
+        "4s": "12",
+        "6s": "6",
+        "Ct": "20",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Safyaan Sharif T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "3",
+        "Inns": "3",
+        "Balls": "49",
+        "Runs": "51",
+        "Wkts": "2",
+        "BBI": "2/10",
+        "BBM": "2/10",
+        "Ave": "25.50",
+        "Econ": "6.24",
+        "SR": "24.5",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "3",
+        "Inns": "2",
+        "NO": "2",
+        "Runs": "12",
+        "HS": "7*",
+        "Ave": "-",
+        "BF": "12",
+        "SR": "100.00",
+        "100s": "0",
+        "50s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Ct": "0",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Safyaan Sharif",
+    "records": [
+      {
+        "rank": "3rd\nMost wickets taken hit wicket (2)\nOne-Day Internationals",
+        "record": "Most wickets taken hit wicket (2)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283667.html"
+      },
+      {
+        "rank": "250 runs and 10 wickets in a series\nOne-Day Internationals",
+        "record": "250 runs and 10 wickets in a series",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/302543.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Safyaan Sharif",
+    "matches": [
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "2*",
+        "Bowl": "0/35",
+        "Date": "17-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3818",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-2nd-t20i-1529146/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "--",
+        "Bowl": "1/30",
+        "Date": "15-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3817",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-1st-t20i-1529145/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Oman",
+        "Bat": "10*",
+        "Bowl": "2/37",
+        "Date": "08-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4948",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/oman-vs-scotland-94th-match-1529142/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "--",
+        "Bowl": "2/39",
+        "Date": "06-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4947",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-93rd-match-1529141/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs West Indies",
+        "Bat": "0",
+        "Bowl": "1/46",
+        "Date": "07-Feb-2026",
+        "Ground": "Eden Gardens",
+        "Format": "T20I # 3685",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/scotland-vs-west-indies-2nd-match-group-c-1512720/full-scorecard"
+      }
+    ]
+  }
+}

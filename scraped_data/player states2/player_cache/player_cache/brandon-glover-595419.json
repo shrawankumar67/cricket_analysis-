@@ -1,0 +1,296 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/brandon-glover-595419",
+  "scraped_at": "2026-05-11T13:11:58.520173Z",
+  "player_info": {
+    "name": "Brandon Glover",
+    "career_span": "INTL CAREER: 2019 - 2024",
+    "full_name": "Brandon Dale Glover",
+    "born": "April 03, 1997, Johannesburg, Gauteng, South Africa",
+    "age": "29y 38d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Fast",
+    "playing_role": "Bowler",
+    "education": "St Stithians"
+  },
+  "career_stats": {
+    "heading": "Brandon Glover Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "9",
+        "Inns": "9",
+        "Balls": "438",
+        "Runs": "444",
+        "Wkts": "9",
+        "BBI": "3/43",
+        "BBM": "3/43",
+        "Ave": "49.33",
+        "Econ": "6.08",
+        "SR": "48.6",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "25",
+        "Inns": "25",
+        "Balls": "491",
+        "Runs": "565",
+        "Wkts": "37",
+        "BBI": "4/12",
+        "BBM": "4/12",
+        "Ave": "15.27",
+        "Econ": "6.90",
+        "SR": "13.2",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "10",
+        "Inns": "16",
+        "Balls": "1320",
+        "Runs": "827",
+        "Wkts": "24",
+        "BBI": "4/83",
+        "BBM": "5/104",
+        "Ave": "34.45",
+        "Econ": "3.75",
+        "SR": "55.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "20",
+        "Inns": "20",
+        "Balls": "853",
+        "Runs": "921",
+        "Wkts": "16",
+        "BBI": "3/43",
+        "BBM": "3/43",
+        "Ave": "57.56",
+        "Econ": "6.47",
+        "SR": "53.3",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "47",
+        "Inns": "46",
+        "Balls": "829",
+        "Runs": "1139",
+        "Wkts": "53",
+        "BBI": "4/12",
+        "BBM": "4/12",
+        "Ave": "21.49",
+        "Econ": "8.24",
+        "SR": "15.6",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "9",
+        "Inns": "6",
+        "NO": "4",
+        "Runs": "29",
+        "HS": "18",
+        "Ave": "14.50",
+        "BF": "46",
+        "SR": "63.04",
+        "100s": "0",
+        "50s": "0",
+        "4s": "3",
+        "6s": "0",
+        "Ct": "3",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "25",
+        "Inns": "7",
+        "NO": "4",
+        "Runs": "6",
+        "HS": "4*",
+        "Ave": "2.00",
+        "BF": "12",
+        "SR": "50.00",
+        "100s": "0",
+        "50s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Ct": "5",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "10",
+        "Inns": "15",
+        "NO": "6",
+        "Runs": "38",
+        "HS": "12*",
+        "Ave": "4.22",
+        "BF": "124",
+        "SR": "30.64",
+        "100s": "0",
+        "50s": "0",
+        "4s": "4",
+        "6s": "0",
+        "Ct": "1",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "20",
+        "Inns": "14",
+        "NO": "7",
+        "Runs": "106",
+        "HS": "27",
+        "Ave": "15.14",
+        "BF": "157",
+        "SR": "67.51",
+        "100s": "0",
+        "50s": "0",
+        "4s": "13",
+        "6s": "1",
+        "Ct": "4",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "47",
+        "Inns": "14",
+        "NO": "10",
+        "Runs": "40",
+        "HS": "15",
+        "Ave": "10.00",
+        "BF": "45",
+        "SR": "88.88",
+        "100s": "0",
+        "50s": "0",
+        "4s": "6",
+        "6s": "0",
+        "Ct": "10",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Brandon Glover T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "21",
+        "Inns": "20",
+        "Balls": "314",
+        "Runs": "541",
+        "Wkts": "13",
+        "BBI": "2/32",
+        "BBM": "2/32",
+        "Ave": "41.61",
+        "Econ": "10.33",
+        "SR": "24.1",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "21",
+        "Inns": "6",
+        "NO": "6",
+        "Runs": "19",
+        "HS": "9*",
+        "Ave": "-",
+        "BF": "21",
+        "SR": "90.47",
+        "100s": "0",
+        "50s": "0",
+        "4s": "2",
+        "6s": "0",
+        "Ct": "4",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Brandon Glover",
+    "records": [
+      {
+        "rank": "5th\nMost consecutive ducks (3)\nTwenty20 Internationals",
+        "record": "Most consecutive ducks (3)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284043.html"
+      },
+      {
+        "rank": "2nd\nMost wickets taken hit wicket (1)\nTwenty20 Internationals",
+        "record": "Most wickets taken hit wicket (1)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283666.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Brandon Glover",
+    "matches": [
+      {
+        "Match": "Durham 2nd vs Notts 2nd XI",
+        "Bat": "10 & 3",
+        "Bowl": "1/30",
+        "Date": "09-Sep-2024",
+        "Ground": "Gosforth",
+        "Format": "OTHER",
+        "scorecard_url": "https://www.espncricinfo.com/series/second-eleven-championship-2024-1428159/durham-2nd-xi-vs-nottinghamshire-2nd-xi-66th-match-1428257/full-scorecard"
+      },
+      {
+        "Match": "Durham 2nd vs Yorks 2nd XI",
+        "Bat": "29",
+        "Bowl": "5/51 & 1/31",
+        "Date": "02-Sep-2024",
+        "Ground": "Scarborough",
+        "Format": "OTHER",
+        "scorecard_url": "https://www.espncricinfo.com/series/second-eleven-championship-2024-1428159/yorkshire-2nd-xi-vs-durham-2nd-xi-64th-match-1428255/full-scorecard"
+      },
+      {
+        "Match": "Netherlands vs Canada",
+        "Bat": "4*",
+        "Bowl": "0/24",
+        "Date": "26-Aug-2024",
+        "Ground": "Utrecht",
+        "Format": "T20I # 2813",
+        "scorecard_url": "https://www.espncricinfo.com/series/netherlands-tri-nation-t20i-series-2024-1446760/netherlands-vs-canada-4th-match-1446764/full-scorecard"
+      },
+      {
+        "Match": "Durham 2nd vs Nthants 2nd",
+        "Bat": "55*",
+        "Bowl": "1/64 & 1/60",
+        "Date": "20-Aug-2024",
+        "Ground": "Darlington",
+        "Format": "OTHER",
+        "scorecard_url": "https://www.espncricinfo.com/series/second-eleven-championship-2024-1428159/durham-2nd-xi-vs-northamptonshire-2nd-xi-53rd-match-1428244/full-scorecard"
+      },
+      {
+        "Match": "Durham vs Kent",
+        "Bat": "3*",
+        "Bowl": "0/42",
+        "Date": "11-Aug-2024",
+        "Ground": "Canterbury",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/one-day-cup-2024-1415079/kent-vs-durham-group-a-1415136/full-scorecard"
+      }
+    ]
+  }
+}

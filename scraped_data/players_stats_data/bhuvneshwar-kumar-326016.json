@@ -1,0 +1,369 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/bhuvneshwar-kumar-326016",
+  "scraped_at": "2026-05-11T12:12:38.298155Z",
+  "player_info": {
+    "name": "Bhuvneshwar Kumar",
+    "career_span": "INTL CAREER: 2012 - 2022",
+    "full_name": "Bhuvneshwar Kumar Singh",
+    "born": "February 05, 1990, Meerut, Uttar Pradesh",
+    "age": "36y 95d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Medium",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Bhuvneshwar Kumar Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "21",
+        "Inns": "37",
+        "Balls": "3348",
+        "Runs": "1644",
+        "Wkts": "63",
+        "BBI": "6/82",
+        "BBM": "8/96",
+        "Ave": "26.09",
+        "Econ": "2.94",
+        "SR": "53.1",
+        "4w": "3",
+        "5w": "4",
+        "10w": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "121",
+        "Inns": "120",
+        "Balls": "5847",
+        "Runs": "4951",
+        "Wkts": "141",
+        "BBI": "5/42",
+        "BBM": "5/42",
+        "Ave": "35.11",
+        "Econ": "5.08",
+        "SR": "41.4",
+        "4w": "4",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "87",
+        "Inns": "86",
+        "Balls": "1791",
+        "Runs": "2079",
+        "Wkts": "90",
+        "BBI": "5/4",
+        "BBM": "5/4",
+        "Ave": "23.10",
+        "Econ": "6.96",
+        "SR": "19.9",
+        "4w": "3",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "72",
+        "Inns": "126",
+        "Balls": "12766",
+        "Runs": "5961",
+        "Wkts": "231",
+        "BBI": "8/41",
+        "BBM": "9/103",
+        "Ave": "25.80",
+        "Econ": "2.80",
+        "SR": "55.2",
+        "4w": "9",
+        "5w": "13",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "173",
+        "Inns": "170",
+        "Balls": "8369",
+        "Runs": "6769",
+        "Wkts": "219",
+        "BBI": "5/42",
+        "BBM": "5/42",
+        "Ave": "30.90",
+        "Econ": "4.85",
+        "SR": "38.2",
+        "4w": "7",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "327",
+        "Inns": "326",
+        "Balls": "7083",
+        "Runs": "8686",
+        "Wkts": "356",
+        "BBI": "5/4",
+        "BBM": "5/4",
+        "Ave": "24.39",
+        "Econ": "7.35",
+        "SR": "19.8",
+        "4w": "6",
+        "5w": "5",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "21",
+        "Inns": "29",
+        "NO": "4",
+        "Runs": "552",
+        "HS": "63*",
+        "Ave": "22.08",
+        "BF": "1225",
+        "SR": "45.06",
+        "100s": "0",
+        "50s": "3",
+        "4s": "77",
+        "6s": "1",
+        "Ct": "8",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "121",
+        "Inns": "55",
+        "NO": "16",
+        "Runs": "552",
+        "HS": "53*",
+        "Ave": "14.15",
+        "BF": "747",
+        "SR": "73.89",
+        "100s": "0",
+        "50s": "1",
+        "4s": "46",
+        "6s": "8",
+        "Ct": "29",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "87",
+        "Inns": "21",
+        "NO": "13",
+        "Runs": "67",
+        "HS": "16",
+        "Ave": "8.37",
+        "BF": "94",
+        "SR": "71.27",
+        "100s": "0",
+        "50s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Ct": "15",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "72",
+        "Inns": "104",
+        "NO": "11",
+        "Runs": "2445",
+        "HS": "128",
+        "Ave": "26.29",
+        "BF": "5718",
+        "SR": "42.75",
+        "100s": "1",
+        "50s": "14",
+        "4s": "315",
+        "6s": "8",
+        "Ct": "18",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "173",
+        "Inns": "94",
+        "NO": "34",
+        "Runs": "1223",
+        "HS": "72",
+        "Ave": "20.38",
+        "BF": "-",
+        "SR": "-",
+        "100s": "0",
+        "50s": "3",
+        "4s": "-",
+        "6s": "-",
+        "Ct": "42",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "327",
+        "Inns": "115",
+        "NO": "62",
+        "Runs": "563",
+        "HS": "27",
+        "Ave": "10.62",
+        "BF": "590",
+        "SR": "95.42",
+        "100s": "0",
+        "50s": "0",
+        "4s": "44",
+        "6s": "10",
+        "Ct": "67",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Bhuvneshwar Kumar T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "IPL",
+        "Teams": "3 Teams",
+        "Mat": "201",
+        "Inns": "201",
+        "Balls": "4480",
+        "Runs": "5733",
+        "Wkts": "219",
+        "BBI": "5/19",
+        "BBM": "5/19",
+        "Ave": "26.17",
+        "Econ": "7.67",
+        "SR": "20.4",
+        "4w": "3",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Tournament": "CLT20",
+        "Teams": "RCB",
+        "Mat": "1",
+        "Inns": "1",
+        "Balls": "24",
+        "Runs": "31",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "7.75",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "IPL",
+        "Teams": "3 Teams",
+        "Mat": "201",
+        "Inns": "78",
+        "NO": "40",
+        "Runs": "354",
+        "HS": "27",
+        "Ave": "9.31",
+        "BF": "377",
+        "SR": "93.89",
+        "100s": "0",
+        "50s": "0",
+        "4s": "34",
+        "6s": "4",
+        "Ct": "39",
+        "St": "0"
+      },
+      {
+        "Tournament": "CLT20",
+        "Teams": "RCB",
+        "Mat": "1",
+        "Inns": "-",
+        "NO": "-",
+        "Runs": "-",
+        "HS": "-",
+        "Ave": "-",
+        "BF": "-",
+        "SR": "-",
+        "100s": "-",
+        "50s": "-",
+        "4s": "-",
+        "6s": "-",
+        "Ct": "1",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Bhuvneshwar Kumar",
+    "records": [
+      {
+        "rank": "9th\nOutstanding bowling analyses in an innings (4/8)\nTest matches",
+        "record": "Outstanding bowling analyses in an innings (4/8)",
+        "competition": "Test matches",
+        "url": "https://www.espncricinfo.com/ci/content/records/283954.html"
+      },
+      {
+        "rank": "8th\nMost runs conceded in an innings (106)\nOne-Day Internationals",
+        "record": "Most runs conceded in an innings (106)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/102992.html"
+      },
+      {
+        "rank": "7th\nOutstanding bowling analyses in an innings (5/4)\nTwenty20 Internationals",
+        "record": "Outstanding bowling analyses in an innings (5/4)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283952.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Bhuvneshwar Kumar",
+    "matches": [
+      {
+        "Match": "RCB vs MI",
+        "Bat": "7*",
+        "Bowl": "4/23",
+        "Date": "10-May-2026",
+        "Ground": "Raipur",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/royal-challengers-bengaluru-vs-mumbai-indians-54th-match-1529297/full-scorecard"
+      },
+      {
+        "Match": "RCB vs LSG",
+        "Bat": "--",
+        "Bowl": "0/34",
+        "Date": "07-May-2026",
+        "Ground": "Lucknow",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/lucknow-super-giants-vs-royal-challengers-bengaluru-50th-match-1529293/full-scorecard"
+      },
+      {
+        "Match": "RCB vs GT",
+        "Bat": "15*",
+        "Bowl": "3/28",
+        "Date": "30-Apr-2026",
+        "Ground": "Ahmedabad",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/gujarat-titans-vs-royal-challengers-bengaluru-42nd-match-1529285/full-scorecard"
+      },
+      {
+        "Match": "RCB vs DC",
+        "Bat": "--",
+        "Bowl": "3/5",
+        "Date": "27-Apr-2026",
+        "Ground": "Delhi",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/delhi-capitals-vs-royal-challengers-bengaluru-39th-match-1529282/full-scorecard"
+      },
+      {
+        "Match": "RCB vs GT",
+        "Bat": "--",
+        "Bowl": "1/31",
+        "Date": "24-Apr-2026",
+        "Ground": "Bengaluru",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/royal-challengers-bengaluru-vs-gujarat-titans-34th-match-1529277/full-scorecard"
+      }
+    ]
+  }
+}

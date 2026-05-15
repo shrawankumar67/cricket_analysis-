@@ -1,0 +1,331 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/afif-hossain-935995",
+  "scraped_at": "2026-05-11T09:08:22.373335Z",
+  "player_info": {
+    "name": "Afif Hossain",
+    "career_span": "INTL CAREER: 2018 - 2026",
+    "full_name": "Afif Hossain Dhrubo",
+    "born": "September 22, 1999, Khulna",
+    "age": "26y 231d",
+    "nicknames": "Dhrubo",
+    "batting_style": "Left hand Bat",
+    "bowling_style": "Right arm Offbreak",
+    "playing_role": "Allrounder"
+  },
+  "career_stats": {
+    "heading": "Afif Hossain Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "38",
+        "Inns": "33",
+        "NO": "7",
+        "Runs": "713",
+        "HS": "93*",
+        "Ave": "27.42",
+        "BF": "825",
+        "SR": "86.42",
+        "100s": "0",
+        "50s": "3",
+        "4s": "67",
+        "6s": "10",
+        "Ct": "14",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "70",
+        "Inns": "64",
+        "NO": "9",
+        "Runs": "1117",
+        "HS": "77*",
+        "Ave": "20.30",
+        "BF": "938",
+        "SR": "119.08",
+        "100s": "0",
+        "50s": "3",
+        "4s": "83",
+        "6s": "38",
+        "Ct": "19",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "41",
+        "Inns": "68",
+        "NO": "5",
+        "Runs": "1903",
+        "HS": "142",
+        "Ave": "30.20",
+        "BF": "3129",
+        "SR": "60.81",
+        "100s": "5",
+        "50s": "6",
+        "4s": "231",
+        "6s": "31",
+        "Ct": "15",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "158",
+        "Inns": "137",
+        "NO": "29",
+        "Runs": "3728",
+        "HS": "111*",
+        "Ave": "34.51",
+        "BF": "4247",
+        "SR": "87.77",
+        "100s": "2",
+        "50s": "21",
+        "4s": "305",
+        "6s": "107",
+        "Ct": "63",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "217",
+        "Inns": "197",
+        "NO": "24",
+        "Runs": "3948",
+        "HS": "77*",
+        "Ave": "22.82",
+        "BF": "3202",
+        "SR": "123.29",
+        "100s": "0",
+        "50s": "15",
+        "4s": "333",
+        "6s": "151",
+        "Ct": "79",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "38",
+        "Inns": "13",
+        "Balls": "130",
+        "Runs": "130",
+        "Wkts": "4",
+        "BBI": "1/0",
+        "BBM": "1/0",
+        "Ave": "32.50",
+        "Econ": "6.00",
+        "SR": "32.5",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "70",
+        "Inns": "22",
+        "Balls": "204",
+        "Runs": "260",
+        "Wkts": "12",
+        "BBI": "3/11",
+        "BBM": "3/11",
+        "Ave": "21.66",
+        "Econ": "7.64",
+        "SR": "17.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "41",
+        "Inns": "52",
+        "Balls": "2293",
+        "Runs": "1436",
+        "Wkts": "34",
+        "BBI": "7/66",
+        "BBM": "8/82",
+        "Ave": "42.23",
+        "Econ": "3.75",
+        "SR": "67.4",
+        "4w": "0",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "158",
+        "Inns": "76",
+        "Balls": "1849",
+        "Runs": "1660",
+        "Wkts": "45",
+        "BBI": "5/32",
+        "BBM": "5/32",
+        "Ave": "36.88",
+        "Econ": "5.38",
+        "SR": "41.0",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "217",
+        "Inns": "77",
+        "Balls": "762",
+        "Runs": "1098",
+        "Wkts": "37",
+        "BBI": "5/21",
+        "BBM": "5/21",
+        "Ave": "29.67",
+        "Econ": "8.64",
+        "SR": "20.5",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Afif Hossain T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "BPL",
+        "Teams": "5 Teams",
+        "Mat": "99",
+        "Inns": "93",
+        "NO": "6",
+        "Runs": "2019",
+        "HS": "76",
+        "Ave": "23.20",
+        "BF": "1638",
+        "SR": "123.26",
+        "100s": "0",
+        "50s": "6",
+        "4s": "187",
+        "6s": "77",
+        "Ct": "38",
+        "St": "0"
+      },
+      {
+        "Tournament": "LPL",
+        "Teams": "JK",
+        "Mat": "4",
+        "Inns": "3",
+        "NO": "0",
+        "Runs": "71",
+        "HS": "54",
+        "Ave": "23.66",
+        "BF": "54",
+        "SR": "131.48",
+        "100s": "0",
+        "50s": "1",
+        "4s": "7",
+        "6s": "1",
+        "Ct": "2",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "BPL",
+        "Teams": "5 Teams",
+        "Mat": "99",
+        "Inns": "39",
+        "Balls": "421",
+        "Runs": "629",
+        "Wkts": "22",
+        "BBI": "5/21",
+        "BBM": "5/21",
+        "Ave": "28.59",
+        "Econ": "8.96",
+        "SR": "19.1",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Tournament": "LPL",
+        "Teams": "JK",
+        "Mat": "4",
+        "Inns": "-",
+        "Balls": "-",
+        "Runs": "-",
+        "Wkts": "-",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "-",
+        "SR": "-",
+        "4w": "-",
+        "5w": "-",
+        "10w": "-"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Afif Hossain",
+    "records": [
+      {
+        "rank": "1st\nOutstanding bowling analyses in an innings (1/0)\nOne-Day Internationals",
+        "record": "Outstanding bowling analyses in an innings (1/0)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283953.html"
+      },
+      {
+        "rank": "2nd\nHighest partnership for the seventh wicket (174*)\nOne-Day Internationals",
+        "record": "Highest partnership for the seventh wicket (174*)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283566.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Afif Hossain",
+    "matches": [
+      {
+        "Match": "Mohammedan vs Tigers",
+        "Bat": "8",
+        "Bowl": "--",
+        "Date": "10-May-2026",
+        "Ground": "Dhaka",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/mohammedan-sporting-club-vs-rupganj-tigers-cricket-club-14th-match-1535009/full-scorecard"
+      },
+      {
+        "Match": "Mohammedan vs Brothers",
+        "Bat": "10*",
+        "Bowl": "1/11",
+        "Date": "07-May-2026",
+        "Ground": "Dhaka",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/brothers-union-vs-mohammedan-sporting-club-8th-match-1535003/full-scorecard"
+      },
+      {
+        "Match": "Mohammedan vs City Club",
+        "Bat": "27",
+        "Bowl": "0/12",
+        "Date": "04-May-2026",
+        "Ground": "Savar (3)",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/city-club-vs-mohammedan-sporting-club-2nd-match-1534997/full-scorecard"
+      },
+      {
+        "Match": "Bangladesh vs New Zealand",
+        "Bat": "27",
+        "Bowl": "--",
+        "Date": "17-Apr-2026",
+        "Ground": "Mirpur",
+        "Format": "ODI # 4951",
+        "scorecard_url": "https://www.espncricinfo.com/series/new-zealand-in-bangladesh-2026-1528267/bangladesh-vs-new-zealand-1st-odi-1528272/full-scorecard"
+      },
+      {
+        "Match": "Bangladesh vs Pakistan",
+        "Bat": "5*",
+        "Bowl": "--",
+        "Date": "15-Mar-2026",
+        "Ground": "Mirpur",
+        "Format": "ODI # 4945",
+        "scorecard_url": "https://www.espncricinfo.com/series/pakistan-in-bangladesh-2025-26-1525632/bangladesh-vs-pakistan-3rd-odi-1525654/full-scorecard"
+      }
+    ]
+  }
+}

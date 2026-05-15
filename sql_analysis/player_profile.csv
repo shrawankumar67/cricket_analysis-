@@ -1,0 +1,11 @@
+id,full_name,born,age,batting_style,bowling_style,playing_role,link
+1,"Mohammad Rizwan †",NULL,NULL,NULL,NULL,NULL,https://www.espncricinfo.com/cricketers/mohammad-rizwan-323389
+2,"Babar Azam (c)",NULL,NULL,NULL,NULL,NULL,https://www.espncricinfo.com/cricketers/babar-azam-348144
+3,"Mohammad Haris",NULL,NULL,NULL,NULL,NULL,https://www.espncricinfo.com/cricketers/mohammad-haris-1205559
+4,"Shan Masood",NULL,NULL,NULL,NULL,NULL,https://www.espncricinfo.com/cricketers/shan-masood-233901
+5,"Iftikhar Ahmed","September 03, 1990, Peshawar, North-West Frontier Province",35,"Right hand Bat","Right arm Offbreak","Middle order Batter",https://www.espncricinfo.com/cricketers/iftikhar-ahmed-480603
+6,"Shadab Khan","October 04, 1998, Mianwali",27,"Right hand Bat",Legbreak,Allrounder,https://www.espncricinfo.com/cricketers/shadab-khan-922943
+7,"Mohammad Nawaz","March 21, 1994, Rawalpindi, Punjab",32,"Left hand Bat","Slow Left arm Orthodox",Allrounder,https://www.espncricinfo.com/cricketers/mohammad-nawaz-348148
+8,"Mohammad Wasim","August 25, 2001, North Wazirastan",24,"Right hand Bat","Right arm Fast medium",Bowler,https://www.espncricinfo.com/cricketers/mohammad-wasim-1185538
+9,"Shaheen Shah Afridi","April 06, 2000, Khyber Agency",26,"Left hand Bat","Left arm Fast",Bowler,https://www.espncricinfo.com/cricketers/shaheen-shah-afridi-1072470
+10,"Haris Rauf","November 07, 1993",32,"Right hand Bat","Right arm Fast",Bowler,https://www.espncricinfo.com/cricketers/haris-rauf-1161606

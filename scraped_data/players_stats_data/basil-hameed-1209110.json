@@ -1,0 +1,262 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/basil-hameed-1209110",
+  "scraped_at": "2026-05-11T09:10:46.111333Z",
+  "player_info": {
+    "name": "Basil Hameed",
+    "career_span": "INTL CAREER: 2019 - 2026",
+    "full_name": "Basil Hameed",
+    "born": "April 15, 1992, Panniyankara, Kozhikode, Kerala",
+    "age": "34y 26d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Offbreak",
+    "playing_role": "Middle order Batter"
+  },
+  "career_stats": {
+    "heading": "Basil Hameed Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "48",
+        "Inns": "45",
+        "NO": "2",
+        "Runs": "1051",
+        "HS": "71",
+        "Ave": "24.44",
+        "BF": "1423",
+        "SR": "73.85",
+        "100s": "0",
+        "50s": "5",
+        "4s": "74",
+        "6s": "30",
+        "Ct": "18",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "65",
+        "Inns": "54",
+        "NO": "17",
+        "Runs": "796",
+        "HS": "51",
+        "Ave": "21.51",
+        "BF": "628",
+        "SR": "126.75",
+        "100s": "0",
+        "50s": "2",
+        "4s": "42",
+        "6s": "41",
+        "Ct": "33",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "48",
+        "Inns": "45",
+        "NO": "2",
+        "Runs": "1051",
+        "HS": "71",
+        "Ave": "24.44",
+        "BF": "1423",
+        "SR": "73.85",
+        "100s": "0",
+        "50s": "5",
+        "4s": "74",
+        "6s": "30",
+        "Ct": "18",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "74",
+        "Inns": "62",
+        "NO": "18",
+        "Runs": "872",
+        "HS": "51",
+        "Ave": "19.81",
+        "BF": "692",
+        "SR": "126.01",
+        "100s": "0",
+        "50s": "2",
+        "4s": "46",
+        "6s": "46",
+        "Ct": "34",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "48",
+        "Inns": "40",
+        "Balls": "1378",
+        "Runs": "957",
+        "Wkts": "43",
+        "BBI": "5/17",
+        "BBM": "5/17",
+        "Ave": "22.25",
+        "Econ": "4.16",
+        "SR": "32.0",
+        "4w": "2",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "65",
+        "Inns": "38",
+        "Balls": "537",
+        "Runs": "640",
+        "Wkts": "38",
+        "BBI": "4/25",
+        "BBM": "4/25",
+        "Ave": "16.84",
+        "Econ": "7.15",
+        "SR": "14.1",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "48",
+        "Inns": "40",
+        "Balls": "1378",
+        "Runs": "957",
+        "Wkts": "43",
+        "BBI": "5/17",
+        "BBM": "5/17",
+        "Ave": "22.25",
+        "Econ": "4.16",
+        "SR": "32.0",
+        "4w": "2",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "74",
+        "Inns": "41",
+        "Balls": "567",
+        "Runs": "698",
+        "Wkts": "38",
+        "BBI": "4/25",
+        "BBM": "4/25",
+        "Ave": "18.36",
+        "Econ": "7.38",
+        "SR": "14.9",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Basil Hameed T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "2 Teams",
+        "Mat": "7",
+        "Inns": "6",
+        "NO": "1",
+        "Runs": "40",
+        "HS": "24*",
+        "Ave": "8.00",
+        "BF": "47",
+        "SR": "85.10",
+        "100s": "0",
+        "50s": "0",
+        "4s": "3",
+        "6s": "2",
+        "Ct": "0",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "2 Teams",
+        "Mat": "7",
+        "Inns": "-",
+        "Balls": "-",
+        "Runs": "-",
+        "Wkts": "-",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "-",
+        "SR": "-",
+        "4w": "-",
+        "5w": "-",
+        "10w": "-"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Basil Hameed",
+    "records": [
+      {
+        "rank": "250 runs and 10 wickets in a series\nOne-Day Internationals",
+        "record": "250 runs and 10 wickets in a series",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/302543.html"
+      },
+      {
+        "rank": "4th\nHighest partnership for the seventh wicket (148)\nOne-Day Internationals",
+        "record": "Highest partnership for the seventh wicket (148)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283566.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Basil Hameed",
+    "matches": [
+      {
+        "Match": "U.A.E. vs Ireland",
+        "Bat": "2",
+        "Bowl": "0/28",
+        "Date": "29-Jan-2026",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20I # 3674",
+        "scorecard_url": "https://www.espncricinfo.com/series/ireland-in-united-arab-emirates-2025-26-1519123/united-arab-emirates-vs-ireland-1st-t20i-1519139/full-scorecard"
+      },
+      {
+        "Match": "U.A.E. vs Nepal",
+        "Bat": "0",
+        "Bowl": "--",
+        "Date": "12-Oct-2025",
+        "Ground": "Al Amerat",
+        "Format": "T20I # 3516",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-asia-eap-qualifier-2025-26-1503441/nepal-vs-united-arab-emirates-11th-match-super-six-1503460/full-scorecard"
+      },
+      {
+        "Match": "U.A.E. vs Malaysia",
+        "Bat": "12*",
+        "Bowl": "--",
+        "Date": "10-Oct-2025",
+        "Ground": "Al Amerat",
+        "Format": "T20I # 3511",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-asia-eap-qualifier-2025-26-1503441/malaysia-vs-united-arab-emirates-7th-match-group-a-1503456/full-scorecard"
+      },
+      {
+        "Match": "U.A.E. vs Qatar",
+        "Bat": "--",
+        "Bowl": "0/14",
+        "Date": "08-Oct-2025",
+        "Ground": "Al Amerat",
+        "Format": "T20I # 3506",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-asia-eap-qualifier-2025-26-1503441/qatar-vs-united-arab-emirates-2nd-match-group-a-1503451/full-scorecard"
+      },
+      {
+        "Match": "Chitwan vs Janakpur",
+        "Bat": "2*",
+        "Bowl": "0/38",
+        "Date": "14-Dec-2024",
+        "Ground": "Kirtipur",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/nepal-premier-league-2024-25-1462594/chitwan-rhinos-npl-vs-janakpur-bolts-npl-25th-match-1462663/full-scorecard"
+      }
+    ]
+  }
+}

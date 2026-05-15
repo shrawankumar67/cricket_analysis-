@@ -1,0 +1,11 @@
+id,match_id,team,player_id,overs_bowled,maidens,runs_conceded,wickets_taken,economy_rate,dot_balls,wides,no_balls
+1,1,Pakistan,17,4.0,0,32,1,8.00,6,2,1
+2,1,Pakistan,87,3.0,0,26,0,8.66,7,2,0
+3,1,Pakistan,21,4.0,0,12,3,3.00,15,0,0
+4,1,Pakistan,208,4.0,1,22,2,5.50,10,1,0
+5,1,Pakistan,209,4.0,0,27,2,6.75,9,0,0
+6,1,Pakistan,20,1.0,0,16,0,16.00,1,1,0
+7,1,England,9,2.1,0,13,1,6.00,6,0,0
+8,1,England,13,4.0,0,30,0,7.50,15,1,0
+9,1,England,10,4.0,0,23,2,5.75,13,1,0
+10,1,England,6,4.0,0,20,1,5.00,10,0,0

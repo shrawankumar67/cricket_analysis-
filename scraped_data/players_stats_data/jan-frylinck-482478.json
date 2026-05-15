@@ -1,0 +1,256 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/jan-frylinck-482478",
+  "scraped_at": "2026-05-11T13:03:49.346248Z",
+  "player_info": {
+    "name": "Jan Frylinck",
+    "career_span": "INTL CAREER: 2019 - 2026",
+    "full_name": "Jan Nicolaas Frylinck",
+    "born": "April 06, 1994, Bellville, Western Cape",
+    "age": "32y 35d",
+    "batting_style": "Left hand Bat",
+    "bowling_style": "Left arm Fast medium",
+    "playing_role": "Allrounder",
+    "education": "Boland Landbou"
+  },
+  "career_stats": {
+    "heading": "Jan Frylinck Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "52",
+        "Inns": "48",
+        "NO": "6",
+        "Runs": "1079",
+        "HS": "114",
+        "Ave": "25.69",
+        "BF": "1434",
+        "SR": "75.24",
+        "100s": "1",
+        "50s": "7",
+        "4s": "83",
+        "6s": "19",
+        "Ct": "17",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "81",
+        "Inns": "62",
+        "NO": "13",
+        "Runs": "1212",
+        "HS": "134",
+        "Ave": "24.73",
+        "BF": "973",
+        "SR": "124.56",
+        "100s": "1",
+        "50s": "3",
+        "4s": "106",
+        "6s": "35",
+        "Ct": "27",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "45",
+        "Inns": "76",
+        "NO": "9",
+        "Runs": "1571",
+        "HS": "158",
+        "Ave": "23.44",
+        "BF": "2528",
+        "SR": "62.14",
+        "100s": "1",
+        "50s": "11",
+        "4s": "195",
+        "6s": "25",
+        "Ct": "15",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "111",
+        "Inns": "96",
+        "NO": "16",
+        "Runs": "2083",
+        "HS": "126*",
+        "Ave": "26.03",
+        "BF": "2608",
+        "SR": "79.86",
+        "100s": "3",
+        "50s": "9",
+        "4s": "158",
+        "6s": "43",
+        "Ct": "40",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "108",
+        "Inns": "79",
+        "NO": "20",
+        "Runs": "1455",
+        "HS": "134",
+        "Ave": "24.66",
+        "BF": "1179",
+        "SR": "123.40",
+        "100s": "1",
+        "50s": "4",
+        "4s": "123",
+        "6s": "42",
+        "Ct": "35",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "52",
+        "Inns": "34",
+        "Balls": "1388",
+        "Runs": "1034",
+        "Wkts": "37",
+        "BBI": "5/13",
+        "BBM": "5/13",
+        "Ave": "27.94",
+        "Econ": "4.46",
+        "SR": "37.5",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "81",
+        "Inns": "50",
+        "Balls": "963",
+        "Runs": "1131",
+        "Wkts": "63",
+        "BBI": "6/24",
+        "BBM": "6/24",
+        "Ave": "17.95",
+        "Econ": "7.04",
+        "SR": "15.2",
+        "4w": "1",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "45",
+        "Inns": "68",
+        "Balls": "5040",
+        "Runs": "2658",
+        "Wkts": "97",
+        "BBI": "7/32",
+        "BBM": "10/68",
+        "Ave": "27.40",
+        "Econ": "3.16",
+        "SR": "51.9",
+        "4w": "4",
+        "5w": "2",
+        "10w": "1"
+      },
+      {
+        "Format": "List A",
+        "Mat": "111",
+        "Inns": "92",
+        "Balls": "3982",
+        "Runs": "3125",
+        "Wkts": "116",
+        "BBI": "5/13",
+        "BBM": "5/13",
+        "Ave": "26.93",
+        "Econ": "4.70",
+        "SR": "34.3",
+        "4w": "2",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "108",
+        "Inns": "75",
+        "Balls": "1443",
+        "Runs": "1793",
+        "Wkts": "87",
+        "BBI": "6/24",
+        "BBM": "6/24",
+        "Ave": "20.60",
+        "Econ": "7.45",
+        "SR": "16.5",
+        "4w": "2",
+        "5w": "1",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {},
+  "records": {
+    "heading": "Records of Jan Frylinck",
+    "records": [
+      {
+        "rank": "9th\nMost ducks in a series (3)\nOne-Day Internationals",
+        "record": "Most ducks in a series (3)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284050.html"
+      },
+      {
+        "rank": "4th\nOutstanding bowling analyses in an innings (2/1)\nOne-Day Internationals",
+        "record": "Outstanding bowling analyses in an innings (2/1)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283953.html"
+      },
+      {
+        "rank": "4th\nBest figures in a innings on debut (5)\nOne-Day Internationals",
+        "record": "Best figures in a innings on debut (5)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283347.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Jan Frylinck",
+    "matches": [
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "78",
+        "Date": "18-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3819",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-3rd-t20i-1529147/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "5",
+        "Date": "17-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3818",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-2nd-t20i-1529146/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "8",
+        "Date": "15-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3817",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-1st-t20i-1529145/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "22",
+        "Date": "12-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4950",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-96th-match-1529144/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Oman",
+        "Bat": "84",
+        "Date": "10-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4949",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-oman-95th-match-1529143/full-scorecard"
+      }
+    ]
+  }
+}

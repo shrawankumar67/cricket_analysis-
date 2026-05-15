@@ -1,0 +1,287 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/wellington-masakadza-571703",
+  "scraped_at": "2026-05-11T09:15:33.847356Z",
+  "player_info": {
+    "name": "Wellington Masakadza",
+    "career_span": "INTL CAREER: 2015 - 2026",
+    "full_name": "Wellington Pedzisai Masakadza",
+    "born": "October 04, 1993, Harare",
+    "age": "32y 219d",
+    "batting_style": "Left hand Bat",
+    "bowling_style": "Slow Left arm Orthodox",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Wellington Masakadza Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "7",
+        "Inns": "11",
+        "Balls": "1381",
+        "Runs": "790",
+        "Wkts": "19",
+        "BBI": "4/98",
+        "BBM": "5/41",
+        "Ave": "41.57",
+        "Econ": "3.43",
+        "SR": "72.6",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "42",
+        "Inns": "39",
+        "Balls": "1751",
+        "Runs": "1423",
+        "Wkts": "33",
+        "BBI": "4/21",
+        "BBM": "4/21",
+        "Ave": "43.12",
+        "Econ": "4.87",
+        "SR": "53.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "79",
+        "Inns": "75",
+        "Balls": "1348",
+        "Runs": "1666",
+        "Wkts": "49",
+        "BBI": "4/11",
+        "BBM": "4/11",
+        "Ave": "34.00",
+        "Econ": "7.41",
+        "SR": "27.5",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "67",
+        "Inns": "116",
+        "Balls": "11438",
+        "Runs": "5502",
+        "Wkts": "211",
+        "BBI": "6/41",
+        "BBM": "10/98",
+        "Ave": "26.07",
+        "Econ": "2.88",
+        "SR": "54.2",
+        "4w": "11",
+        "5w": "8",
+        "10w": "1"
+      },
+      {
+        "Format": "List A",
+        "Mat": "122",
+        "Inns": "118",
+        "Balls": "5929",
+        "Runs": "4321",
+        "Wkts": "121",
+        "BBI": "4/21",
+        "BBM": "4/21",
+        "Ave": "35.71",
+        "Econ": "4.37",
+        "SR": "49.0",
+        "4w": "4",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "130",
+        "Inns": "126",
+        "Balls": "2405",
+        "Runs": "2879",
+        "Wkts": "98",
+        "BBI": "4/11",
+        "BBM": "4/11",
+        "Ave": "29.37",
+        "Econ": "7.18",
+        "SR": "24.5",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "7",
+        "Inns": "14",
+        "NO": "2",
+        "Runs": "159",
+        "HS": "57",
+        "Ave": "13.25",
+        "BF": "523",
+        "SR": "30.40",
+        "100s": "0",
+        "50s": "1",
+        "4s": "16",
+        "6s": "3",
+        "Ct": "5",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "42",
+        "Inns": "26",
+        "NO": "4",
+        "Runs": "243",
+        "HS": "40",
+        "Ave": "11.04",
+        "BF": "386",
+        "SR": "62.95",
+        "100s": "0",
+        "50s": "0",
+        "4s": "21",
+        "6s": "2",
+        "Ct": "13",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "79",
+        "Inns": "44",
+        "NO": "14",
+        "Runs": "260",
+        "HS": "34",
+        "Ave": "8.66",
+        "BF": "278",
+        "SR": "93.52",
+        "100s": "0",
+        "50s": "0",
+        "4s": "17",
+        "6s": "5",
+        "Ct": "34",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "67",
+        "Inns": "108",
+        "NO": "16",
+        "Runs": "1883",
+        "HS": "88",
+        "Ave": "20.46",
+        "BF": "4398",
+        "SR": "42.81",
+        "100s": "0",
+        "50s": "12",
+        "4s": "190",
+        "6s": "24",
+        "Ct": "44",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "122",
+        "Inns": "80",
+        "NO": "16",
+        "Runs": "1031",
+        "HS": "66",
+        "Ave": "16.10",
+        "BF": "1376",
+        "SR": "74.92",
+        "100s": "0",
+        "50s": "2",
+        "4s": "85",
+        "6s": "11",
+        "Ct": "49",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "130",
+        "Inns": "73",
+        "NO": "23",
+        "Runs": "546",
+        "HS": "56",
+        "Ave": "10.92",
+        "BF": "531",
+        "SR": "102.82",
+        "100s": "0",
+        "50s": "1",
+        "4s": "41",
+        "6s": "10",
+        "Ct": "60",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {},
+  "records": {
+    "heading": "Records of Wellington Masakadza",
+    "records": [
+      {
+        "rank": "9th\nWorst career strike rate (27.5)\nTwenty20 Internationals",
+        "record": "Worst career strike rate (27.5)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283857.html"
+      },
+      {
+        "rank": "4th\nMost catches in an innings (4)\nTwenty20 Internationals",
+        "record": "Most catches in an innings (4)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283641.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Wellington Masakadza",
+    "matches": [
+      {
+        "Match": "Mountaineers vs Rocks",
+        "Bat": "7",
+        "Bowl": "0/29",
+        "Date": "11-Apr-2026",
+        "Ground": "Masvingo",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/pro50-championship-2025-26-1508731/southern-rocks-vs-mountaineers-final-1530582/full-scorecard"
+      },
+      {
+        "Match": "Mountaineers vs Rhinos",
+        "Bat": "18",
+        "Bowl": "2/42",
+        "Date": "04-Apr-2026",
+        "Ground": "Harare",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/pro50-championship-2025-26-1508731/mountaineers-vs-mid-west-rhinos-19th-match-1508751/full-scorecard"
+      },
+      {
+        "Match": "Mountaineers vs Rhinos",
+        "Bat": "15 & 10",
+        "Bowl": "3/68 & 0/8",
+        "Date": "30-Mar-2026",
+        "Ground": "Harare",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/logan-cup-2025-26-1508730/mountaineers-vs-mid-west-rhinos-19th-match-1508741/full-scorecard"
+      },
+      {
+        "Match": "Mountaineers vs Eagles",
+        "Bat": "--",
+        "Bowl": "2/49",
+        "Date": "24-Mar-2026",
+        "Ground": "Harare",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/pro50-championship-2025-26-1508731/mountaineers-vs-mashonaland-eagles-17th-match-1521518/full-scorecard"
+      },
+      {
+        "Match": "Mountaineers vs Eagles",
+        "Bat": "11 & 0",
+        "Bowl": "2/65 & 0/37",
+        "Date": "19-Mar-2026",
+        "Ground": "Harare",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/logan-cup-2025-26-1508730/mountaineers-vs-mashonaland-eagles-17th-match-1521508/full-scorecard"
+      }
+    ]
+  }
+}

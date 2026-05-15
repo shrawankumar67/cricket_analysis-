@@ -1,0 +1,279 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/nasum-ahmed-348049",
+  "scraped_at": "2026-05-11T09:03:33.875145Z",
+  "player_info": {
+    "name": "Nasum Ahmed",
+    "career_span": "INTL CAREER: 2021 - 2026",
+    "full_name": "Nasum Ahmed",
+    "born": "December 05, 1994",
+    "age": "31y 157d",
+    "batting_style": "Left hand Bat",
+    "bowling_style": "Slow Left arm Orthodox",
+    "playing_role": "Bowling Allrounder"
+  },
+  "career_stats": {
+    "heading": "Nasum Ahmed Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "20",
+        "Inns": "19",
+        "Balls": "976",
+        "Runs": "707",
+        "Wkts": "21",
+        "BBI": "3/11",
+        "BBM": "3/11",
+        "Ave": "33.66",
+        "Econ": "4.34",
+        "SR": "46.4",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "49",
+        "Inns": "47",
+        "Balls": "951",
+        "Runs": "1125",
+        "Wkts": "49",
+        "BBI": "4/10",
+        "BBM": "4/10",
+        "Ave": "22.95",
+        "Econ": "7.09",
+        "SR": "19.4",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "39",
+        "Inns": "74",
+        "Balls": "8720",
+        "Runs": "4459",
+        "Wkts": "161",
+        "BBI": "7/43",
+        "BBM": "12/113",
+        "Ave": "27.69",
+        "Econ": "3.06",
+        "SR": "54.1",
+        "4w": "8",
+        "5w": "11",
+        "10w": "2"
+      },
+      {
+        "Format": "List A",
+        "Mat": "122",
+        "Inns": "121",
+        "Balls": "6230",
+        "Runs": "4541",
+        "Wkts": "160",
+        "BBI": "5/22",
+        "BBM": "5/22",
+        "Ave": "28.38",
+        "Econ": "4.37",
+        "SR": "38.9",
+        "4w": "3",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "153",
+        "Inns": "150",
+        "Balls": "3076",
+        "Runs": "3472",
+        "Wkts": "138",
+        "BBI": "5/7",
+        "BBM": "5/7",
+        "Ave": "25.15",
+        "Econ": "6.77",
+        "SR": "22.2",
+        "4w": "3",
+        "5w": "1",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "20",
+        "Inns": "13",
+        "NO": "2",
+        "Runs": "201",
+        "HS": "44",
+        "Ave": "18.27",
+        "BF": "233",
+        "SR": "86.26",
+        "100s": "0",
+        "50s": "0",
+        "4s": "18",
+        "6s": "8",
+        "Ct": "4",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "49",
+        "Inns": "24",
+        "NO": "11",
+        "Runs": "115",
+        "HS": "20",
+        "Ave": "8.84",
+        "BF": "118",
+        "SR": "97.45",
+        "100s": "0",
+        "50s": "0",
+        "4s": "9",
+        "6s": "4",
+        "Ct": "8",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "39",
+        "Inns": "60",
+        "NO": "12",
+        "Runs": "1026",
+        "HS": "85",
+        "Ave": "21.37",
+        "BF": "1885",
+        "SR": "54.42",
+        "100s": "0",
+        "50s": "5",
+        "4s": "135",
+        "6s": "9",
+        "Ct": "14",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "122",
+        "Inns": "84",
+        "NO": "13",
+        "Runs": "836",
+        "HS": "67",
+        "Ave": "11.77",
+        "BF": "1113",
+        "SR": "75.11",
+        "100s": "0",
+        "50s": "1",
+        "4s": "66",
+        "6s": "28",
+        "Ct": "26",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "153",
+        "Inns": "62",
+        "NO": "20",
+        "Runs": "326",
+        "HS": "26",
+        "Ave": "7.76",
+        "BF": "337",
+        "SR": "96.73",
+        "100s": "0",
+        "50s": "0",
+        "4s": "31",
+        "6s": "10",
+        "Ct": "39",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Nasum Ahmed T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "BPL",
+        "Teams": "4 Teams",
+        "Mat": "74",
+        "Inns": "74",
+        "Balls": "1530",
+        "Runs": "1749",
+        "Wkts": "66",
+        "BBI": "5/7",
+        "BBM": "5/7",
+        "Ave": "26.50",
+        "Econ": "6.85",
+        "SR": "23.1",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "BPL",
+        "Teams": "4 Teams",
+        "Mat": "74",
+        "Inns": "26",
+        "NO": "8",
+        "Runs": "123",
+        "HS": "18",
+        "Ave": "6.83",
+        "BF": "128",
+        "SR": "96.09",
+        "100s": "0",
+        "50s": "0",
+        "4s": "16",
+        "6s": "3",
+        "Ct": "19",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {},
+  "recent_matches": {
+    "heading": "Recent Matches of Nasum Ahmed",
+    "matches": [
+      {
+        "Match": "L Rupganj vs Prime Bank",
+        "Bat": "1",
+        "Bowl": "0/22",
+        "Date": "10-May-2026",
+        "Ground": "Savar (3)",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/legends-of-rupganj-vs-prime-bank-cricket-club-16th-match-1535011/full-scorecard"
+      },
+      {
+        "Match": "L Rupganj vs Strikers",
+        "Bat": "2",
+        "Bowl": "0/50",
+        "Date": "07-May-2026",
+        "Ground": "Savar (3)",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/bashundhara-strikers-vs-legends-of-rupganj-10th-match-1535005/full-scorecard"
+      },
+      {
+        "Match": "L Rupganj vs Tigers",
+        "Bat": "--",
+        "Bowl": "2/45",
+        "Date": "04-May-2026",
+        "Ground": "Dhaka",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/legends-of-rupganj-vs-rupganj-tigers-cricket-club-4th-match-1534999/full-scorecard"
+      },
+      {
+        "Match": "East Z (BD) vs South Z (BD)",
+        "Bat": "0",
+        "Bowl": "2/27",
+        "Date": "28-Feb-2026",
+        "Ground": "Bogra",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/bangladesh-cricket-league-one-day-2025-26-1525578/east-zone-bangladesh-vs-south-zone-bangladesh-6th-match-1525585/full-scorecard"
+      },
+      {
+        "Match": "East Z (BD) vs Cent Z (BD)",
+        "Bat": "0",
+        "Bowl": "1/40",
+        "Date": "26-Feb-2026",
+        "Ground": "Bogra",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/bangladesh-cricket-league-one-day-2025-26-1525578/central-zone-bangladesh-vs-east-zone-bangladesh-4th-match-1525583/full-scorecard"
+      }
+    ]
+  }
+}

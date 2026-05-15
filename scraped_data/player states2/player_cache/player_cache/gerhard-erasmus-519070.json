@@ -1,0 +1,301 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/gerhard-erasmus-519070",
+  "scraped_at": "2026-05-11T12:01:42.361893Z",
+  "player_info": {
+    "name": "Gerhard Erasmus",
+    "career_span": "INTL CAREER: 2019 - 2026",
+    "full_name": "Merwe Gerhard Erasmus",
+    "born": "April 11, 1995, Windhoek, Namibia",
+    "age": "31y 30d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Offbreak",
+    "playing_role": "Allrounder"
+  },
+  "career_stats": {
+    "heading": "Gerhard Erasmus Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "67",
+        "Inns": "66",
+        "NO": "5",
+        "Runs": "2268",
+        "HS": "125",
+        "Ave": "37.18",
+        "BF": "2924",
+        "SR": "77.56",
+        "100s": "2",
+        "50s": "18",
+        "4s": "182",
+        "6s": "52",
+        "Ct": "34",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "84",
+        "Inns": "80",
+        "NO": "16",
+        "Runs": "2027",
+        "HS": "100*",
+        "Ave": "31.67",
+        "BF": "1617",
+        "SR": "125.35",
+        "100s": "1",
+        "50s": "14",
+        "4s": "158",
+        "6s": "73",
+        "Ct": "53",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "38",
+        "Inns": "68",
+        "NO": "6",
+        "Runs": "1255",
+        "HS": "192",
+        "Ave": "20.24",
+        "BF": "2844",
+        "SR": "44.12",
+        "100s": "1",
+        "50s": "3",
+        "4s": "149",
+        "6s": "13",
+        "Ct": "24",
+        "St": "2"
+      },
+      {
+        "Format": "List A",
+        "Mat": "124",
+        "Inns": "117",
+        "NO": "13",
+        "Runs": "3685",
+        "HS": "125",
+        "Ave": "35.43",
+        "BF": "4776",
+        "SR": "77.15",
+        "100s": "2",
+        "50s": "29",
+        "4s": "285",
+        "6s": "83",
+        "Ct": "77",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "157",
+        "Inns": "138",
+        "NO": "24",
+        "Runs": "2864",
+        "HS": "100*",
+        "Ave": "25.12",
+        "BF": "2389",
+        "SR": "119.88",
+        "100s": "1",
+        "50s": "16",
+        "4s": "223",
+        "6s": "103",
+        "Ct": "81",
+        "St": "5"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "67",
+        "Inns": "51",
+        "Balls": "1841",
+        "Runs": "1397",
+        "Wkts": "55",
+        "BBI": "5/28",
+        "BBM": "5/28",
+        "Ave": "25.40",
+        "Econ": "4.55",
+        "SR": "33.4",
+        "4w": "1",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "84",
+        "Inns": "62",
+        "Balls": "1053",
+        "Runs": "1054",
+        "Wkts": "65",
+        "BBI": "4/20",
+        "BBM": "4/20",
+        "Ave": "16.21",
+        "Econ": "6.00",
+        "SR": "16.2",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "38",
+        "Inns": "7",
+        "Balls": "146",
+        "Runs": "104",
+        "Wkts": "2",
+        "BBI": "2/46",
+        "BBM": "2/46",
+        "Ave": "52.00",
+        "Econ": "4.27",
+        "SR": "73.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "124",
+        "Inns": "60",
+        "Balls": "2048",
+        "Runs": "1553",
+        "Wkts": "62",
+        "BBI": "5/28",
+        "BBM": "5/28",
+        "Ave": "25.04",
+        "Econ": "4.54",
+        "SR": "33.0",
+        "4w": "1",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "157",
+        "Inns": "79",
+        "Balls": "1275",
+        "Runs": "1353",
+        "Wkts": "71",
+        "BBI": "4/20",
+        "BBM": "4/20",
+        "Ave": "19.05",
+        "Econ": "6.36",
+        "SR": "17.9",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Gerhard Erasmus T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "GG",
+        "Mat": "26",
+        "Inns": "25",
+        "NO": "4",
+        "Runs": "428",
+        "HS": "52",
+        "Ave": "20.38",
+        "BF": "388",
+        "SR": "110.30",
+        "100s": "0",
+        "50s": "2",
+        "4s": "35",
+        "6s": "11",
+        "Ct": "14",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "GG",
+        "Mat": "26",
+        "Inns": "10",
+        "Balls": "126",
+        "Runs": "146",
+        "Wkts": "3",
+        "BBI": "1/1",
+        "BBM": "1/1",
+        "Ave": "48.66",
+        "Econ": "6.95",
+        "SR": "42.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Gerhard Erasmus",
+    "records": [
+      {
+        "rank": "8th\nMost runs in an series by a captain (585)\nOne-Day Internationals",
+        "record": "Most runs in an series by a captain (585)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284224.html"
+      },
+      {
+        "rank": "4th\nMost wickets in a series (35)\nOne-Day Internationals",
+        "record": "Most wickets in a series (35)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283967.html"
+      },
+      {
+        "rank": "7th\nMost catches in a series (12)\nOne-Day Internationals",
+        "record": "Most catches in a series (12)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283630.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Gerhard Erasmus",
+    "matches": [
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "44",
+        "Bowl": "--",
+        "Date": "18-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3819",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-3rd-t20i-1529147/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "47",
+        "Bowl": "0/4",
+        "Date": "17-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3818",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-2nd-t20i-1529146/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "54",
+        "Bowl": "0/24",
+        "Date": "15-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3817",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-1st-t20i-1529145/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "2",
+        "Bowl": "--",
+        "Date": "12-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4950",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-96th-match-1529144/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Oman",
+        "Bat": "26",
+        "Bowl": "0/11",
+        "Date": "10-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4949",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-oman-95th-match-1529143/full-scorecard"
+      }
+    ]
+  }
+}

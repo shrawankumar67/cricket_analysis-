@@ -1,0 +1,246 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/karthik-meiyappan-1058987",
+  "scraped_at": "2026-05-12T07:24:20.463167Z",
+  "player_info": {
+    "name": "Karthik Meiyappan",
+    "career_span": "INTL CAREER: 2019 - 2023",
+    "full_name": "Karthik Palaniapan Meiyappan",
+    "born": "October 08, 2000, Chennai, India",
+    "age": "25y 216d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Legbreak",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Karthik Meiyappan Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "31",
+        "Inns": "31",
+        "Balls": "1208",
+        "Runs": "1114",
+        "Wkts": "37",
+        "BBI": "4/37",
+        "BBM": "4/37",
+        "Ave": "30.10",
+        "Econ": "5.53",
+        "SR": "32.6",
+        "4w": "4",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "15",
+        "Inns": "15",
+        "Balls": "312",
+        "Runs": "367",
+        "Wkts": "23",
+        "BBI": "4/25",
+        "BBM": "4/25",
+        "Ave": "15.95",
+        "Econ": "7.05",
+        "SR": "13.5",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "31",
+        "Inns": "31",
+        "Balls": "1208",
+        "Runs": "1114",
+        "Wkts": "37",
+        "BBI": "4/37",
+        "BBM": "4/37",
+        "Ave": "30.10",
+        "Econ": "5.53",
+        "SR": "32.6",
+        "4w": "4",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "15",
+        "Inns": "15",
+        "Balls": "312",
+        "Runs": "367",
+        "Wkts": "23",
+        "BBI": "4/25",
+        "BBM": "4/25",
+        "Ave": "15.95",
+        "Econ": "7.05",
+        "SR": "13.5",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "31",
+        "Inns": "22",
+        "NO": "4",
+        "Runs": "163",
+        "HS": "24",
+        "Ave": "9.05",
+        "BF": "333",
+        "SR": "48.94",
+        "100s": "0",
+        "50s": "0",
+        "4s": "11",
+        "6s": "0",
+        "Ct": "10",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "15",
+        "Inns": "6",
+        "NO": "4",
+        "Runs": "19",
+        "HS": "12",
+        "Ave": "9.50",
+        "BF": "23",
+        "SR": "82.60",
+        "100s": "0",
+        "50s": "0",
+        "4s": "2",
+        "6s": "0",
+        "Ct": "4",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "31",
+        "Inns": "22",
+        "NO": "4",
+        "Runs": "163",
+        "HS": "24",
+        "Ave": "9.05",
+        "BF": "333",
+        "SR": "48.94",
+        "100s": "0",
+        "50s": "0",
+        "4s": "11",
+        "6s": "0",
+        "Ct": "10",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "15",
+        "Inns": "6",
+        "NO": "4",
+        "Runs": "19",
+        "HS": "12",
+        "Ave": "9.50",
+        "BF": "23",
+        "SR": "82.60",
+        "100s": "0",
+        "50s": "0",
+        "4s": "2",
+        "6s": "0",
+        "Ct": "4",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Karthik Meiyappan T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "SW",
+        "Mat": "2",
+        "Inns": "2",
+        "Balls": "24",
+        "Runs": "41",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "10.25",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "SW",
+        "Mat": "2",
+        "Inns": "-",
+        "NO": "-",
+        "Runs": "-",
+        "HS": "-",
+        "Ave": "-",
+        "BF": "-",
+        "SR": "-",
+        "100s": "-",
+        "50s": "-",
+        "4s": "-",
+        "6s": "-",
+        "Ct": "0",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {},
+  "recent_matches": {
+    "heading": "Recent Matches of Karthik Meiyappan",
+    "matches": [
+      {
+        "Match": "Madurai vs Chepauk",
+        "Bat": "1*",
+        "Bowl": "--",
+        "Date": "28-Jun-2025",
+        "Ground": "Dindigul",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/tamil-nadu-premier-league-2025-1489106/chepauk-super-gillies-vs-siechem-madurai-panthers-25th-match-1489131/full-scorecard"
+      },
+      {
+        "Match": "Madurai vs Trichy",
+        "Bat": "--",
+        "Bowl": "2/24",
+        "Date": "25-Jun-2025",
+        "Ground": "Tirunelveli",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/tamil-nadu-premier-league-2025-1489106/siechem-madurai-panthers-vs-trichy-grand-cholas-23rd-match-1489129/full-scorecard"
+      },
+      {
+        "Match": "Madurai vs Salem",
+        "Bat": "--",
+        "Bowl": "0/42",
+        "Date": "08-Jun-2025",
+        "Ground": "Coimbatore",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/tamil-nadu-premier-league-2025-1489106/siechem-madurai-panthers-vs-skm-salem-spartans-4th-match-1489110/full-scorecard"
+      },
+      {
+        "Match": "U.A.E. vs Bahrain",
+        "Bat": "--",
+        "Bowl": "1/32",
+        "Date": "30-Oct-2023",
+        "Ground": "Mulpani",
+        "Format": "T20I # 2333",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-asia-qualifier-final-2023-24-1405299/bahrain-vs-united-arab-emirates-1st-match-group-b-1405313/full-scorecard"
+      },
+      {
+        "Match": "Vancouver vs Surrey",
+        "Bat": "1*",
+        "Bowl": "2/24",
+        "Date": "04-Aug-2023",
+        "Ground": "Brampton",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/global-t20-canada-2023-1387246/surrey-jaguars-vs-vancouver-knights-qualifier-1-1387274/full-scorecard"
+      }
+    ]
+  }
+}

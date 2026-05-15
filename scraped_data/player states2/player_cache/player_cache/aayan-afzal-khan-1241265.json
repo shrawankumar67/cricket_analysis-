@@ -1,0 +1,246 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/aayan-afzal-khan-1241265",
+  "scraped_at": "2026-05-11T12:07:32.931037Z",
+  "player_info": {
+    "name": "Aayan Afzal Khan",
+    "career_span": "INTL CAREER: 2022 - 2025",
+    "full_name": "Aayan Afzal Khan",
+    "born": "November 15, 2005",
+    "age": "20y 177d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Slow Left arm Orthodox",
+    "playing_role": "Bowling Allrounder"
+  },
+  "career_stats": {
+    "heading": "Aayan Afzal Khan Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "38",
+        "Inns": "38",
+        "Balls": "1973",
+        "Runs": "1358",
+        "Wkts": "50",
+        "BBI": "4/14",
+        "BBM": "4/14",
+        "Ave": "27.16",
+        "Econ": "4.12",
+        "SR": "39.4",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "37",
+        "Inns": "36",
+        "Balls": "782",
+        "Runs": "776",
+        "Wkts": "38",
+        "BBI": "3/7",
+        "BBM": "3/7",
+        "Ave": "20.42",
+        "Econ": "5.95",
+        "SR": "20.5",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "38",
+        "Inns": "38",
+        "Balls": "1973",
+        "Runs": "1358",
+        "Wkts": "50",
+        "BBI": "4/14",
+        "BBM": "4/14",
+        "Ave": "27.16",
+        "Econ": "4.12",
+        "SR": "39.4",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "63",
+        "Inns": "57",
+        "Balls": "1111",
+        "Runs": "1166",
+        "Wkts": "61",
+        "BBI": "4/16",
+        "BBM": "4/16",
+        "Ave": "19.11",
+        "Econ": "6.29",
+        "SR": "18.2",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "38",
+        "Inns": "34",
+        "NO": "8",
+        "Runs": "595",
+        "HS": "94*",
+        "Ave": "22.88",
+        "BF": "818",
+        "SR": "72.73",
+        "100s": "0",
+        "50s": "3",
+        "4s": "55",
+        "6s": "13",
+        "Ct": "3",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "37",
+        "Inns": "18",
+        "NO": "5",
+        "Runs": "172",
+        "HS": "42",
+        "Ave": "13.23",
+        "BF": "183",
+        "SR": "93.98",
+        "100s": "0",
+        "50s": "0",
+        "4s": "12",
+        "6s": "3",
+        "Ct": "6",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "38",
+        "Inns": "34",
+        "NO": "8",
+        "Runs": "595",
+        "HS": "94*",
+        "Ave": "22.88",
+        "BF": "818",
+        "SR": "72.73",
+        "100s": "0",
+        "50s": "3",
+        "4s": "55",
+        "6s": "13",
+        "Ct": "3",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "63",
+        "Inns": "30",
+        "NO": "12",
+        "Runs": "253",
+        "HS": "42",
+        "Ave": "14.05",
+        "BF": "268",
+        "SR": "94.40",
+        "100s": "0",
+        "50s": "0",
+        "4s": "14",
+        "6s": "6",
+        "Ct": "10",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Aayan Afzal Khan T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "GG",
+        "Mat": "35",
+        "Inns": "22",
+        "Balls": "335",
+        "Runs": "368",
+        "Wkts": "24",
+        "BBI": "4/16",
+        "BBM": "4/16",
+        "Ave": "15.33",
+        "Econ": "6.59",
+        "SR": "13.9",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "GG",
+        "Mat": "35",
+        "Inns": "14",
+        "NO": "7",
+        "Runs": "94",
+        "HS": "15",
+        "Ave": "13.42",
+        "BF": "101",
+        "SR": "93.06",
+        "100s": "0",
+        "50s": "0",
+        "4s": "3",
+        "6s": "4",
+        "Ct": "5",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {},
+  "recent_matches": {
+    "heading": "Recent Matches of Aayan Afzal Khan",
+    "matches": [
+      {
+        "Match": "Giants vs KnightRiders",
+        "Bat": "0",
+        "Bowl": "1/34",
+        "Date": "28-Dec-2025",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/gulf-giants-vs-abu-dhabi-knight-riders-30th-match-1501347/full-scorecard"
+      },
+      {
+        "Match": "Giants vs DC",
+        "Bat": "3",
+        "Bowl": "0/26",
+        "Date": "21-Dec-2025",
+        "Ground": "Abu Dhabi",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/dubai-capitals-vs-gulf-giants-23rd-match-1501340/full-scorecard"
+      },
+      {
+        "Match": "Giants vs KnightRiders",
+        "Bat": "9*",
+        "Bowl": "0/26",
+        "Date": "18-Dec-2025",
+        "Ground": "Abu Dhabi",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/abu-dhabi-knight-riders-vs-gulf-giants-19th-match-1501336/full-scorecard"
+      },
+      {
+        "Match": "Giants vs Warriorz",
+        "Bat": "13*",
+        "Bowl": "1/22",
+        "Date": "15-Dec-2025",
+        "Ground": "Sharjah",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/sharjah-warriorz-vs-gulf-giants-16th-match-1501333/full-scorecard"
+      },
+      {
+        "Match": "Giants vs Vipers",
+        "Bat": "--",
+        "Bowl": "--",
+        "Date": "12-Dec-2025",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/desert-vipers-vs-gulf-giants-12th-match-1501329/full-scorecard"
+      }
+    ]
+  }
+}

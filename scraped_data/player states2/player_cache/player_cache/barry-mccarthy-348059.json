@@ -1,0 +1,334 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/barry-mccarthy-348059",
+  "scraped_at": "2026-05-11T13:15:30.820629Z",
+  "player_info": {
+    "name": "Barry McCarthy",
+    "career_span": "INTL CAREER: 2016 - 2026",
+    "full_name": "Barry John McCarthy",
+    "born": "September 13, 1992",
+    "age": "33y 240d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Fast medium",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Barry McCarthy Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "4",
+        "Inns": "7",
+        "Balls": "645",
+        "Runs": "320",
+        "Wkts": "16",
+        "BBI": "4/75",
+        "BBM": "6/97",
+        "Ave": "20.00",
+        "Econ": "2.97",
+        "SR": "40.3",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "48",
+        "Inns": "48",
+        "Balls": "2405",
+        "Runs": "2366",
+        "Wkts": "81",
+        "BBI": "5/46",
+        "BBM": "5/46",
+        "Ave": "29.20",
+        "Econ": "5.90",
+        "SR": "29.6",
+        "4w": "3",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "69",
+        "Inns": "69",
+        "Balls": "1481",
+        "Runs": "2138",
+        "Wkts": "73",
+        "BBI": "4/30",
+        "BBM": "4/30",
+        "Ave": "29.28",
+        "Econ": "8.66",
+        "SR": "20.2",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "28",
+        "Inns": "46",
+        "Balls": "4191",
+        "Runs": "2457",
+        "Wkts": "86",
+        "BBI": "6/63",
+        "BBM": "7/120",
+        "Ave": "28.56",
+        "Econ": "3.51",
+        "SR": "48.7",
+        "4w": "3",
+        "5w": "3",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "81",
+        "Inns": "79",
+        "Balls": "3801",
+        "Runs": "3457",
+        "Wkts": "131",
+        "BBI": "6/39",
+        "BBM": "6/39",
+        "Ave": "26.38",
+        "Econ": "5.45",
+        "SR": "29.0",
+        "4w": "4",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "115",
+        "Inns": "113",
+        "Balls": "2387",
+        "Runs": "3359",
+        "Wkts": "138",
+        "BBI": "5/3",
+        "BBM": "5/3",
+        "Ave": "24.34",
+        "Econ": "8.44",
+        "SR": "17.2",
+        "4w": "6",
+        "5w": "1",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "4",
+        "Inns": "6",
+        "NO": "0",
+        "Runs": "73",
+        "HS": "31",
+        "Ave": "12.16",
+        "BF": "161",
+        "SR": "45.34",
+        "100s": "0",
+        "50s": "0",
+        "4s": "6",
+        "6s": "1",
+        "Ct": "1",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "48",
+        "Inns": "31",
+        "NO": "7",
+        "Runs": "220",
+        "HS": "41",
+        "Ave": "9.16",
+        "BF": "357",
+        "SR": "61.62",
+        "100s": "0",
+        "50s": "0",
+        "4s": "18",
+        "6s": "3",
+        "Ct": "15",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "69",
+        "Inns": "41",
+        "NO": "16",
+        "Runs": "301",
+        "HS": "51*",
+        "Ave": "12.04",
+        "BF": "262",
+        "SR": "114.88",
+        "100s": "0",
+        "50s": "1",
+        "4s": "19",
+        "6s": "16",
+        "Ct": "17",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "28",
+        "Inns": "41",
+        "NO": "9",
+        "Runs": "603",
+        "HS": "51*",
+        "Ave": "18.84",
+        "BF": "1213",
+        "SR": "49.71",
+        "100s": "0",
+        "50s": "1",
+        "4s": "70",
+        "6s": "7",
+        "Ct": "11",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "81",
+        "Inns": "55",
+        "NO": "15",
+        "Runs": "751",
+        "HS": "110",
+        "Ave": "18.77",
+        "BF": "797",
+        "SR": "94.22",
+        "100s": "1",
+        "50s": "0",
+        "4s": "54",
+        "6s": "34",
+        "Ct": "23",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "115",
+        "Inns": "63",
+        "NO": "24",
+        "Runs": "434",
+        "HS": "51*",
+        "Ave": "11.12",
+        "BF": "376",
+        "SR": "115.42",
+        "100s": "0",
+        "50s": "1",
+        "4s": "29",
+        "6s": "21",
+        "Ct": "29",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Barry McCarthy T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "DUR",
+        "Mat": "14",
+        "Inns": "13",
+        "Balls": "249",
+        "Runs": "360",
+        "Wkts": "17",
+        "BBI": "4/31",
+        "BBM": "4/31",
+        "Ave": "21.17",
+        "Econ": "8.67",
+        "SR": "14.6",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "DUR",
+        "Mat": "14",
+        "Inns": "5",
+        "NO": "2",
+        "Runs": "10",
+        "HS": "7*",
+        "Ave": "3.33",
+        "BF": "14",
+        "SR": "71.42",
+        "100s": "0",
+        "50s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Ct": "1",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Barry McCarthy",
+    "records": [
+      {
+        "rank": "8th\nFastest to 50 wickets (25)\nOne-Day Internationals",
+        "record": "Fastest to 50 wickets (25)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283529.html"
+      },
+      {
+        "rank": "6th\nBest figures in a innings on debut (4)\nTwenty20 Internationals",
+        "record": "Best figures in a innings on debut (4)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283833.html"
+      },
+      {
+        "rank": "8th\nMost runs conceded in an innings (69)\nTwenty20 Internationals",
+        "record": "Most runs conceded in an innings (69)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283749.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Barry McCarthy",
+    "matches": [
+      {
+        "Match": "Ireland vs Oman",
+        "Bat": "--",
+        "Bowl": "2/32",
+        "Date": "14-Feb-2026",
+        "Ground": "Colombo (SSC)",
+        "Format": "T20I # 3708",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/ireland-vs-oman-22nd-match-group-b-1512740/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs Australia",
+        "Bat": "2",
+        "Bowl": "0/37",
+        "Date": "11-Feb-2026",
+        "Ground": "Colombo (RPS)",
+        "Format": "T20I # 3698",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/australia-vs-ireland-14th-match-group-b-1512732/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs Sri Lanka",
+        "Bat": "0*",
+        "Bowl": "2/40",
+        "Date": "08-Feb-2026",
+        "Ground": "Colombo (RPS)",
+        "Format": "T20I # 3689",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/sri-lanka-vs-ireland-6th-match-group-b-1512724/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs U.A.E.",
+        "Bat": "--",
+        "Bowl": "2/33",
+        "Date": "31-Jan-2026",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20I # 3677",
+        "scorecard_url": "https://www.espncricinfo.com/series/ireland-in-united-arab-emirates-2025-26-1519123/united-arab-emirates-vs-ireland-2nd-t20i-1519140/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs U.A.E.",
+        "Bat": "--",
+        "Bowl": "2/26",
+        "Date": "29-Jan-2026",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20I # 3674",
+        "scorecard_url": "https://www.espncricinfo.com/series/ireland-in-united-arab-emirates-2025-26-1519123/united-arab-emirates-vs-ireland-1st-t20i-1519139/full-scorecard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/pramod-madushan-826689",
+  "scraped_at": "2026-05-11T11:55:06.550061Z",
+  "player_info": {
+    "name": "Pramod Madushan",
+    "career_span": "INTL CAREER: 2022 - 2026",
+    "full_name": "Pramod Madushan Liyanagamage",
+    "born": "December 14, 1993, Hambantota",
+    "age": "32y 148d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Medium fast",
+    "playing_role": "Bowler",
+    "education": "Theraputta National School, Hambantotha"
+  },
+  "career_stats": {
+    "heading": "Pramod Madushan Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "13",
+        "Inns": "13",
+        "Balls": "522",
+        "Runs": "603",
+        "Wkts": "16",
+        "BBI": "4/75",
+        "BBM": "4/75",
+        "Ave": "37.68",
+        "Econ": "6.93",
+        "SR": "32.6",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "9",
+        "Inns": "9",
+        "Balls": "169",
+        "Runs": "249",
+        "Wkts": "12",
+        "BBI": "4/34",
+        "BBM": "4/34",
+        "Ave": "20.75",
+        "Econ": "8.84",
+        "SR": "14.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "46",
+        "Inns": "73",
+        "Balls": "4986",
+        "Runs": "3354",
+        "Wkts": "96",
+        "BBI": "5/69",
+        "BBM": "8/151",
+        "Ave": "34.93",
+        "Econ": "4.03",
+        "SR": "51.9",
+        "4w": "6",
+        "5w": "3",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "94",
+        "Inns": "93",
+        "Balls": "3456",
+        "Runs": "3196",
+        "Wkts": "116",
+        "BBI": "5/48",
+        "BBM": "5/48",
+        "Ave": "27.55",
+        "Econ": "5.54",
+        "SR": "29.7",
+        "4w": "5",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "67",
+        "Inns": "63",
+        "Balls": "1190",
+        "Runs": "1612",
+        "Wkts": "72",
+        "BBI": "4/27",
+        "BBM": "4/27",
+        "Ave": "22.38",
+        "Econ": "8.12",
+        "SR": "16.5",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "13",
+        "Inns": "9",
+        "NO": "2",
+        "Runs": "53",
+        "HS": "15",
+        "Ave": "7.57",
+        "BF": "120",
+        "SR": "44.16",
+        "100s": "0",
+        "50s": "0",
+        "4s": "6",
+        "6s": "0",
+        "Ct": "4",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "9",
+        "Inns": "3",
+        "NO": "1",
+        "Runs": "2",
+        "HS": "1*",
+        "Ave": "1.00",
+        "BF": "4",
+        "SR": "50.00",
+        "100s": "0",
+        "50s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Ct": "4",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "46",
+        "Inns": "55",
+        "NO": "10",
+        "Runs": "495",
+        "HS": "45",
+        "Ave": "11.00",
+        "BF": "1290",
+        "SR": "38.37",
+        "100s": "0",
+        "50s": "0",
+        "4s": "54",
+        "6s": "3",
+        "Ct": "14",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "94",
+        "Inns": "59",
+        "NO": "30",
+        "Runs": "338",
+        "HS": "27*",
+        "Ave": "11.65",
+        "BF": "638",
+        "SR": "52.97",
+        "100s": "0",
+        "50s": "0",
+        "4s": "22",
+        "6s": "3",
+        "Ct": "27",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "67",
+        "Inns": "26",
+        "NO": "11",
+        "Runs": "114",
+        "HS": "25",
+        "Ave": "7.60",
+        "BF": "130",
+        "SR": "87.69",
+        "100s": "0",
+        "50s": "0",
+        "4s": "11",
+        "6s": "1",
+        "Ct": "19",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Pramod Madushan T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "LPL",
+        "Teams": "3 Teams",
+        "Mat": "16",
+        "Inns": "15",
+        "Balls": "277",
+        "Runs": "451",
+        "Wkts": "14",
+        "BBI": "3/17",
+        "BBM": "3/17",
+        "Ave": "32.21",
+        "Econ": "9.76",
+        "SR": "19.7",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "LPL",
+        "Teams": "3 Teams",
+        "Mat": "16",
+        "Inns": "7",
+        "NO": "5",
+        "Runs": "53",
+        "HS": "23*",
+        "Ave": "26.50",
+        "BF": "57",
+        "SR": "92.98",
+        "100s": "0",
+        "50s": "0",
+        "4s": "7",
+        "6s": "0",
+        "Ct": "4",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {},
+  "recent_matches": {
+    "heading": "Recent Matches of Pramod Madushan",
+    "matches": [
+      {
+        "Match": "Colombo vs Dambulla",
+        "Bat": "3 & 5",
+        "Bowl": "1/39 & 2/48",
+        "Date": "04-May-2026",
+        "Ground": "Colombo (RPS)",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/national-super-league-4-day-tournament-2026-1529383/dambulla-vs-colombo-final-1529391/full-scorecard"
+      },
+      {
+        "Match": "Colombo vs Galle",
+        "Bat": "28 & 8",
+        "Bowl": "4/36 & 1/41",
+        "Date": "25-Apr-2026",
+        "Ground": "Dambulla",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/national-super-league-4-day-tournament-2026-1529383/galle-vs-colombo-6th-match-1529390/full-scorecard"
+      },
+      {
+        "Match": "Colombo vs Kandy",
+        "Bat": "7",
+        "Bowl": "2/62",
+        "Date": "19-Apr-2026",
+        "Ground": "Dambulla",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/national-super-league-4-day-tournament-2026-1529383/colombo-vs-kandy-3rd-match-1529387/full-scorecard"
+      },
+      {
+        "Match": "Sri Lanka A vs NZ A",
+        "Bat": "12*",
+        "Bowl": "0/15",
+        "Date": "08-Apr-2026",
+        "Ground": "Hambantota",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/new-zealand-a-in-sri-lanka-2026-1529483/sri-lanka-a-vs-new-zealand-a-2nd-unofficial-odi-1529487/full-scorecard"
+      },
+      {
+        "Match": "Sri Lanka A vs NZ A",
+        "Bat": "4",
+        "Bowl": "0/25",
+        "Date": "05-Apr-2026",
+        "Ground": "Galle",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/new-zealand-a-in-sri-lanka-2026-1529483/sri-lanka-a-vs-new-zealand-a-1st-unofficial-odi-1529486/full-scorecard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/hardik-pandya-625371",
+  "scraped_at": "2026-05-11T12:08:45.054134Z",
+  "player_info": {
+    "name": "Hardik Pandya",
+    "career_span": "INTL CAREER: 2016 - 2026",
+    "full_name": "Hardik Himanshu Pandya",
+    "born": "October 11, 1993, Choryasi, Gujarat",
+    "age": "32y 212d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Medium fast",
+    "playing_role": "Allrounder"
+  },
+  "career_stats": {
+    "heading": "Hardik Pandya Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "11",
+        "Inns": "18",
+        "NO": "1",
+        "Runs": "532",
+        "HS": "108",
+        "Ave": "31.29",
+        "BF": "720",
+        "SR": "73.88",
+        "100s": "1",
+        "50s": "4",
+        "4s": "68",
+        "6s": "12",
+        "Ct": "7",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "94",
+        "Inns": "68",
+        "NO": "10",
+        "Runs": "1904",
+        "HS": "92*",
+        "Ave": "32.82",
+        "BF": "1717",
+        "SR": "110.89",
+        "100s": "0",
+        "50s": "11",
+        "4s": "141",
+        "6s": "76",
+        "Ct": "35",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "138",
+        "Inns": "109",
+        "NO": "28",
+        "Runs": "2288",
+        "HS": "71*",
+        "Ave": "28.24",
+        "BF": "1568",
+        "SR": "145.91",
+        "100s": "0",
+        "50s": "9",
+        "4s": "168",
+        "6s": "126",
+        "Ct": "64",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "29",
+        "Inns": "46",
+        "NO": "1",
+        "Runs": "1351",
+        "HS": "108",
+        "Ave": "30.02",
+        "BF": "2382",
+        "SR": "56.71",
+        "100s": "1",
+        "50s": "10",
+        "4s": "167",
+        "6s": "24",
+        "Ct": "14",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "120",
+        "Inns": "90",
+        "NO": "15",
+        "Runs": "2457",
+        "HS": "133",
+        "Ave": "32.76",
+        "BF": "2241",
+        "SR": "109.63",
+        "100s": "1",
+        "50s": "14",
+        "4s": "171",
+        "6s": "106",
+        "Ct": "48",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "336",
+        "Inns": "292",
+        "NO": "80",
+        "Runs": "6284",
+        "HS": "91",
+        "Ave": "29.64",
+        "BF": "4357",
+        "SR": "144.22",
+        "100s": "0",
+        "50s": "26",
+        "4s": "470",
+        "6s": "337",
+        "Ct": "154",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "11",
+        "Inns": "19",
+        "Balls": "937",
+        "Runs": "528",
+        "Wkts": "17",
+        "BBI": "5/28",
+        "BBM": "6/50",
+        "Ave": "31.05",
+        "Econ": "3.38",
+        "SR": "55.1",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "94",
+        "Inns": "88",
+        "Balls": "3460",
+        "Runs": "3231",
+        "Wkts": "91",
+        "BBI": "4/24",
+        "BBM": "4/24",
+        "Ave": "35.50",
+        "Econ": "5.60",
+        "SR": "38.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "138",
+        "Inns": "125",
+        "Balls": "2225",
+        "Runs": "3093",
+        "Wkts": "114",
+        "BBI": "4/16",
+        "BBM": "4/16",
+        "Ave": "27.13",
+        "Econ": "8.34",
+        "SR": "19.5",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "29",
+        "Inns": "39",
+        "Balls": "2694",
+        "Runs": "1486",
+        "Wkts": "48",
+        "BBI": "5/28",
+        "BBM": "8/91",
+        "Ave": "30.95",
+        "Econ": "3.30",
+        "SR": "56.1",
+        "4w": "0",
+        "5w": "3",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "120",
+        "Inns": "107",
+        "Balls": "4402",
+        "Runs": "4015",
+        "Wkts": "113",
+        "BBI": "4/24",
+        "BBM": "4/24",
+        "Ave": "35.53",
+        "Econ": "5.47",
+        "SR": "38.9",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "336",
+        "Inns": "275",
+        "Balls": "4679",
+        "Runs": "6657",
+        "Wkts": "230",
+        "BBI": "5/36",
+        "BBM": "5/36",
+        "Ave": "28.94",
+        "Econ": "8.53",
+        "SR": "20.3",
+        "4w": "3",
+        "5w": "1",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Hardik Pandya T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "IPL",
+        "Teams": "2 Teams",
+        "Mat": "160",
+        "Inns": "148",
+        "NO": "44",
+        "Runs": "2895",
+        "HS": "91",
+        "Ave": "27.83",
+        "BF": "1978",
+        "SR": "146.35",
+        "100s": "0",
+        "50s": "10",
+        "4s": "223",
+        "6s": "152",
+        "Ct": "74",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "IPL",
+        "Teams": "2 Teams",
+        "Mat": "160",
+        "Inns": "115",
+        "Balls": "1752",
+        "Runs": "2738",
+        "Wkts": "82",
+        "BBI": "5/36",
+        "BBM": "5/36",
+        "Ave": "33.39",
+        "Econ": "9.37",
+        "SR": "21.3",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Hardik Pandya",
+    "records": [
+      {
+        "rank": "3rd\nOutstanding bowling analyses in an innings (3/3)\nOne-Day Internationals",
+        "record": "Outstanding bowling analyses in an innings (3/3)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283953.html"
+      },
+      {
+        "rank": "7th\nMost runs conceded in career (3093)\nTwenty20 Internationals",
+        "record": "Most runs conceded in career (3093)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283760.html"
+      },
+      {
+        "rank": "3rd\nMost wickets taken caught by a wicketkeeper (23)\nTwenty20 Internationals",
+        "record": "Most wickets taken caught by a wicketkeeper (23)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283690.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Hardik Pandya",
+    "matches": [
+      {
+        "Match": "MI vs CSK",
+        "Bat": "18",
+        "Bowl": "0/17",
+        "Date": "02-May-2026",
+        "Ground": "Chennai",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/chennai-super-kings-vs-mumbai-indians-44th-match-1529287/full-scorecard"
+      },
+      {
+        "Match": "MI vs SRH",
+        "Bat": "31",
+        "Bowl": "1/39",
+        "Date": "29-Apr-2026",
+        "Ground": "Wankhede",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/mumbai-indians-vs-sunrisers-hyderabad-41st-match-1529284/full-scorecard"
+      },
+      {
+        "Match": "MI vs CSK",
+        "Bat": "1",
+        "Bowl": "0/38",
+        "Date": "23-Apr-2026",
+        "Ground": "Wankhede",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/mumbai-indians-vs-chennai-super-kings-33rd-match-1529276/full-scorecard"
+      },
+      {
+        "Match": "MI vs GT",
+        "Bat": "15",
+        "Bowl": "1/18",
+        "Date": "20-Apr-2026",
+        "Ground": "Ahmedabad",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/gujarat-titans-vs-mumbai-indians-30th-match-1529273/full-scorecard"
+      },
+      {
+        "Match": "MI vs PBKS",
+        "Bat": "14",
+        "Bowl": "0/39",
+        "Date": "16-Apr-2026",
+        "Ground": "Wankhede",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/mumbai-indians-vs-punjab-kings-24th-match-1529267/full-scorecard"
+      }
+    ]
+  }
+}

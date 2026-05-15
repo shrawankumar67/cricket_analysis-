@@ -1,0 +1,368 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/muhammad-waseem-1241277",
+  "scraped_at": "2026-05-11T09:20:41.066976Z",
+  "player_info": {
+    "name": "Muhammad Waseem",
+    "career_span": "INTL CAREER: 2021 - 2026",
+    "full_name": "Muhammad Waseem",
+    "born": "February 12, 1994",
+    "age": "32y 88d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Medium",
+    "playing_role": "Opening Batter"
+  },
+  "career_stats": {
+    "heading": "Muhammad Waseem Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "69",
+        "Inns": "69",
+        "NO": "0",
+        "Runs": "1745",
+        "HS": "119",
+        "Ave": "25.28",
+        "BF": "2000",
+        "SR": "87.25",
+        "100s": "1",
+        "50s": "9",
+        "4s": "144",
+        "6s": "83",
+        "Ct": "33",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "99",
+        "Inns": "99",
+        "NO": "6",
+        "Runs": "3371",
+        "HS": "112",
+        "Ave": "36.24",
+        "BF": "2233",
+        "SR": "150.96",
+        "100s": "3",
+        "50s": "26",
+        "4s": "282",
+        "6s": "196",
+        "Ct": "76",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "69",
+        "Inns": "69",
+        "NO": "0",
+        "Runs": "1745",
+        "HS": "119",
+        "Ave": "25.28",
+        "BF": "2000",
+        "SR": "87.25",
+        "100s": "1",
+        "50s": "9",
+        "4s": "144",
+        "6s": "83",
+        "Ct": "33",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "150",
+        "Inns": "150",
+        "NO": "11",
+        "Runs": "4678",
+        "HS": "112",
+        "Ave": "33.65",
+        "BF": "3174",
+        "SR": "147.38",
+        "100s": "3",
+        "50s": "32",
+        "4s": "391",
+        "6s": "263",
+        "Ct": "106",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "69",
+        "Inns": "7",
+        "Balls": "71",
+        "Runs": "92",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "7.77",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "99",
+        "Inns": "9",
+        "Balls": "76",
+        "Runs": "141",
+        "Wkts": "5",
+        "BBI": "2/13",
+        "BBM": "2/13",
+        "Ave": "28.20",
+        "Econ": "11.13",
+        "SR": "15.2",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "69",
+        "Inns": "7",
+        "Balls": "71",
+        "Runs": "92",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "7.77",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "150",
+        "Inns": "9",
+        "Balls": "76",
+        "Runs": "141",
+        "Wkts": "5",
+        "BBI": "2/13",
+        "BBM": "2/13",
+        "Ave": "28.20",
+        "Econ": "11.13",
+        "SR": "15.2",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Muhammad Waseem T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "PSL",
+        "Teams": "KK",
+        "Mat": "5",
+        "Inns": "5",
+        "NO": "0",
+        "Runs": "86",
+        "HS": "38",
+        "Ave": "17.20",
+        "BF": "73",
+        "SR": "117.80",
+        "100s": "0",
+        "50s": "0",
+        "4s": "9",
+        "6s": "3",
+        "Ct": "3",
+        "St": "0"
+      },
+      {
+        "Tournament": "BPL",
+        "Teams": "2 Teams",
+        "Mat": "5",
+        "Inns": "5",
+        "NO": "1",
+        "Runs": "189",
+        "HS": "87*",
+        "Ave": "47.25",
+        "BF": "128",
+        "SR": "147.65",
+        "100s": "0",
+        "50s": "2",
+        "4s": "14",
+        "6s": "11",
+        "Ct": "2",
+        "St": "0"
+      },
+      {
+        "Tournament": "ILT20",
+        "Teams": "MIE",
+        "Mat": "46",
+        "Inns": "46",
+        "NO": "3",
+        "Runs": "1241",
+        "HS": "89*",
+        "Ave": "28.86",
+        "BF": "901",
+        "SR": "137.73",
+        "100s": "0",
+        "50s": "6",
+        "4s": "99",
+        "6s": "68",
+        "Ct": "24",
+        "St": "0"
+      },
+      {
+        "Tournament": "LPL",
+        "Teams": "CLS",
+        "Mat": "6",
+        "Inns": "6",
+        "NO": "1",
+        "Runs": "158",
+        "HS": "50",
+        "Ave": "31.60",
+        "BF": "104",
+        "SR": "151.92",
+        "100s": "0",
+        "50s": "1",
+        "4s": "13",
+        "6s": "9",
+        "Ct": "8",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "PSL",
+        "Teams": "KK",
+        "Mat": "5",
+        "Inns": "-",
+        "Balls": "-",
+        "Runs": "-",
+        "Wkts": "-",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "-",
+        "SR": "-",
+        "4w": "-",
+        "5w": "-",
+        "10w": "-"
+      },
+      {
+        "Tournament": "BPL",
+        "Teams": "2 Teams",
+        "Mat": "5",
+        "Inns": "-",
+        "Balls": "-",
+        "Runs": "-",
+        "Wkts": "-",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "-",
+        "SR": "-",
+        "4w": "-",
+        "5w": "-",
+        "10w": "-"
+      },
+      {
+        "Tournament": "ILT20",
+        "Teams": "MIE",
+        "Mat": "46",
+        "Inns": "2",
+        "Balls": "12",
+        "Runs": "30",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "15.00",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Tournament": "LPL",
+        "Teams": "CLS",
+        "Mat": "6",
+        "Inns": "-",
+        "Balls": "-",
+        "Runs": "-",
+        "Wkts": "-",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "-",
+        "SR": "-",
+        "4w": "-",
+        "5w": "-",
+        "10w": "-"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Muhammad Waseem",
+    "records": [
+      {
+        "rank": "3rd\nMost consecutive matches for a team (91)\nTwenty20 Internationals",
+        "record": "Most consecutive matches for a team (91)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283482.html"
+      },
+      {
+        "rank": "6th\nMost matches as captain (73)\nTwenty20 Internationals",
+        "record": "Most matches as captain (73)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283428.html"
+      },
+      {
+        "rank": "8th\nMost runs in career (3371)\nTwenty20 Internationals",
+        "record": "Most runs in career (3371)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/282827.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Muhammad Waseem",
+    "matches": [
+      {
+        "Match": "U.A.E. vs Oman",
+        "Bat": "9",
+        "Date": "03-May-2026",
+        "Ground": "Kirtipur",
+        "Format": "ODI # 4958",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/oman-vs-united-arab-emirates-101st-match-1531700/full-scorecard"
+      },
+      {
+        "Match": "U.A.E. vs Nepal",
+        "Bat": "1",
+        "Date": "01-May-2026",
+        "Ground": "Kirtipur",
+        "Format": "ODI # 4957",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/nepal-vs-united-arab-emirates-100th-match-1531699/full-scorecard"
+      },
+      {
+        "Match": "U.A.E. vs Oman",
+        "Bat": "3",
+        "Date": "27-Apr-2026",
+        "Ground": "Kirtipur",
+        "Format": "ODI # 4955",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/oman-vs-united-arab-emirates-98th-match-1531697/full-scorecard"
+      },
+      {
+        "Match": "U.A.E. vs Nepal",
+        "Bat": "34",
+        "Date": "25-Apr-2026",
+        "Ground": "Kirtipur",
+        "Format": "ODI # 4954",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/nepal-vs-united-arab-emirates-97th-match-1531696/full-scorecard"
+      },
+      {
+        "Match": "U.A.E. vs Nepal",
+        "Bat": "0",
+        "Date": "21-Apr-2026",
+        "Ground": "Kirtipur",
+        "Format": "T20I # 3821",
+        "scorecard_url": "https://www.espncricinfo.com/series/united-arab-emirates-in-nepal-2026-1531686/nepal-vs-united-arab-emirates-2nd-t20i-1531695/full-scorecard"
+      }
+    ]
+  }
+}

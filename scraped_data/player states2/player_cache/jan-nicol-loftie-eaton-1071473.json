@@ -1,0 +1,266 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/jan-nicol-loftie-eaton-1071473",
+  "scraped_at": "2026-05-11T09:05:58.530866Z",
+  "player_info": {
+    "name": "Jan Nicol Loftie-Eaton",
+    "career_span": "INTL CAREER: 2021 - 2026",
+    "full_name": "Jan Nicol Loftie-Eaton",
+    "born": "March 15, 2001",
+    "age": "25y 57d",
+    "batting_style": "Left hand Bat",
+    "bowling_style": "Right arm Medium, Legbreak",
+    "playing_role": "Batting Allrounder",
+    "education": "Paul Roos Gymnansium"
+  },
+  "career_stats": {
+    "heading": "Jan Nicol Loftie-Eaton Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "51",
+        "Inns": "47",
+        "NO": "7",
+        "Runs": "1113",
+        "HS": "73",
+        "Ave": "27.82",
+        "BF": "1460",
+        "SR": "76.23",
+        "100s": "0",
+        "50s": "7",
+        "4s": "86",
+        "6s": "23",
+        "Ct": "32",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "58",
+        "Inns": "45",
+        "NO": "6",
+        "Runs": "780",
+        "HS": "101",
+        "Ave": "20.00",
+        "BF": "572",
+        "SR": "136.36",
+        "100s": "1",
+        "50s": "1",
+        "4s": "74",
+        "6s": "34",
+        "Ct": "28",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "1",
+        "Inns": "2",
+        "NO": "0",
+        "Runs": "8",
+        "HS": "8",
+        "Ave": "4.00",
+        "BF": "28",
+        "SR": "28.57",
+        "100s": "0",
+        "50s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Ct": "3",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "56",
+        "Inns": "52",
+        "NO": "7",
+        "Runs": "1268",
+        "HS": "73",
+        "Ave": "28.17",
+        "BF": "1693",
+        "SR": "74.89",
+        "100s": "0",
+        "50s": "9",
+        "4s": "102",
+        "6s": "24",
+        "Ct": "33",
+        "St": "1"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "70",
+        "Inns": "55",
+        "NO": "8",
+        "Runs": "973",
+        "HS": "101",
+        "Ave": "20.70",
+        "BF": "708",
+        "SR": "137.42",
+        "100s": "1",
+        "50s": "2",
+        "4s": "86",
+        "6s": "46",
+        "Ct": "29",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "51",
+        "Inns": "32",
+        "Balls": "813",
+        "Runs": "715",
+        "Wkts": "29",
+        "BBI": "4/34",
+        "BBM": "4/34",
+        "Ave": "24.65",
+        "Econ": "5.27",
+        "SR": "28.0",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "58",
+        "Inns": "33",
+        "Balls": "434",
+        "Runs": "550",
+        "Wkts": "24",
+        "BBI": "4/10",
+        "BBM": "4/10",
+        "Ave": "22.91",
+        "Econ": "7.60",
+        "SR": "18.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "1",
+        "Inns": "-",
+        "Balls": "-",
+        "Runs": "-",
+        "Wkts": "-",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "-",
+        "SR": "-",
+        "4w": "-",
+        "5w": "-",
+        "10w": "-"
+      },
+      {
+        "Format": "List A",
+        "Mat": "56",
+        "Inns": "33",
+        "Balls": "831",
+        "Runs": "736",
+        "Wkts": "29",
+        "BBI": "4/34",
+        "BBM": "4/34",
+        "Ave": "25.37",
+        "Econ": "5.31",
+        "SR": "28.6",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "70",
+        "Inns": "42",
+        "Balls": "560",
+        "Runs": "751",
+        "Wkts": "28",
+        "BBI": "4/10",
+        "BBM": "4/10",
+        "Ave": "26.82",
+        "Econ": "8.04",
+        "SR": "20.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {},
+  "records": {
+    "heading": "Records of Jan Nicol Loftie-Eaton",
+    "records": [
+      {
+        "rank": "1st\nMost catches in a series (15)\nOne-Day Internationals",
+        "record": "Most catches in a series (15)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283630.html"
+      },
+      {
+        "rank": "250 runs and 10 wickets in a series\nOne-Day Internationals",
+        "record": "250 runs and 10 wickets in a series",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/302543.html"
+      },
+      {
+        "rank": "9th\nMost runs in an innings (by batting position) (101)\nTwenty20 Internationals",
+        "record": "Most runs in an innings (by batting position) (101)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284241.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Jan Nicol Loftie-Eaton",
+    "matches": [
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "17",
+        "Bowl": "--",
+        "Wkt": "2c/0s",
+        "Date": "18-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3819",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-3rd-t20i-1529147/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "13",
+        "Bowl": "--",
+        "Wkt": "--",
+        "Date": "17-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3818",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-2nd-t20i-1529146/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "6",
+        "Bowl": "0/30",
+        "Wkt": "--",
+        "Date": "15-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3817",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-1st-t20i-1529145/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Pakistan",
+        "Bat": "5",
+        "Bowl": "--",
+        "Wkt": "--",
+        "Date": "18-Feb-2026",
+        "Ground": "Colombo (SSC)",
+        "Format": "T20I # 3722",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/namibia-vs-pakistan-35th-match-group-a-1512753/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs U.S.A.",
+        "Bat": "28",
+        "Bowl": "0/5",
+        "Wkt": "--",
+        "Date": "15-Feb-2026",
+        "Ground": "Chennai",
+        "Format": "T20I # 3713",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/namibia-vs-united-states-of-america-26th-match-group-a-1512744/full-scorecard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/simi-singh-1005257",
+  "scraped_at": "2026-05-11T11:52:35.570770Z",
+  "player_info": {
+    "name": "Simi Singh",
+    "career_span": "INTL CAREER: 2017 - 2022",
+    "full_name": "Simi Singh",
+    "born": "February 04, 1987, Bathlana, Punjab, India",
+    "age": "39y 96d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Offbreak, Legbreak Googly",
+    "playing_role": "Bowling Allrounder"
+  },
+  "career_stats": {
+    "heading": "Simi Singh Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "35",
+        "Inns": "30",
+        "Balls": "1519",
+        "Runs": "1011",
+        "Wkts": "39",
+        "BBI": "5/10",
+        "BBM": "5/10",
+        "Ave": "25.92",
+        "Econ": "3.99",
+        "SR": "38.9",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "53",
+        "Inns": "53",
+        "Balls": "965",
+        "Runs": "1225",
+        "Wkts": "44",
+        "BBI": "3/9",
+        "BBM": "3/9",
+        "Ave": "27.84",
+        "Econ": "7.61",
+        "SR": "21.9",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "13",
+        "Inns": "18",
+        "Balls": "1785",
+        "Runs": "682",
+        "Wkts": "27",
+        "BBI": "5/38",
+        "BBM": "8/62",
+        "Ave": "25.25",
+        "Econ": "2.29",
+        "SR": "66.1",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "79",
+        "Inns": "67",
+        "Balls": "3239",
+        "Runs": "2309",
+        "Wkts": "84",
+        "BBI": "5/10",
+        "BBM": "5/10",
+        "Ave": "27.48",
+        "Econ": "4.27",
+        "SR": "38.5",
+        "4w": "3",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "90",
+        "Inns": "89",
+        "Balls": "1662",
+        "Runs": "2019",
+        "Wkts": "91",
+        "BBI": "4/18",
+        "BBM": "4/18",
+        "Ave": "22.18",
+        "Econ": "7.28",
+        "SR": "18.2",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "35",
+        "Inns": "30",
+        "NO": "4",
+        "Runs": "593",
+        "HS": "100*",
+        "Ave": "22.80",
+        "BF": "815",
+        "SR": "72.76",
+        "100s": "1",
+        "50s": "1",
+        "4s": "47",
+        "6s": "7",
+        "Ct": "13",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "53",
+        "Inns": "40",
+        "NO": "11",
+        "Runs": "296",
+        "HS": "57*",
+        "Ave": "10.20",
+        "BF": "273",
+        "SR": "108.42",
+        "100s": "0",
+        "50s": "1",
+        "4s": "18",
+        "6s": "8",
+        "Ct": "16",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "13",
+        "Inns": "19",
+        "NO": "2",
+        "Runs": "612",
+        "HS": "121",
+        "Ave": "36.00",
+        "BF": "998",
+        "SR": "61.32",
+        "100s": "2",
+        "50s": "2",
+        "4s": "74",
+        "6s": "10",
+        "Ct": "6",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "79",
+        "Inns": "71",
+        "NO": "13",
+        "Runs": "1614",
+        "HS": "121*",
+        "Ave": "27.82",
+        "BF": "1960",
+        "SR": "82.34",
+        "100s": "2",
+        "50s": "6",
+        "4s": "134",
+        "6s": "37",
+        "Ct": "28",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "90",
+        "Inns": "73",
+        "NO": "14",
+        "Runs": "1181",
+        "HS": "109",
+        "Ave": "20.01",
+        "BF": "927",
+        "SR": "127.40",
+        "100s": "1",
+        "50s": "5",
+        "4s": "96",
+        "6s": "40",
+        "Ct": "29",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {},
+  "records": {
+    "heading": "Records of Simi Singh",
+    "records": [
+      {
+        "rank": "1st\nMost runs in an innings (by batting position) (100*)\nOne-Day Internationals",
+        "record": "Most runs in an innings (by batting position) (100*)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284242.html"
+      },
+      {
+        "rank": "7th\nOutstanding bowling analyses in an innings (5/10)\nOne-Day Internationals",
+        "record": "Outstanding bowling analyses in an innings (5/10)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283953.html"
+      },
+      {
+        "rank": "A fifty and five wickets in an innings\nOne-Day Internationals",
+        "record": "A fifty and five wickets in an innings",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/282798.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Simi Singh",
+    "matches": [
+      {
+        "Match": "Leinster vs Knights",
+        "Bat": "1",
+        "Bowl": "1/37",
+        "Date": "05-Sep-2023",
+        "Ground": "Belfast",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/cricket-ireland-inter-provincial-limited-over-cup-2023-1375520/leinster-lightning-vs-northern-knights-11th-match-1375535/full-scorecard"
+      },
+      {
+        "Match": "Leinster vs Reds",
+        "Bat": "13",
+        "Bowl": "0/30",
+        "Date": "17-Aug-2023",
+        "Ground": "Cork",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/cricket-ireland-inter-provincial-limited-over-cup-2023-1375520/leinster-lightning-vs-munster-reds-9th-match-1375533/full-scorecard"
+      },
+      {
+        "Match": "Leinster vs Warriors",
+        "Bat": "22",
+        "Bowl": "4/39",
+        "Date": "14-Aug-2023",
+        "Ground": "Milverton",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/cricket-ireland-inter-provincial-limited-over-cup-2023-1375520/leinster-lightning-vs-north-west-warriors-7th-match-1375531/full-scorecard"
+      },
+      {
+        "Match": "Leinster vs Knights",
+        "Bat": "2",
+        "Bowl": "2/25",
+        "Date": "03-Aug-2023",
+        "Ground": "Dublin",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ireland-inter-provincial-twenty20-trophy-2023-1375523/leinster-lightning-vs-northern-knights-18th-match-1375554/full-scorecard"
+      },
+      {
+        "Match": "Leinster vs Reds",
+        "Bat": "7",
+        "Bowl": "4/18",
+        "Date": "01-Aug-2023",
+        "Ground": "Dublin",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ireland-inter-provincial-twenty20-trophy-2023-1375523/leinster-lightning-vs-munster-reds-13th-match-1375549/full-scorecard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,380 @@
+[
+    {
+        "match_id":"England",
+        "team1":"Melbourne",
+        "team2":"STR_TO_DATE(\"Nov 13",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/england-vs-pakistan-final-1298179\/full-scorecard"
+    },
+    {
+        "match_id":"England",
+        "team1":"Adelaide",
+        "team2":"STR_TO_DATE(\"Nov 10",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/england-vs-india-2nd-semi-final-1298178\/full-scorecard"
+    },
+    {
+        "match_id":"Pakistan",
+        "team1":"Sydney",
+        "team2":"STR_TO_DATE(\"Nov 9",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/new-zealand-vs-pakistan-1st-semi-final-1298177\/full-scorecard"
+    },
+    {
+        "match_id":"India",
+        "team1":"Melbourne",
+        "team2":"STR_TO_DATE(\"Nov 6",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/india-vs-zimbabwe-42nd-match-group-2-1298176\/full-scorecard"
+    },
+    {
+        "match_id":"Pakistan",
+        "team1":"Adelaide",
+        "team2":"STR_TO_DATE(\"Nov 6",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/bangladesh-vs-pakistan-41st-match-group-2-1298175\/full-scorecard"
+    },
+    {
+        "match_id":"Netherlands",
+        "team1":"Adelaide",
+        "team2":"STR_TO_DATE(\"Nov 6",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",  
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/netherlands-vs-south-africa-40th-match-group-2-1298174\/full-scorecard"
+    },
+    {
+        "match_id":"England",
+        "team1":"Sydney",
+        "team2":"STR_TO_DATE(\"Nov 5",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/england-vs-sri-lanka-39th-match-group-1-1298173\/full-scorecard"
+    },
+    {
+        "match_id":"Australia",
+        "team1":"Adelaide",
+        "team2":"STR_TO_DATE(\"Nov 4",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/australia-vs-afghanistan-38th-match-group-1-1298172\/full-scorecard"
+    },
+    {
+        "match_id":"New Zealand",
+        "team1":"Adelaide",
+        "team2":"STR_TO_DATE(\"Nov 4",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/ireland-vs-new-zealand-37th-match-group-1-1298171\/full-scorecard"
+    },
+    {
+        "match_id":"Pakistan",
+        "team1":"Sydney",
+        "team2":"STR_TO_DATE(\"Nov 3",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/pakistan-vs-south-africa-36th-match-group-2-1298170\/full-scorecard"
+    },
+    {
+        "match_id":"India",
+        "team1":"Adelaide",
+        "team2":"STR_TO_DATE(\"Nov 2",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/bangladesh-vs-india-35th-match-group-2-1298169\/full-scorecard"
+    },
+    {
+        "match_id":"Netherlands",
+        "team1":"Adelaide",
+        "team2":"STR_TO_DATE(\"Nov 2",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/netherlands-vs-zimbabwe-34th-match-group-2-1298168\/full-scorecard"
+    },
+    {
+        "match_id":"England",
+        "team1":"Brisbane",
+        "team2":"STR_TO_DATE(\"Nov 1",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/england-vs-new-zealand-33rd-match-group-1-1298167\/full-scorecard"
+    },
+    {
+        "match_id":"Sri Lanka",
+        "team1":"Brisbane",
+        "team2":"STR_TO_DATE(\"Nov 1",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/afghanistan-vs-sri-lanka-32nd-match-group-1-1298166\/full-scorecard"
+    },
+    {
+        "match_id":"Australia",
+        "team1":"Brisbane",
+        "team2":"STR_TO_DATE(\"Oct 31",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/australia-vs-ireland-31st-match-group-1-1298165\/full-scorecard"
+    },
+    {
+        "match_id":"South Africa",
+        "team1":"Perth",
+        "team2":"STR_TO_DATE(\"Oct 30",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/india-vs-south-africa-30th-match-group-2-1298164\/full-scorecard"
+    },
+    {
+        "match_id":"Pakistan",
+        "team1":"Perth",
+        "team2":"STR_TO_DATE(\"Oct 30",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/netherlands-vs-pakistan-29th-match-group-2-1298163\/full-scorecard"
+    },
+    {
+        "match_id":"Bangladesh",
+        "team1":"Brisbane",
+        "team2":"STR_TO_DATE(\"Oct 30",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/bangladesh-vs-zimbabwe-28th-match-group-2-1298162\/full-scorecard"
+    },
+    {
+        "match_id":"New Zealand",
+        "team1":"Sydney",
+        "team2":"STR_TO_DATE(\"Oct 29",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/new-zealand-vs-sri-lanka-27th-match-group-1-1298161\/full-scorecard"
+    },
+    {
+        "match_id":"Zimbabwe",
+        "team1":"Perth",
+        "team2":"STR_TO_DATE(\"Oct 27",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/pakistan-vs-zimbabwe-24th-match-group-2-1298158\/full-scorecard"
+    },
+    {
+        "match_id":"India",
+        "team1":"Sydney",
+        "team2":"STR_TO_DATE(\"Oct 27",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/india-vs-netherlands-23rd-match-group-2-1298157\/full-scorecard"
+    },
+    {
+        "match_id":"South Africa",
+        "team1":"Sydney",
+        "team2":"STR_TO_DATE(\"Oct 27",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/bangladesh-vs-south-africa-22nd-match-group-2-1298156\/full-scorecard"
+    },
+    {
+        "match_id":"Ireland",
+        "team1":"Melbourne",
+        "team2":"STR_TO_DATE(\"Oct 26",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/england-vs-ireland-20th-match-group-1-1298154\/full-scorecard"
+    },
+    {
+        "match_id":"Australia",
+        "team1":"Perth",
+        "team2":"STR_TO_DATE(\"Oct 25",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/australia-vs-sri-lanka-19th-match-group-1-1298153\/full-scorecard"
+    },
+    {
+        "match_id":"no result",
+        "team1":"Hobart",
+        "team2":"STR_TO_DATE(\"Oct 24",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/south-africa-vs-zimbabwe-18th-match-group-2-1298152\/full-scorecard"
+    },
+    {
+        "match_id":"Bangladesh",
+        "team1":"Hobart",
+        "team2":"STR_TO_DATE(\"Oct 24",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/bangladesh-vs-netherlands-17th-match-group-2-1298151\/full-scorecard"
+    },
+    {
+        "match_id":"India",
+        "team1":"Melbourne",
+        "team2":"STR_TO_DATE(\"Oct 23",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/india-vs-pakistan-16th-match-group-2-1298150\/full-scorecard"
+    },
+    {
+        "match_id":"Sri Lanka",
+        "team1":"Hobart",
+        "team2":"STR_TO_DATE(\"Oct 23",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/ireland-vs-sri-lanka-15th-match-group-1-1298149\/full-scorecard"
+    },
+    {
+        "match_id":"England",
+        "team1":"Perth",
+        "team2":"STR_TO_DATE(\"Oct 22",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/afghanistan-vs-england-14th-match-group-1-1298148\/full-scorecard"
+    },
+    {
+        "match_id":"New Zealand",
+        "team1":"Sydney",
+        "team2":"STR_TO_DATE(\"Oct 22",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/australia-vs-new-zealand-13th-match-group-1-1298147\/full-scorecard"
+    },
+    {
+        "match_id":"Zimbabwe",
+        "team1":"Hobart",
+        "team2":"STR_TO_DATE(\"Oct 21",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/scotland-vs-zimbabwe-12th-match-first-round-group-b-1298146\/full-scorecard"
+    },
+    {
+        "match_id":"Ireland",
+        "team1":"Hobart",
+        "team2":"STR_TO_DATE(\"Oct 21",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/ireland-vs-west-indies-11th-match-first-round-group-b-1298145\/full-scorecard"
+    },
+    {
+        "match_id":"U.A.E.",
+        "team1":"Geelong",
+        "team2":"STR_TO_DATE(\"Oct 20",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/namibia-vs-united-arab-emirates-10th-match-first-round-group-a-1298144\/full-scorecard"
+    },
+    {
+        "match_id":"Sri Lanka",
+        "team1":"Geelong",
+        "team2":"STR_TO_DATE(\"Oct 20",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/netherlands-vs-sri-lanka-9th-match-first-round-group-a-1298143\/full-scorecard"
+    },
+    {
+        "match_id":"West Indies",
+        "team1":"Hobart",
+        "team2":"STR_TO_DATE(\"Oct 19",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/west-indies-vs-zimbabwe-8th-match-first-round-group-b-1298142\/full-scorecard"
+    },
+    {
+        "match_id":"Ireland",
+        "team1":"Hobart",
+        "team2":"STR_TO_DATE(\"Oct 19",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/ireland-vs-scotland-7th-match-first-round-group-b-1298141\/full-scorecard"
+    },
+    {
+        "match_id":"Sri Lanka",
+        "team1":"Geelong",
+        "team2":"STR_TO_DATE(\"Oct 18",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/sri-lanka-vs-united-arab-emirates-6th-match-first-round-group-a-1298140\/full-scorecard"
+    },
+    {
+        "match_id":"Netherlands",
+        "team1":"Geelong",
+        "team2":"STR_TO_DATE(\"Oct 18",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/namibia-vs-netherlands-5th-match-first-round-group-a-1298139\/full-scorecard"
+    },
+    {
+        "match_id":"Zimbabwe",
+        "team1":"Hobart",
+        "team2":"STR_TO_DATE(\"Oct 17",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/ireland-vs-zimbabwe-4th-match-first-round-group-b-1298138\/full-scorecard"
+    },
+    {
+        "match_id":"Scotland",
+        "team1":"Hobart",
+        "team2":"STR_TO_DATE(\"Oct 17",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/scotland-vs-west-indies-3rd-match-first-round-group-b-1298137\/full-scorecard"
+    },
+    {
+        "match_id":"Netherlands",
+        "team1":"Geelong",
+        "team2":"STR_TO_DATE(\"Oct 16",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/netherlands-vs-united-arab-emirates-2nd-match-first-round-group-a-1298136\/full-scorecard"
+    },
+    {
+        "match_id":"Namibia",
+        "team1":"Geelong",
+        "team2":"STR_TO_DATE(\"Oct 16",
+        "winner":" 2022\"",
+        "ground":" '%b %d",
+        "match_date":" %Y')",
+        "url":"https:\/\/www.espncricinfo.com\/series\/icc-men-s-t20-world-cup-2022-23-1298134\/namibia-vs-sri-lanka-1st-match-first-round-group-a-1298135\/full-scorecard"
+    }
+]

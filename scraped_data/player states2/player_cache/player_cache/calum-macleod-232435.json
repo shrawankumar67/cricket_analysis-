@@ -1,0 +1,337 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/calum-macleod-232435",
+  "scraped_at": "2026-05-11T12:53:42.333607Z",
+  "player_info": {
+    "name": "Calum MacLeod",
+    "career_span": "INTL CAREER: 2008 - 2022",
+    "full_name": "Calum Scott MacLeod",
+    "born": "November 15, 1988, Glasgow, Lanarkshire",
+    "age": "37y 177d",
+    "nicknames": "Cloudy, Highlander, Scot",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Medium fast, Right arm Offbreak",
+    "playing_role": "Top order Batter"
+  },
+  "career_stats": {
+    "heading": "Calum MacLeod Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "88",
+        "Inns": "86",
+        "NO": "7",
+        "Runs": "3026",
+        "HS": "175",
+        "Ave": "38.30",
+        "BF": "3756",
+        "SR": "80.56",
+        "100s": "10",
+        "50s": "13",
+        "4s": "312",
+        "6s": "35",
+        "Ct": "53",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "64",
+        "Inns": "61",
+        "NO": "9",
+        "Runs": "1238",
+        "HS": "74",
+        "Ave": "23.80",
+        "BF": "1115",
+        "SR": "111.03",
+        "100s": "0",
+        "50s": "7",
+        "4s": "107",
+        "6s": "23",
+        "Ct": "38",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "28",
+        "Inns": "41",
+        "NO": "6",
+        "Runs": "904",
+        "HS": "84",
+        "Ave": "25.82",
+        "BF": "1852",
+        "SR": "48.81",
+        "100s": "0",
+        "50s": "5",
+        "4s": "108",
+        "6s": "4",
+        "Ct": "20",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "161",
+        "Inns": "152",
+        "NO": "12",
+        "Runs": "4330",
+        "HS": "175",
+        "Ave": "30.92",
+        "BF": "5441",
+        "SR": "79.58",
+        "100s": "11",
+        "50s": "19",
+        "4s": "447",
+        "6s": "43",
+        "Ct": "83",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "137",
+        "Inns": "133",
+        "NO": "16",
+        "Runs": "3172",
+        "HS": "104*",
+        "Ave": "27.11",
+        "BF": "2637",
+        "SR": "120.28",
+        "100s": "2",
+        "50s": "15",
+        "4s": "311",
+        "6s": "68",
+        "Ct": "80",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "88",
+        "Inns": "41",
+        "Balls": "968",
+        "Runs": "836",
+        "Wkts": "11",
+        "BBI": "2/26",
+        "BBM": "2/26",
+        "Ave": "76.00",
+        "Econ": "5.18",
+        "SR": "88.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "64",
+        "Inns": "15",
+        "Balls": "180",
+        "Runs": "220",
+        "Wkts": "5",
+        "BBI": "2/17",
+        "BBM": "2/17",
+        "Ave": "44.00",
+        "Econ": "7.33",
+        "SR": "36.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "28",
+        "Inns": "16",
+        "Balls": "767",
+        "Runs": "445",
+        "Wkts": "16",
+        "BBI": "4/66",
+        "BBM": "6/102",
+        "Ave": "27.81",
+        "Econ": "3.48",
+        "SR": "47.9",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "161",
+        "Inns": "62",
+        "Balls": "1498",
+        "Runs": "1337",
+        "Wkts": "23",
+        "BBI": "3/37",
+        "BBM": "3/37",
+        "Ave": "58.13",
+        "Econ": "5.35",
+        "SR": "65.1",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "137",
+        "Inns": "18",
+        "Balls": "204",
+        "Runs": "236",
+        "Wkts": "5",
+        "BBI": "2/17",
+        "BBM": "2/17",
+        "Ave": "47.20",
+        "Econ": "6.94",
+        "SR": "40.8",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Calum MacLeod T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "4 Teams",
+        "Mat": "49",
+        "Inns": "48",
+        "NO": "4",
+        "Runs": "1197",
+        "HS": "104",
+        "Ave": "27.20",
+        "BF": "960",
+        "SR": "124.68",
+        "100s": "1",
+        "50s": "4",
+        "4s": "133",
+        "6s": "22",
+        "Ct": "31",
+        "St": "0"
+      },
+      {
+        "Tournament": "APL",
+        "Teams": "PP",
+        "Mat": "5",
+        "Inns": "5",
+        "NO": "1",
+        "Runs": "92",
+        "HS": "40",
+        "Ave": "23.00",
+        "BF": "89",
+        "SR": "103.37",
+        "100s": "0",
+        "50s": "0",
+        "4s": "9",
+        "6s": "3",
+        "Ct": "3",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "4 Teams",
+        "Mat": "49",
+        "Inns": "1",
+        "Balls": "6",
+        "Runs": "6",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "6.00",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Tournament": "APL",
+        "Teams": "PP",
+        "Mat": "5",
+        "Inns": "-",
+        "Balls": "-",
+        "Runs": "-",
+        "Wkts": "-",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "-",
+        "SR": "-",
+        "4w": "-",
+        "5w": "-",
+        "10w": "-"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Calum MacLeod",
+    "records": [
+      {
+        "rank": "10th\nHundred in last match (133*)\nOne-Day Internationals",
+        "record": "Hundred in last match (133*)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284178.html"
+      },
+      {
+        "rank": "6th\nHighest maiden hundred (175)\nOne-Day Internationals",
+        "record": "Highest maiden hundred (175)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284149.html"
+      },
+      {
+        "rank": "99 not out (and 199, 299 etc) (99*)\nOne-Day Internationals",
+        "record": "99 not out (and 199, 299 etc) (99*)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284121.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Calum MacLeod",
+    "matches": [
+      {
+        "Match": "Scotland vs Zimbabwe",
+        "Bat": "25",
+        "Bowl": "0/11",
+        "Date": "21-Oct-2022",
+        "Ground": "Hobart",
+        "Format": "T20I # 1838",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2022-23-1298134/scotland-vs-zimbabwe-12th-match-first-round-group-b-1298146/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Ireland",
+        "Bat": "0",
+        "Bowl": "--",
+        "Date": "19-Oct-2022",
+        "Ground": "Hobart",
+        "Format": "T20I # 1833",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2022-23-1298134/ireland-vs-scotland-7th-match-first-round-group-b-1298141/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs West Indies",
+        "Bat": "23",
+        "Bowl": "--",
+        "Date": "17-Oct-2022",
+        "Ground": "Hobart",
+        "Format": "T20I # 1826",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2022-23-1298134/scotland-vs-west-indies-3rd-match-first-round-group-b-1298137/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Netherlands",
+        "Bat": "13",
+        "Bowl": "--",
+        "Date": "10-Oct-2022",
+        "Ground": "Melbourne",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-warm-up-matches-2022-23-1333751/netherlands-vs-scotland-1333767/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs U.S.A.",
+        "Bat": "133*",
+        "Bowl": "0/11",
+        "Date": "17-Aug-2022",
+        "Ground": "Aberdeen",
+        "Format": "ODI # 4449",
+        "scorecard_url": "https://www.espncricinfo.com/series/world-cup-league-2-2019-2023-1196667/scotland-vs-united-states-of-america-102nd-match-1322041/full-scorecard"
+      }
+    ]
+  }
+}

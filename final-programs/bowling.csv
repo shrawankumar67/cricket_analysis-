@@ -1,0 +1,501 @@
+match,bowling_team,bowler,overs,runs,wickets,economy,match_id
+England vs Pakistan,vs ,Ben Stokes,4.0,32,1,8.0,T20I # 1879
+England vs Pakistan,vs ,Chris Woakes,3.0,26,0,8.66,T20I # 1879
+England vs Pakistan,vs ,Sam Curran,4.0,12,3,3.0,T20I # 1879
+England vs Pakistan,vs ,Adil Rashid,4.0,22,2,5.5,T20I # 1879
+England vs Pakistan,vs ,Chris Jordan,4.0,27,2,6.75,T20I # 1879
+England vs Pakistan,vs ,Liam Livingstone,1.0,16,0,16.0,T20I # 1879
+England vs Pakistan,vs ,Shaheen Shah Afridi,2.1,13,1,6.0,T20I # 1879
+England vs Pakistan,vs ,Naseem Shah,4.0,30,0,7.5,T20I # 1879
+England vs Pakistan,vs ,Haris Rauf,4.0,23,2,5.75,T20I # 1879
+England vs Pakistan,vs ,Shadab Khan,4.0,20,1,5.0,T20I # 1879
+England vs Pakistan,vs ,Mohammad Wasim,4.0,38,1,9.5,T20I # 1879
+England vs Pakistan,vs ,Iftikhar Ahmed,0.5,13,0,15.6,T20I # 1879
+England vs India,vs ,Ben Stokes,2.0,18,0,9.0,T20I # 1878
+England vs India,vs ,Chris Woakes,3.0,24,1,8.0,T20I # 1878
+England vs India,vs ,Sam Curran,4.0,42,0,10.5,T20I # 1878
+England vs India,vs ,Adil Rashid,4.0,20,1,5.0,T20I # 1878
+England vs India,vs ,Liam Livingstone,3.0,21,0,7.0,T20I # 1878
+England vs India,vs ,Chris Jordan,4.0,43,3,10.75,T20I # 1878
+England vs India,vs ,Bhuvneshwar Kumar,2.0,25,0,12.5,T20I # 1878
+England vs India,vs ,Arshdeep Singh,2.0,15,0,7.5,T20I # 1878
+England vs India,vs ,Axar Patel,4.0,30,0,7.5,T20I # 1878
+England vs India,vs ,Mohammed Shami,3.0,39,0,13.0,T20I # 1878
+England vs India,vs ,Ravichandran Ashwin,2.0,27,0,13.5,T20I # 1878
+England vs India,vs ,Hardik Pandya,3.0,34,0,11.33,T20I # 1878
+New Zealand vs Pakistan,vs ,Shaheen Shah Afridi,4.0,24,2,6.0,T20I # 1877
+New Zealand vs Pakistan,vs ,Naseem Shah,4.0,30,0,7.5,T20I # 1877
+New Zealand vs Pakistan,vs ,Haris Rauf,4.0,32,0,8.0,T20I # 1877
+New Zealand vs Pakistan,vs ,Mohammad Wasim,2.0,15,0,7.5,T20I # 1877
+New Zealand vs Pakistan,vs ,Shadab Khan,4.0,33,0,8.25,T20I # 1877
+New Zealand vs Pakistan,vs ,Mohammad Nawaz,2.0,12,1,6.0,T20I # 1877
+New Zealand vs Pakistan,vs ,Trent Boult,4.0,33,2,8.25,T20I # 1877
+New Zealand vs Pakistan,vs ,Tim Southee,3.1,24,0,7.57,T20I # 1877
+New Zealand vs Pakistan,vs ,Lockie Ferguson,4.0,37,0,9.25,T20I # 1877
+New Zealand vs Pakistan,vs ,Mitchell Santner,4.0,26,1,6.5,T20I # 1877
+New Zealand vs Pakistan,vs ,Ish Sodhi,4.0,26,0,6.5,T20I # 1877
+India vs Zimbabwe,vs ,Richard Ngarava,4.0,44,1,11.0,T20I # 1873
+India vs Zimbabwe,vs ,Tendai Chatara,4.0,34,0,8.5,T20I # 1873
+India vs Zimbabwe,vs ,Blessing Muzarabani,4.0,50,1,12.5,T20I # 1873
+India vs Zimbabwe,vs ,Wellington Masakadza,2.0,12,0,6.0,T20I # 1873
+India vs Zimbabwe,vs ,Ryan Burl,1.0,14,0,14.0,T20I # 1873
+India vs Zimbabwe,vs ,Sikandar Raza,3.0,18,1,6.0,T20I # 1873
+India vs Zimbabwe,vs ,Sean Williams,2.0,9,2,4.5,T20I # 1873
+India vs Zimbabwe,vs ,Bhuvneshwar Kumar,3.0,11,1,3.66,T20I # 1873
+India vs Zimbabwe,vs ,Arshdeep Singh,2.0,9,1,4.5,T20I # 1873
+India vs Zimbabwe,vs ,Mohammed Shami,2.0,14,2,7.0,T20I # 1873
+India vs Zimbabwe,vs ,Hardik Pandya,3.0,16,2,5.33,T20I # 1873
+India vs Zimbabwe,vs ,Ravichandran Ashwin,4.0,22,3,5.5,T20I # 1873
+India vs Zimbabwe,vs ,Axar Patel,3.2,40,1,12.0,T20I # 1873
+Bangladesh vs Pakistan,vs ,Shaheen Shah Afridi,4.0,22,4,5.5,T20I # 1872
+Bangladesh vs Pakistan,vs ,Naseem Shah,3.0,15,0,5.0,T20I # 1872
+Bangladesh vs Pakistan,vs ,Mohammad Wasim,2.0,19,0,9.5,T20I # 1872
+Bangladesh vs Pakistan,vs ,Haris Rauf,4.0,21,1,5.25,T20I # 1872
+Bangladesh vs Pakistan,vs ,Shadab Khan,4.0,30,2,7.5,T20I # 1872
+Bangladesh vs Pakistan,vs ,Iftikhar Ahmed,3.0,15,1,5.0,T20I # 1872
+Bangladesh vs Pakistan,vs ,Taskin Ahmed,3.0,26,0,8.66,T20I # 1872
+Bangladesh vs Pakistan,vs ,Nasum Ahmed,4.0,14,1,3.5,T20I # 1872
+Bangladesh vs Pakistan,vs ,Shakib Al Hasan,4.0,35,1,8.75,T20I # 1872
+Bangladesh vs Pakistan,vs ,Mustafizur Rahman,4.0,21,1,5.25,T20I # 1872
+Bangladesh vs Pakistan,vs ,Ebadot Hossain,3.1,25,1,7.89,T20I # 1872
+Netherlands vs South Africa,vs ,Wayne Parnell,4.0,32,0,8.0,T20I # 1871
+Netherlands vs South Africa,vs ,Kagiso Rabada,3.0,37,0,12.33,T20I # 1871
+Netherlands vs South Africa,vs ,Lungi Ngidi,3.0,35,0,11.66,T20I # 1871
+Netherlands vs South Africa,vs ,Anrich Nortje,4.0,10,1,2.5,T20I # 1871
+Netherlands vs South Africa,vs ,Keshav Maharaj,4.0,27,2,6.75,T20I # 1871
+Netherlands vs South Africa,vs ,Aiden Markram,2.0,16,1,8.0,T20I # 1871
+Netherlands vs South Africa,vs ,Fred Klaassen,4.0,20,2,5.0,T20I # 1871
+Netherlands vs South Africa,vs ,Paul van Meekeren,3.0,33,1,11.0,T20I # 1871
+Netherlands vs South Africa,vs ,Colin Ackermann,3.0,16,0,5.33,T20I # 1871
+Netherlands vs South Africa,vs ,Roelof van der Merwe,2.0,19,0,9.5,T20I # 1871
+Netherlands vs South Africa,vs ,Brandon Glover,2.0,9,3,4.5,T20I # 1871
+Netherlands vs South Africa,vs ,Logan van Beek,3.0,23,0,7.66,T20I # 1871
+Netherlands vs South Africa,vs ,Bas de Leede,3.0,25,2,8.33,T20I # 1871
+England vs Sri Lanka,vs ,Ben Stokes,3.0,24,1,8.0,T20I # 1867
+England vs Sri Lanka,vs ,Chris Woakes,3.0,24,1,8.0,T20I # 1867
+England vs Sri Lanka,vs ,Mark Wood,3.0,26,3,8.66,T20I # 1867
+England vs Sri Lanka,vs ,Sam Curran,4.0,27,1,6.75,T20I # 1867
+England vs Sri Lanka,vs ,Adil Rashid,4.0,16,1,4.0,T20I # 1867
+England vs Sri Lanka,vs ,Liam Livingstone,2.0,16,0,8.0,T20I # 1867
+England vs Sri Lanka,vs ,Moeen Ali,1.0,5,0,5.0,T20I # 1867
+England vs Sri Lanka,vs ,Maheesh Theekshana,4.0,22,0,5.5,T20I # 1867
+England vs Sri Lanka,vs ,Kasun Rajitha,3.0,40,0,13.33,T20I # 1867
+England vs Sri Lanka,vs ,Lahiru Kumara,3.4,24,2,6.54,T20I # 1867
+England vs Sri Lanka,vs ,Wanindu Hasaranga,4.0,23,2,5.75,T20I # 1867
+England vs Sri Lanka,vs ,Dhananjaya de Silva,4.0,24,2,6.0,T20I # 1867
+England vs Sri Lanka,vs ,Charith Asalanka,1.0,8,0,8.0,T20I # 1867
+Australia vs Afghanistan,vs ,Fazalhaq Farooqi,4.0,29,2,7.25,T20I # 1864
+Australia vs Afghanistan,vs ,Mujeeb Ur Rahman,4.0,42,1,10.5,T20I # 1864
+Australia vs Afghanistan,vs ,Naveen-ul-Haq,4.0,21,3,5.25,T20I # 1864
+Australia vs Afghanistan,vs ,Gulbadin Naib,3.0,31,0,10.33,T20I # 1864
+Australia vs Afghanistan,vs ,Rashid Khan,4.0,29,1,7.25,T20I # 1864
+Australia vs Afghanistan,vs ,Mohammad Nabi,1.0,14,0,14.0,T20I # 1864
+Australia vs Afghanistan,vs ,Josh Hazlewood,4.0,33,2,8.25,T20I # 1864
+Australia vs Afghanistan,vs ,Pat Cummins,4.0,22,0,5.5,T20I # 1864
+Australia vs Afghanistan,vs ,Marcus Stoinis,2.0,26,0,13.0,T20I # 1864
+Australia vs Afghanistan,vs ,Kane Richardson,4.0,48,1,12.0,T20I # 1864
+Australia vs Afghanistan,vs ,Adam Zampa,4.0,22,2,5.5,T20I # 1864
+Australia vs Afghanistan,vs ,Cameron Green,2.0,13,0,6.5,T20I # 1864
+Ireland vs New Zealand,vs ,Josh Little,4.0,22,3,5.5,T20I # 1862
+Ireland vs New Zealand,vs ,Mark Adair,4.0,39,1,9.75,T20I # 1862
+Ireland vs New Zealand,vs ,Barry McCarthy,4.0,46,0,11.5,T20I # 1862
+Ireland vs New Zealand,vs ,Gareth Delany,4.0,30,2,7.5,T20I # 1862
+Ireland vs New Zealand,vs ,Fionn Hand,2.0,22,0,11.0,T20I # 1862
+Ireland vs New Zealand,vs ,George Dockrell,2.0,18,0,9.0,T20I # 1862
+Ireland vs New Zealand,vs ,Trent Boult,4.0,38,0,9.5,T20I # 1862
+Ireland vs New Zealand,vs ,Tim Southee,4.0,29,2,7.25,T20I # 1862
+Ireland vs New Zealand,vs ,Lockie Ferguson,4.0,22,3,5.5,T20I # 1862
+Ireland vs New Zealand,vs ,Mitchell Santner,4.0,26,2,6.5,T20I # 1862
+Ireland vs New Zealand,vs ,Ish Sodhi,4.0,31,2,7.75,T20I # 1862
+Pakistan vs South Africa,vs ,Wayne Parnell,4.0,31,1,7.75,T20I # 1861
+Pakistan vs South Africa,vs ,Kagiso Rabada,4.0,44,1,11.0,T20I # 1861
+Pakistan vs South Africa,vs ,Lungi Ngidi,4.0,32,1,8.0,T20I # 1861
+Pakistan vs South Africa,vs ,Anrich Nortje,4.0,41,4,10.25,T20I # 1861
+Pakistan vs South Africa,vs ,Tabraiz Shamsi,4.0,36,1,9.0,T20I # 1861
+Pakistan vs South Africa,vs ,Shaheen Shah Afridi,3.0,14,3,4.66,T20I # 1861
+Pakistan vs South Africa,vs ,Naseem Shah,3.0,19,1,6.33,T20I # 1861
+Pakistan vs South Africa,vs ,Haris Rauf,3.0,44,1,14.66,T20I # 1861
+Pakistan vs South Africa,vs ,Mohammad Wasim,2.0,13,1,6.5,T20I # 1861
+Pakistan vs South Africa,vs ,Shadab Khan,2.0,16,2,8.0,T20I # 1861
+Pakistan vs South Africa,vs ,Mohammad Nawaz,1.0,2,0,2.0,T20I # 1861
+Bangladesh vs India,vs ,Taskin Ahmed,4.0,15,0,3.75,T20I # 1860
+Bangladesh vs India,vs ,Shoriful Islam,4.0,57,0,14.25,T20I # 1860
+Bangladesh vs India,vs ,Hasan Mahmud,4.0,47,3,11.75,T20I # 1860
+Bangladesh vs India,vs ,Mustafizur Rahman,4.0,31,0,7.75,T20I # 1860
+Bangladesh vs India,vs ,Shakib Al Hasan,4.0,33,2,8.25,T20I # 1860
+Bangladesh vs India,vs ,Bhuvneshwar Kumar,3.0,27,0,9.0,T20I # 1860
+Bangladesh vs India,vs ,Arshdeep Singh,4.0,38,2,9.5,T20I # 1860
+Bangladesh vs India,vs ,Mohammed Shami,3.0,25,1,8.33,T20I # 1860
+Bangladesh vs India,vs ,Axar Patel,1.0,6,0,6.0,T20I # 1860
+Bangladesh vs India,vs ,Ravichandran Ashwin,2.0,19,0,9.5,T20I # 1860
+Bangladesh vs India,vs ,Hardik Pandya,3.0,28,2,9.33,T20I # 1860
+Netherlands vs Zimbabwe,vs ,Fred Klaassen,4.0,17,1,4.25,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Paul van Meekeren,4.0,29,3,7.25,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Brandon Glover,4.0,29,2,7.25,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Logan van Beek,2.2,17,2,7.28,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Bas de Leede,4.0,14,2,3.5,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Roelof van der Merwe,1.0,8,0,8.0,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Tendai Chatara,4.0,22,0,5.5,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Richard Ngarava,4.0,18,2,4.5,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Blessing Muzarabani,4.0,23,2,5.75,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Sean Williams,3.0,21,0,7.0,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Sikandar Raza,1.0,6,0,6.0,T20I # 1859
+Netherlands vs Zimbabwe,vs ,Luke Jongwe,2.0,25,1,12.5,T20I # 1859
+England vs New Zealand,vs ,Trent Boult,4.0,40,0,10.0,T20I # 1858
+England vs New Zealand,vs ,Tim Southee,4.0,43,1,10.75,T20I # 1858
+England vs New Zealand,vs ,Mitchell Santner,4.0,25,1,6.25,T20I # 1858
+England vs New Zealand,vs ,Lockie Ferguson,4.0,45,2,11.25,T20I # 1858
+England vs New Zealand,vs ,Ish Sodhi,4.0,23,1,5.75,T20I # 1858
+England vs New Zealand,vs ,Moeen Ali,1.0,4,0,4.0,T20I # 1858
+England vs New Zealand,vs ,Chris Woakes,4.0,33,2,8.25,T20I # 1858
+England vs New Zealand,vs ,Adil Rashid,4.0,33,0,8.25,T20I # 1858
+England vs New Zealand,vs ,Sam Curran,4.0,26,2,6.5,T20I # 1858
+England vs New Zealand,vs ,Mark Wood,3.0,25,1,8.33,T20I # 1858
+England vs New Zealand,vs ,Liam Livingstone,3.0,26,0,8.66,T20I # 1858
+England vs New Zealand,vs ,Ben Stokes,1.0,10,1,10.0,T20I # 1858
+Afghanistan vs Sri Lanka,vs ,Kasun Rajitha,4.0,31,1,7.75,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Pramod Madushan,3.0,24,0,8.0,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Lahiru Kumara,4.0,30,2,7.5,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Maheesh Theekshana,4.0,33,0,8.25,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Wanindu Hasaranga,4.0,13,3,3.25,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Dhananjaya de Silva,1.0,9,1,9.0,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Fazalhaq Farooqi,3.3,22,0,6.28,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Mujeeb Ur Rahman,4.0,24,2,6.0,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Fareed Ahmad,2.0,25,0,12.5,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Rashid Khan,4.0,31,2,7.75,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Azmatullah Omarzai,2.0,17,0,8.5,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Mohammad Nabi,2.0,16,0,8.0,T20I # 1856
+Afghanistan vs Sri Lanka,vs ,Gulbadin Naib,1.0,12,0,12.0,T20I # 1856
+Australia vs Ireland,vs ,Josh Little,4.0,21,2,5.25,T20I # 1855
+Australia vs Ireland,vs ,Mark Adair,4.0,59,0,14.75,T20I # 1855
+Australia vs Ireland,vs ,Barry McCarthy,4.0,29,3,7.25,T20I # 1855
+Australia vs Ireland,vs ,Gareth Delany,3.0,29,0,9.66,T20I # 1855
+Australia vs Ireland,vs ,Fionn Hand,1.0,15,0,15.0,T20I # 1855
+Australia vs Ireland,vs ,George Dockrell,4.0,24,0,6.0,T20I # 1855
+Australia vs Ireland,vs ,Josh Hazlewood,3.0,24,0,8.0,T20I # 1855
+Australia vs Ireland,vs ,Pat Cummins,4.0,28,2,7.0,T20I # 1855
+Australia vs Ireland,vs ,Glenn Maxwell,2.1,14,2,6.46,T20I # 1855
+Australia vs Ireland,vs ,Mitchell Starc,4.0,43,2,10.75,T20I # 1855
+Australia vs Ireland,vs ,Adam Zampa,4.0,19,2,4.75,T20I # 1855
+Australia vs Ireland,vs ,Marcus Stoinis,1.0,6,1,6.0,T20I # 1855
+India vs South Africa,vs ,Wayne Parnell,4.0,15,3,3.75,T20I # 1853
+India vs South Africa,vs ,Kagiso Rabada,4.0,26,0,6.5,T20I # 1853
+India vs South Africa,vs ,Lungi Ngidi,4.0,29,4,7.25,T20I # 1853
+India vs South Africa,vs ,Anrich Nortje,4.0,23,1,5.75,T20I # 1853
+India vs South Africa,vs ,Keshav Maharaj,3.0,28,0,9.33,T20I # 1853
+India vs South Africa,vs ,Aiden Markram,1.0,5,0,5.0,T20I # 1853
+India vs South Africa,vs ,Bhuvneshwar Kumar,3.4,21,0,5.72,T20I # 1853
+India vs South Africa,vs ,Arshdeep Singh,4.0,25,2,6.25,T20I # 1853
+India vs South Africa,vs ,Mohammed Shami,4.0,13,1,3.25,T20I # 1853
+India vs South Africa,vs ,Hardik Pandya,4.0,29,1,7.25,T20I # 1853
+India vs South Africa,vs ,Ravichandran Ashwin,4.0,43,1,10.75,T20I # 1853
+Netherlands vs Pakistan,vs ,Shaheen Shah Afridi,4.0,19,1,4.75,T20I # 1852
+Netherlands vs Pakistan,vs ,Naseem Shah,4.0,11,1,2.75,T20I # 1852
+Netherlands vs Pakistan,vs ,Mohammad Wasim,3.0,15,2,5.0,T20I # 1852
+Netherlands vs Pakistan,vs ,Haris Rauf,3.0,10,1,3.33,T20I # 1852
+Netherlands vs Pakistan,vs ,Shadab Khan,4.0,22,3,5.5,T20I # 1852
+Netherlands vs Pakistan,vs ,Mohammad Nawaz,2.0,11,0,5.5,T20I # 1852
+Netherlands vs Pakistan,vs ,Fred Klaassen,3.0,26,0,8.66,T20I # 1852
+Netherlands vs Pakistan,vs ,Paul van Meekeren,4.0,19,1,4.75,T20I # 1852
+Netherlands vs Pakistan,vs ,Brandon Glover,2.5,22,2,7.76,T20I # 1852
+Netherlands vs Pakistan,vs ,Tim Pringle,1.0,12,0,12.0,T20I # 1852
+Netherlands vs Pakistan,vs ,Logan van Beek,2.0,9,0,4.5,T20I # 1852
+Netherlands vs Pakistan,vs ,Roelof van der Merwe,1.0,7,0,7.0,T20I # 1852
+Bangladesh vs Zimbabwe,vs ,Richard Ngarava,4.0,24,2,6.0,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Blessing Muzarabani,2.0,13,2,6.5,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Tendai Chatara,3.0,18,0,6.0,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Sikandar Raza,4.0,35,1,8.75,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Brad Evans,3.0,32,0,10.66,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Wessly Madhevere,2.0,18,0,9.0,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Sean Williams,2.0,10,1,5.0,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Taskin Ahmed,4.0,19,3,4.75,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Hasan Mahmud,4.0,36,0,9.0,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Mosaddek Hossain,4.0,34,2,8.5,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Mustafizur Rahman,4.0,15,2,3.75,T20I # 1851
+Bangladesh vs Zimbabwe,vs ,Shakib Al Hasan,4.0,34,0,8.5,T20I # 1851
+New Zealand vs Sri Lanka,vs ,Maheesh Theekshana,4.0,35,1,8.75,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Kasun Rajitha,4.0,23,2,5.75,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Dhananjaya de Silva,2.0,14,1,7.0,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Wanindu Hasaranga,4.0,22,1,5.5,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Lahiru Kumara,3.0,37,1,12.33,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Chamika Karunaratne,3.0,34,0,11.33,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Tim Southee,4.0,12,1,3.0,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Trent Boult,4.0,13,4,3.25,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Lockie Ferguson,4.0,35,1,8.75,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Mitchell Santner,4.0,21,2,5.25,T20I # 1850
+New Zealand vs Sri Lanka,vs ,Ish Sodhi,3.2,21,2,6.3,T20I # 1850
+Pakistan vs Zimbabwe,vs ,Shaheen Shah Afridi,4.0,29,0,7.25,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Naseem Shah,4.0,34,0,8.5,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Mohammad Wasim,4.0,24,4,6.0,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Haris Rauf,4.0,12,1,3.0,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Shadab Khan,4.0,23,3,5.75,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Richard Ngarava,4.0,24,0,6.0,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Blessing Muzarabani,4.0,18,1,4.5,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Brad Evans,4.0,25,2,6.25,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Sikandar Raza,4.0,25,3,6.25,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Luke Jongwe,1.0,10,1,10.0,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Sean Williams,2.0,15,0,7.5,T20I # 1849
+Pakistan vs Zimbabwe,vs ,Ryan Burl,1.0,7,0,7.0,T20I # 1849
+India vs Netherlands,vs ,Fred Klaassen,4.0,33,1,8.25,T20I # 1848
+India vs Netherlands,vs ,Tim Pringle,4.0,30,0,7.5,T20I # 1848
+India vs Netherlands,vs ,Paul van Meekeren,4.0,32,1,8.0,T20I # 1848
+India vs Netherlands,vs ,Bas de Leede,3.0,33,0,11.0,T20I # 1848
+India vs Netherlands,vs ,Logan van Beek,4.0,45,0,11.25,T20I # 1848
+India vs Netherlands,vs ,Shariz Ahmad,1.0,5,0,5.0,T20I # 1848
+India vs Netherlands,vs ,Bhuvneshwar Kumar,3.0,9,2,3.0,T20I # 1848
+India vs Netherlands,vs ,Arshdeep Singh,4.0,37,2,9.25,T20I # 1848
+India vs Netherlands,vs ,Mohammed Shami,4.0,27,1,6.75,T20I # 1848
+India vs Netherlands,vs ,Axar Patel,4.0,18,2,4.5,T20I # 1848
+India vs Netherlands,vs ,Hardik Pandya,1.0,9,0,9.0,T20I # 1848
+India vs Netherlands,vs ,Ravichandran Ashwin,4.0,21,2,5.25,T20I # 1848
+Bangladesh vs South Africa,vs ,Taskin Ahmed,3.0,46,1,15.33,T20I # 1847
+Bangladesh vs South Africa,vs ,Mehidy Hasan Miraz,3.0,32,0,10.66,T20I # 1847
+Bangladesh vs South Africa,vs ,Hasan Mahmud,4.0,36,1,9.0,T20I # 1847
+Bangladesh vs South Africa,vs ,Mustafizur Rahman,4.0,25,0,6.25,T20I # 1847
+Bangladesh vs South Africa,vs ,Mosaddek Hossain,2.0,16,0,8.0,T20I # 1847
+Bangladesh vs South Africa,vs ,Shakib Al Hasan,3.0,33,2,11.0,T20I # 1847
+Bangladesh vs South Africa,vs ,Afif Hossain,1.0,11,1,11.0,T20I # 1847
+Bangladesh vs South Africa,vs ,Kagiso Rabada,3.0,24,1,8.0,T20I # 1847
+Bangladesh vs South Africa,vs ,Wayne Parnell,2.0,18,0,9.0,T20I # 1847
+Bangladesh vs South Africa,vs ,Anrich Nortje,3.3,10,4,2.85,T20I # 1847
+Bangladesh vs South Africa,vs ,Keshav Maharaj,4.0,24,1,6.0,T20I # 1847
+Bangladesh vs South Africa,vs ,Tabraiz Shamsi,4.0,20,3,5.0,T20I # 1847
+England vs Ireland,vs ,Ben Stokes,2.2,8,1,3.42,T20I # 1846
+England vs Ireland,vs ,Chris Woakes,3.0,41,0,13.66,T20I # 1846
+England vs Ireland,vs ,Mark Wood,4.0,34,3,8.5,T20I # 1846
+England vs Ireland,vs ,Sam Curran,3.0,31,2,10.33,T20I # 1846
+England vs Ireland,vs ,Adil Rashid,4.0,24,0,6.0,T20I # 1846
+England vs Ireland,vs ,Liam Livingstone,3.0,17,3,5.66,T20I # 1846
+England vs Ireland,vs ,Josh Little,3.0,16,2,5.33,T20I # 1846
+England vs Ireland,vs ,Mark Adair,2.0,10,0,5.0,T20I # 1846
+England vs Ireland,vs ,Barry McCarthy,3.0,20,1,6.66,T20I # 1846
+England vs Ireland,vs ,Fionn Hand,2.0,17,1,8.5,T20I # 1846
+England vs Ireland,vs ,Gareth Delany,3.3,33,0,9.42,T20I # 1846
+England vs Ireland,vs ,George Dockrell,1.0,5,1,5.0,T20I # 1846
+Australia vs Sri Lanka,vs ,Josh Hazlewood,4.0,26,1,6.5,T20I # 1845
+Australia vs Sri Lanka,vs ,Pat Cummins,4.0,36,1,9.0,T20I # 1845
+Australia vs Sri Lanka,vs ,Mitchell Starc,4.0,23,1,5.75,T20I # 1845
+Australia vs Sri Lanka,vs ,Ashton Agar,4.0,25,1,6.25,T20I # 1845
+Australia vs Sri Lanka,vs ,Marcus Stoinis,2.0,17,0,8.5,T20I # 1845
+Australia vs Sri Lanka,vs ,Mitchell Marsh,1.0,14,0,14.0,T20I # 1845
+Australia vs Sri Lanka,vs ,Glenn Maxwell,1.0,5,1,5.0,T20I # 1845
+Australia vs Sri Lanka,vs ,Binura Fernando,0.5,5,0,6.0,T20I # 1845
+Australia vs Sri Lanka,vs ,Dhananjaya de Silva,2.1,18,1,8.3,T20I # 1845
+Australia vs Sri Lanka,vs ,Lahiru Kumara,3.3,22,0,6.28,T20I # 1845
+Australia vs Sri Lanka,vs ,Chamika Karunaratne,3.0,20,1,6.66,T20I # 1845
+Australia vs Sri Lanka,vs ,Maheesh Theekshana,3.0,23,1,7.66,T20I # 1845
+Australia vs Sri Lanka,vs ,Wanindu Hasaranga,3.0,53,0,17.66,T20I # 1845
+Australia vs Sri Lanka,vs ,Dasun Shanaka,1.0,10,0,10.0,T20I # 1845
+South Africa vs Zimbabwe,vs ,Kagiso Rabada,2.0,20,0,10.0,T20I # 1844
+South Africa vs Zimbabwe,vs ,Wayne Parnell,2.0,6,1,3.0,T20I # 1844
+South Africa vs Zimbabwe,vs ,Lungi Ngidi,2.0,20,2,10.0,T20I # 1844
+South Africa vs Zimbabwe,vs ,Keshav Maharaj,1.0,10,0,10.0,T20I # 1844
+South Africa vs Zimbabwe,vs ,Anrich Nortje,2.0,10,1,5.0,T20I # 1844
+South Africa vs Zimbabwe,vs ,Tendai Chatara,1.0,23,0,23.0,T20I # 1844
+South Africa vs Zimbabwe,vs ,Richard Ngarava,1.0,17,0,17.0,T20I # 1844
+South Africa vs Zimbabwe,vs ,Sikandar Raza,1.0,11,0,11.0,T20I # 1844
+Bangladesh vs Netherlands,vs ,Fred Klaassen,4.0,33,1,8.25,T20I # 1843
+Bangladesh vs Netherlands,vs ,Colin Ackermann,1.0,4,0,4.0,T20I # 1843
+Bangladesh vs Netherlands,vs ,Paul van Meekeren,4.0,21,2,5.25,T20I # 1843
+Bangladesh vs Netherlands,vs ,Bas de Leede,3.0,29,2,9.66,T20I # 1843
+Bangladesh vs Netherlands,vs ,Tim Pringle,2.0,10,1,5.0,T20I # 1843
+Bangladesh vs Netherlands,vs ,Shariz Ahmad,3.0,27,1,9.0,T20I # 1843
+Bangladesh vs Netherlands,vs ,Logan van Beek,3.0,12,1,4.0,T20I # 1843
+Bangladesh vs Netherlands,vs ,Taskin Ahmed,4.0,25,4,6.25,T20I # 1843
+Bangladesh vs Netherlands,vs ,Hasan Mahmud,4.0,15,2,3.75,T20I # 1843
+Bangladesh vs Netherlands,vs ,Shakib Al Hasan,4.0,32,1,8.0,T20I # 1843
+Bangladesh vs Netherlands,vs ,Mustafizur Rahman,4.0,20,0,5.0,T20I # 1843
+Bangladesh vs Netherlands,vs ,Soumya Sarkar,3.0,29,1,9.66,T20I # 1843
+Bangladesh vs Netherlands,vs ,Mosaddek Hossain,1.0,14,0,14.0,T20I # 1843
+India vs Pakistan,vs ,Bhuvneshwar Kumar,4.0,22,1,5.5,T20I # 1842
+India vs Pakistan,vs ,Arshdeep Singh,4.0,32,3,8.0,T20I # 1842
+India vs Pakistan,vs ,Mohammed Shami,4.0,25,1,6.25,T20I # 1842
+India vs Pakistan,vs ,Hardik Pandya,4.0,30,3,7.5,T20I # 1842
+India vs Pakistan,vs ,Ravichandran Ashwin,3.0,23,0,7.66,T20I # 1842
+India vs Pakistan,vs ,Axar Patel,1.0,21,0,21.0,T20I # 1842
+India vs Pakistan,vs ,Shaheen Shah Afridi,4.0,34,0,8.5,T20I # 1842
+India vs Pakistan,vs ,Naseem Shah,4.0,23,1,5.75,T20I # 1842
+India vs Pakistan,vs ,Haris Rauf,4.0,36,2,9.0,T20I # 1842
+India vs Pakistan,vs ,Shadab Khan,4.0,21,0,5.25,T20I # 1842
+India vs Pakistan,vs ,Mohammad Nawaz,4.0,42,2,10.5,T20I # 1842
+Ireland vs Sri Lanka,vs ,Binura Fernando,4.0,27,1,6.75,T20I # 1841
+Ireland vs Sri Lanka,vs ,Lahiru Kumara,2.0,12,1,6.0,T20I # 1841
+Ireland vs Sri Lanka,vs ,Maheesh Theekshana,4.0,19,2,4.75,T20I # 1841
+Ireland vs Sri Lanka,vs ,Chamika Karunaratne,4.0,29,1,7.25,T20I # 1841
+Ireland vs Sri Lanka,vs ,Wanindu Hasaranga,4.0,25,2,6.25,T20I # 1841
+Ireland vs Sri Lanka,vs ,Dhananjaya de Silva,2.0,13,1,6.5,T20I # 1841
+Ireland vs Sri Lanka,vs ,Josh Little,4.0,45,0,11.25,T20I # 1841
+Ireland vs Sri Lanka,vs ,Mark Adair,2.0,16,0,8.0,T20I # 1841
+Ireland vs Sri Lanka,vs ,Barry McCarthy,2.0,16,0,8.0,T20I # 1841
+Ireland vs Sri Lanka,vs ,Gareth Delany,4.0,28,1,7.0,T20I # 1841
+Ireland vs Sri Lanka,vs ,Curtis Campher,1.0,8,0,8.0,T20I # 1841
+Ireland vs Sri Lanka,vs ,Simi Singh,2.0,20,0,10.0,T20I # 1841
+Afghanistan vs England,vs ,Ben Stokes,4.0,19,2,4.75,T20I # 1840
+Afghanistan vs England,vs ,Chris Woakes,4.0,24,1,6.0,T20I # 1840
+Afghanistan vs England,vs ,Mark Wood,4.0,23,2,5.75,T20I # 1840
+Afghanistan vs England,vs ,Sam Curran,3.4,10,5,2.72,T20I # 1840
+Afghanistan vs England,vs ,Adil Rashid,4.0,32,0,8.0,T20I # 1840
+Afghanistan vs England,vs ,Fazalhaq Farooqi,4.0,24,1,6.0,T20I # 1840
+Afghanistan vs England,vs ,Azmatullah Omarzai,1.1,11,0,9.42,T20I # 1840
+Afghanistan vs England,vs ,Mujeeb Ur Rahman,4.0,22,1,5.5,T20I # 1840
+Afghanistan vs England,vs ,Rashid Khan,4.0,17,1,4.25,T20I # 1840
+Afghanistan vs England,vs ,Fareed Ahmad,2.0,23,1,11.5,T20I # 1840
+Afghanistan vs England,vs ,Mohammad Nabi,3.0,16,1,5.33,T20I # 1840
+Australia vs New Zealand,vs ,Mitchell Starc,4.0,36,0,9.0,T20I # 1839
+Australia vs New Zealand,vs ,Josh Hazlewood,4.0,41,2,10.25,T20I # 1839
+Australia vs New Zealand,vs ,Pat Cummins,4.0,46,0,11.5,T20I # 1839
+Australia vs New Zealand,vs ,Marcus Stoinis,4.0,38,0,9.5,T20I # 1839
+Australia vs New Zealand,vs ,Adam Zampa,4.0,39,1,9.75,T20I # 1839
+Australia vs New Zealand,vs ,Trent Boult,4.0,24,2,6.0,T20I # 1839
+Australia vs New Zealand,vs ,Tim Southee,2.1,6,3,2.76,T20I # 1839
+Australia vs New Zealand,vs ,Mitchell Santner,4.0,31,3,7.75,T20I # 1839
+Australia vs New Zealand,vs ,Lockie Ferguson,3.0,20,1,6.66,T20I # 1839
+Australia vs New Zealand,vs ,Ish Sodhi,4.0,29,1,7.25,T20I # 1839
+Scotland vs Zimbabwe,vs ,Tendai Chatara,4.0,14,2,3.5,T20I # 1838
+Scotland vs Zimbabwe,vs ,Richard Ngarava,4.0,28,2,7.0,T20I # 1838
+Scotland vs Zimbabwe,vs ,Blessing Muzarabani,4.0,34,1,8.5,T20I # 1838
+Scotland vs Zimbabwe,vs ,Sean Williams,3.0,19,0,6.33,T20I # 1838
+Scotland vs Zimbabwe,vs ,Sikandar Raza,4.0,20,1,5.0,T20I # 1838
+Scotland vs Zimbabwe,vs ,Wessly Madhevere,1.0,7,0,7.0,T20I # 1838
+Scotland vs Zimbabwe,vs ,Brad Wheal,4.0,26,1,6.5,T20I # 1838
+Scotland vs Zimbabwe,vs ,Josh Davey,3.0,16,2,5.33,T20I # 1838
+Scotland vs Zimbabwe,vs ,Safyaan Sharif,2.3,23,0,9.2,T20I # 1838
+Scotland vs Zimbabwe,vs ,Mark Watt,4.0,19,1,4.75,T20I # 1838
+Scotland vs Zimbabwe,vs ,Michael Leask,4.0,36,1,9.0,T20I # 1838
+Scotland vs Zimbabwe,vs ,Calum MacLeod,1.0,11,0,11.0,T20I # 1838
+Ireland vs West Indies,vs ,Josh Little,4.0,31,0,7.75,T20I # 1837
+Ireland vs West Indies,vs ,Mark Adair,4.0,26,0,6.5,T20I # 1837
+Ireland vs West Indies,vs ,Barry McCarthy,4.0,33,1,8.25,T20I # 1837
+Ireland vs West Indies,vs ,Curtis Campher,2.0,28,0,14.0,T20I # 1837
+Ireland vs West Indies,vs ,Simi Singh,2.0,11,1,5.5,T20I # 1837
+Ireland vs West Indies,vs ,Gareth Delany,4.0,16,3,4.0,T20I # 1837
+Ireland vs West Indies,vs ,Obed McCoy,3.3,27,0,7.71,T20I # 1837
+Ireland vs West Indies,vs ,Akeal Hosein,4.0,38,1,9.5,T20I # 1837
+Ireland vs West Indies,vs ,Alzarri Joseph,4.0,39,0,9.75,T20I # 1837
+Ireland vs West Indies,vs ,Odean Smith,2.0,23,0,11.5,T20I # 1837
+Ireland vs West Indies,vs ,Jason Holder,4.0,23,0,5.75,T20I # 1837
+Namibia vs U.A.E.,vs ,Ruben Trumpelmann,4.0,22,0,5.5,T20I # 1836
+Namibia vs U.A.E.,vs ,David Wiese,4.0,27,1,6.75,T20I # 1836
+Namibia vs U.A.E.,vs ,Bernard Scholtz,4.0,22,1,5.5,T20I # 1836
+Namibia vs U.A.E.,vs ,JJ Smit,4.0,39,0,9.75,T20I # 1836
+Namibia vs U.A.E.,vs ,Jan Frylinck,3.0,30,0,10.0,T20I # 1836
+Namibia vs U.A.E.,vs ,Ben Shikongo,1.0,8,1,8.0,T20I # 1836
+Namibia vs U.A.E.,vs ,Basil Hameed,3.0,17,2,5.66,T20I # 1836
+Namibia vs U.A.E.,vs ,Junaid Siddique,4.0,35,1,8.75,T20I # 1836
+Namibia vs U.A.E.,vs ,Zahoor Khan,4.0,20,2,5.0,T20I # 1836
+Namibia vs U.A.E.,vs ,Ahmed Raza,1.0,9,0,9.0,T20I # 1836
+Namibia vs U.A.E.,vs ,Karthik Meiyappan,4.0,34,1,8.5,T20I # 1836
+Namibia vs U.A.E.,vs ,Aayan Afzal Khan,2.0,7,0,3.5,T20I # 1836
+Namibia vs U.A.E.,vs ,Muhammad Waseem,2.0,16,1,8.0,T20I # 1836
+Netherlands vs Sri Lanka,vs ,Fred Klaassen,4.0,34,1,8.5,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Tim Pringle,3.0,22,0,7.33,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Roelof van der Merwe,3.0,16,0,5.33,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Paul van Meekeren,4.0,25,2,6.25,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Bas de Leede,3.0,31,2,10.33,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Timm van der Gugten,3.0,31,1,10.33,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Dhananjaya de Silva,1.0,5,0,5.0,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Lahiru Kumara,4.0,28,1,7.0,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Binura Fernando,4.0,33,1,8.25,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Maheesh Theekshana,4.0,32,2,8.0,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Wanindu Hasaranga,4.0,28,3,7.0,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Chamika Karunaratne,2.0,11,0,5.5,T20I # 1835
+Netherlands vs Sri Lanka,vs ,Dasun Shanaka,1.0,7,0,7.0,T20I # 1835
+West Indies vs Zimbabwe,vs ,Richard Ngarava,3.0,20,0,6.66,T20I # 1834
+West Indies vs Zimbabwe,vs ,Tendai Chatara,3.0,22,0,7.33,T20I # 1834
+West Indies vs Zimbabwe,vs ,Blessing Muzarabani,4.0,38,2,9.5,T20I # 1834
+West Indies vs Zimbabwe,vs ,Ryan Burl,3.0,27,0,9.0,T20I # 1834
+West Indies vs Zimbabwe,vs ,Sikandar Raza,4.0,19,3,4.75,T20I # 1834
+West Indies vs Zimbabwe,vs ,Sean Williams,3.0,17,1,5.66,T20I # 1834
+West Indies vs Zimbabwe,vs ,Kyle Mayers,1.0,17,0,17.0,T20I # 1834
+West Indies vs Zimbabwe,vs ,Akeal Hosein,4.0,25,1,6.25,T20I # 1834
+West Indies vs Zimbabwe,vs ,Alzarri Joseph,4.0,16,4,4.0,T20I # 1834
+West Indies vs Zimbabwe,vs ,Obed McCoy,3.0,19,1,6.33,T20I # 1834
+West Indies vs Zimbabwe,vs ,Jason Holder,3.2,12,3,3.6,T20I # 1834
+West Indies vs Zimbabwe,vs ,Odean Smith,3.0,31,1,10.33,T20I # 1834
+Ireland vs Scotland,vs ,Josh Little,4.0,30,1,7.5,T20I # 1833
+Ireland vs Scotland,vs ,Mark Adair,4.0,23,1,5.75,T20I # 1833
+Ireland vs Scotland,vs ,Barry McCarthy,4.0,59,0,14.75,T20I # 1833
+Ireland vs Scotland,vs ,Gareth Delany,3.0,28,0,9.33,T20I # 1833
+Ireland vs Scotland,vs ,Simi Singh,2.0,16,0,8.0,T20I # 1833
+Ireland vs Scotland,vs ,Curtis Campher,2.0,9,2,4.5,T20I # 1833
+Ireland vs Scotland,vs ,George Dockrell,1.0,9,0,9.0,T20I # 1833
+Ireland vs Scotland,vs ,Mark Watt,4.0,39,1,9.75,T20I # 1833
+Ireland vs Scotland,vs ,Brad Wheal,4.0,25,1,6.25,T20I # 1833
+Ireland vs Scotland,vs ,Josh Davey,4.0,46,0,11.5,T20I # 1833
+Ireland vs Scotland,vs ,Safyaan Sharif,3.0,32,1,10.66,T20I # 1833
+Ireland vs Scotland,vs ,Chris Greaves,2.0,18,0,9.0,T20I # 1833
+Ireland vs Scotland,vs ,Michael Leask,2.0,16,1,8.0,T20I # 1833
+Sri Lanka vs U.A.E.,vs ,Junaid Siddique,4.0,36,0,9.0,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Kashif Daud,1.0,14,0,14.0,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Zahoor Khan,4.0,26,2,6.5,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Aayan Afzal Khan,3.0,16,1,5.33,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Aryan Lakra,3.0,24,1,8.0,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Karthik Meiyappan,4.0,19,3,4.75,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Basil Hameed,1.0,13,0,13.0,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Pramod Madushan,3.0,14,1,4.66,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Maheesh Theekshana,3.1,15,2,4.73,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Dushmantha Chameera,3.5,15,3,3.91,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Chamika Karunaratne,2.0,14,0,7.0,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Wanindu Hasaranga,4.0,8,3,2.0,T20I # 1832
+Sri Lanka vs U.A.E.,vs ,Dasun Shanaka,1.1,7,1,6.0,T20I # 1832
+Namibia vs Netherlands,vs ,Fred Klaassen,3.0,15,0,5.0,T20I # 1830
+Namibia vs Netherlands,vs ,Tim Pringle,3.0,15,1,5.0,T20I # 1830
+Namibia vs Netherlands,vs ,Bas de Leede,3.0,18,2,6.0,T20I # 1830
+Namibia vs Netherlands,vs ,Colin Ackermann,3.0,17,1,5.66,T20I # 1830
+Namibia vs Netherlands,vs ,Paul van Meekeren,4.0,18,1,4.5,T20I # 1830
+Namibia vs Netherlands,vs ,Timm van der Gugten,3.0,29,0,9.66,T20I # 1830
+Namibia vs Netherlands,vs ,Roelof van der Merwe,1.0,6,1,6.0,T20I # 1830
+Namibia vs Netherlands,vs ,Bernard Scholtz,4.0,21,1,5.25,T20I # 1830
+Namibia vs Netherlands,vs ,David Wiese,2.3,22,0,8.8,T20I # 1830
+Namibia vs Netherlands,vs ,Gerhard Erasmus,3.0,13,0,4.33,T20I # 1830
+Namibia vs Netherlands,vs ,Ben Shikongo,1.0,18,0,18.0,T20I # 1830
+Namibia vs Netherlands,vs ,JJ Smit,4.0,24,2,6.0,T20I # 1830
+Namibia vs Netherlands,vs ,Jan Frylinck,4.0,16,1,4.0,T20I # 1830
+Namibia vs Netherlands,vs ,Jan Nicol Loftie-Eaton,1.0,8,0,8.0,T20I # 1830
+Ireland vs Zimbabwe,vs ,Josh Little,4.0,24,3,6.0,T20I # 1828
+Ireland vs Zimbabwe,vs ,Mark Adair,4.0,39,2,9.75,T20I # 1828
+Ireland vs Zimbabwe,vs ,Barry McCarthy,4.0,24,0,6.0,T20I # 1828
+Ireland vs Zimbabwe,vs ,Curtis Campher,3.0,29,0,9.66,T20I # 1828
+Ireland vs Zimbabwe,vs ,Simi Singh,3.0,31,2,10.33,T20I # 1828
+Ireland vs Zimbabwe,vs ,Gareth Delany,2.0,21,0,10.5,T20I # 1828
+Ireland vs Zimbabwe,vs ,Richard Ngarava,4.0,22,2,5.5,T20I # 1828
+Ireland vs Zimbabwe,vs ,Tendai Chatara,4.0,22,2,5.5,T20I # 1828
+Ireland vs Zimbabwe,vs ,Blessing Muzarabani,4.0,23,3,5.75,T20I # 1828
+Ireland vs Zimbabwe,vs ,Luke Jongwe,2.0,24,0,12.0,T20I # 1828
+Ireland vs Zimbabwe,vs ,Sean Williams,3.0,20,1,6.66,T20I # 1828
+Ireland vs Zimbabwe,vs ,Sikandar Raza,3.0,22,1,7.33,T20I # 1828
+Scotland vs West Indies,vs ,Kyle Mayers,2.0,24,0,12.0,T20I # 1826
+Scotland vs West Indies,vs ,Akeal Hosein,4.0,31,0,7.75,T20I # 1826
+Scotland vs West Indies,vs ,Alzarri Joseph,4.0,28,2,7.0,T20I # 1826
+Scotland vs West Indies,vs ,Obed McCoy,3.0,25,0,8.33,T20I # 1826
+Scotland vs West Indies,vs ,Jason Holder,3.0,14,2,4.66,T20I # 1826
+Scotland vs West Indies,vs ,Odean Smith,4.0,31,1,7.75,T20I # 1826
+Scotland vs West Indies,vs ,Mark Watt,4.0,12,3,3.0,T20I # 1826
+Scotland vs West Indies,vs ,Brad Wheal,4.0,32,2,8.0,T20I # 1826
+Scotland vs West Indies,vs ,Josh Davey,3.0,34,1,11.33,T20I # 1826
+Scotland vs West Indies,vs ,Safyaan Sharif,3.3,23,1,6.57,T20I # 1826
+Scotland vs West Indies,vs ,Michael Leask,4.0,15,2,3.75,T20I # 1826
+Netherlands vs U.A.E.,vs ,Fred Klaassen,4.0,13,2,3.25,T20I # 1825
+Netherlands vs U.A.E.,vs ,Tim Pringle,4.0,13,1,3.25,T20I # 1825
+Netherlands vs U.A.E.,vs ,Logan van Beek,2.0,19,0,9.5,T20I # 1825
+Netherlands vs U.A.E.,vs ,Bas de Leede,3.0,19,3,6.33,T20I # 1825
+Netherlands vs U.A.E.,vs ,Paul van Meekeren,4.0,21,0,5.25,T20I # 1825
+Netherlands vs U.A.E.,vs ,Roelof van der Merwe,3.0,19,1,6.33,T20I # 1825
+Netherlands vs U.A.E.,vs ,Junaid Siddique,4.0,24,3,6.0,T20I # 1825
+Netherlands vs U.A.E.,vs ,Basil Hameed,1.0,7,1,7.0,T20I # 1825
+Netherlands vs U.A.E.,vs ,Aayan Afzal Khan,3.0,15,1,5.0,T20I # 1825
+Netherlands vs U.A.E.,vs ,Karthik Meiyappan,4.0,22,1,5.5,T20I # 1825
+Netherlands vs U.A.E.,vs ,Zahoor Khan,4.0,11,1,2.75,T20I # 1825
+Netherlands vs U.A.E.,vs ,Zawar Farid,2.5,24,0,8.47,T20I # 1825
+Netherlands vs U.A.E.,vs ,Kashif Daud,1.0,5,0,5.0,T20I # 1825
+Namibia vs Sri Lanka,vs ,Maheesh Theekshana,4.0,23,1,5.75,T20I # 1823
+Namibia vs Sri Lanka,vs ,Dushmantha Chameera,4.0,39,1,9.75,T20I # 1823
+Namibia vs Sri Lanka,vs ,Pramod Madushan,4.0,37,2,9.25,T20I # 1823
+Namibia vs Sri Lanka,vs ,Chamika Karunaratne,4.0,36,1,9.0,T20I # 1823
+Namibia vs Sri Lanka,vs ,Wanindu Hasaranga,4.0,27,1,6.75,T20I # 1823
+Namibia vs Sri Lanka,vs ,Gerhard Erasmus,1.0,8,0,8.0,T20I # 1823
+Namibia vs Sri Lanka,vs ,David Wiese,4.0,16,2,4.0,T20I # 1823
+Namibia vs Sri Lanka,vs ,Bernard Scholtz,4.0,18,2,4.5,T20I # 1823
+Namibia vs Sri Lanka,vs ,Ben Shikongo,3.0,22,2,7.33,T20I # 1823
+Namibia vs Sri Lanka,vs ,JJ Smit,3.0,16,1,5.33,T20I # 1823
+Namibia vs Sri Lanka,vs ,Jan Frylinck,4.0,26,2,6.5,T20I # 1823

@@ -1,0 +1,369 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/mohammed-shami-481896",
+  "scraped_at": "2026-05-11T12:05:33.180109Z",
+  "player_info": {
+    "name": "Mohammed Shami",
+    "career_span": "INTL CAREER: 2013 - 2025",
+    "full_name": "Mohammed Shami Ahmed",
+    "born": "September 03, 1990, Amroha, Uttar Pradesh",
+    "age": "35y 250d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Fast",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Mohammed Shami Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "64",
+        "Inns": "122",
+        "Balls": "11515",
+        "Runs": "6346",
+        "Wkts": "229",
+        "BBI": "6/56",
+        "BBM": "9/118",
+        "Ave": "27.71",
+        "Econ": "3.30",
+        "SR": "50.2",
+        "4w": "12",
+        "5w": "6",
+        "10w": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "108",
+        "Inns": "107",
+        "Balls": "5326",
+        "Runs": "4955",
+        "Wkts": "206",
+        "BBI": "7/57",
+        "BBM": "7/57",
+        "Ave": "24.05",
+        "Econ": "5.58",
+        "SR": "25.8",
+        "4w": "10",
+        "5w": "6",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "25",
+        "Inns": "25",
+        "Balls": "510",
+        "Runs": "761",
+        "Wkts": "27",
+        "BBI": "3/15",
+        "BBM": "3/15",
+        "Ave": "28.18",
+        "Econ": "8.95",
+        "SR": "18.8",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "97",
+        "Inns": "183",
+        "Balls": "18347",
+        "Runs": "9906",
+        "Wkts": "377",
+        "BBI": "8/90",
+        "BBM": "11/151",
+        "Ave": "26.27",
+        "Econ": "3.23",
+        "SR": "48.6",
+        "4w": "19",
+        "5w": "15",
+        "10w": "2"
+      },
+      {
+        "Format": "List A",
+        "Mat": "149",
+        "Inns": "148",
+        "Balls": "7364",
+        "Runs": "6764",
+        "Wkts": "283",
+        "BBI": "7/57",
+        "BBM": "7/57",
+        "Ave": "23.90",
+        "Econ": "5.51",
+        "SR": "26.0",
+        "4w": "14",
+        "5w": "6",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "194",
+        "Inns": "194",
+        "Balls": "4208",
+        "Runs": "5882",
+        "Wkts": "235",
+        "BBI": "4/11",
+        "BBM": "4/11",
+        "Ave": "25.02",
+        "Econ": "8.38",
+        "SR": "17.9",
+        "4w": "5",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "64",
+        "Inns": "89",
+        "NO": "27",
+        "Runs": "750",
+        "HS": "56*",
+        "Ave": "12.09",
+        "BF": "1005",
+        "SR": "74.62",
+        "100s": "0",
+        "50s": "2",
+        "4s": "83",
+        "6s": "25",
+        "Ct": "16",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "108",
+        "Inns": "49",
+        "NO": "20",
+        "Runs": "225",
+        "HS": "25",
+        "Ave": "7.75",
+        "BF": "273",
+        "SR": "82.41",
+        "100s": "0",
+        "50s": "0",
+        "4s": "17",
+        "6s": "9",
+        "Ct": "32",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "25",
+        "Inns": "5",
+        "NO": "3",
+        "Runs": "6",
+        "HS": "6",
+        "Ave": "3.00",
+        "BF": "10",
+        "SR": "60.00",
+        "100s": "0",
+        "50s": "0",
+        "4s": "0",
+        "6s": "1",
+        "Ct": "1",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "97",
+        "Inns": "134",
+        "NO": "38",
+        "Runs": "1205",
+        "HS": "56*",
+        "Ave": "12.55",
+        "BF": "1713",
+        "SR": "70.34",
+        "100s": "0",
+        "50s": "3",
+        "4s": "127",
+        "6s": "41",
+        "Ct": "25",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "149",
+        "Inns": "78",
+        "NO": "26",
+        "Runs": "498",
+        "HS": "42*",
+        "Ave": "9.57",
+        "BF": "537",
+        "SR": "92.73",
+        "100s": "0",
+        "50s": "0",
+        "4s": "43",
+        "6s": "21",
+        "Ct": "46",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "194",
+        "Inns": "53",
+        "NO": "25",
+        "Runs": "181",
+        "HS": "32*",
+        "Ave": "6.46",
+        "BF": "175",
+        "SR": "103.42",
+        "100s": "0",
+        "50s": "0",
+        "4s": "15",
+        "6s": "8",
+        "Ct": "37",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Mohammed Shami T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "IPL",
+        "Teams": "6 Teams",
+        "Mat": "130",
+        "Inns": "130",
+        "Balls": "2864",
+        "Runs": "4122",
+        "Wkts": "142",
+        "BBI": "4/11",
+        "BBM": "4/11",
+        "Ave": "29.02",
+        "Econ": "8.63",
+        "SR": "20.1",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Tournament": "CLT20",
+        "Teams": "KKR",
+        "Mat": "1",
+        "Inns": "1",
+        "Balls": "6",
+        "Runs": "10",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "10.00",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "IPL",
+        "Teams": "6 Teams",
+        "Mat": "130",
+        "Inns": "36",
+        "NO": "17",
+        "Runs": "115",
+        "HS": "21",
+        "Ave": "6.05",
+        "BF": "111",
+        "SR": "103.60",
+        "100s": "0",
+        "50s": "0",
+        "4s": "9",
+        "6s": "5",
+        "Ct": "24",
+        "St": "0"
+      },
+      {
+        "Tournament": "CLT20",
+        "Teams": "KKR",
+        "Mat": "1",
+        "Inns": "-",
+        "NO": "-",
+        "Runs": "-",
+        "HS": "-",
+        "Ave": "-",
+        "BF": "-",
+        "SR": "-",
+        "100s": "-",
+        "50s": "-",
+        "4s": "-",
+        "6s": "-",
+        "Ct": "1",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Mohammed Shami",
+    "records": [
+      {
+        "rank": "6th\nBest career strike rate (25.8)\nOne-Day Internationals",
+        "record": "Best career strike rate (25.8)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283275.html"
+      },
+      {
+        "rank": "1st\nMost consecutive four-wickets-in-an-innings (3)\nOne-Day Internationals",
+        "record": "Most consecutive four-wickets-in-an-innings (3)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283382.html"
+      },
+      {
+        "rank": "2nd\nFastest to 200 wickets (104)\nOne-Day Internationals",
+        "record": "Fastest to 200 wickets (104)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283535.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Mohammed Shami",
+    "matches": [
+      {
+        "Match": "LSG vs CSK",
+        "Bat": "0",
+        "Bowl": "0/37",
+        "Date": "10-May-2026",
+        "Ground": "Chennai",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/chennai-super-kings-vs-lucknow-super-giants-53rd-match-1529296/full-scorecard"
+      },
+      {
+        "Match": "LSG vs RCB",
+        "Bat": "--",
+        "Bowl": "1/33",
+        "Date": "07-May-2026",
+        "Ground": "Lucknow",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/lucknow-super-giants-vs-royal-challengers-bengaluru-50th-match-1529293/full-scorecard"
+      },
+      {
+        "Match": "LSG vs MI",
+        "Bat": "--",
+        "Bowl": "1/53",
+        "Date": "04-May-2026",
+        "Ground": "Wankhede",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/mumbai-indians-vs-lucknow-super-giants-47th-match-1529290/full-scorecard"
+      },
+      {
+        "Match": "LSG vs KKR",
+        "Bat": "11*",
+        "Bowl": "0/34",
+        "Date": "26-Apr-2026",
+        "Ground": "Lucknow",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/lucknow-super-giants-vs-kolkata-knight-riders-38th-match-1529281/full-scorecard"
+      },
+      {
+        "Match": "LSG vs RR",
+        "Bat": "6",
+        "Bowl": "2/30",
+        "Date": "22-Apr-2026",
+        "Ground": "Lucknow",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/lucknow-super-giants-vs-rajasthan-royals-32nd-match-1529275/full-scorecard"
+      }
+    ]
+  }
+}

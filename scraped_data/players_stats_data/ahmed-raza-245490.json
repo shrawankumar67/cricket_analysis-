@@ -1,0 +1,254 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/ahmed-raza-245490",
+  "scraped_at": "2026-05-11T12:57:19.638787Z",
+  "player_info": {
+    "name": "Ahmed Raza",
+    "career_span": "INTL CAREER: 2014 - 2022",
+    "full_name": "Ahmed Raza",
+    "born": "October 10, 1988, Sharjah",
+    "age": "37y 213d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Slow Left arm Orthodox",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Ahmed Raza Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "53",
+        "Inns": "53",
+        "Balls": "2801",
+        "Runs": "1924",
+        "Wkts": "64",
+        "BBI": "5/26",
+        "BBM": "5/26",
+        "Ave": "30.06",
+        "Econ": "4.12",
+        "SR": "43.7",
+        "4w": "1",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "55",
+        "Inns": "54",
+        "Balls": "1068",
+        "Runs": "1178",
+        "Wkts": "37",
+        "BBI": "5/19",
+        "BBM": "5/19",
+        "Ave": "31.83",
+        "Econ": "6.61",
+        "SR": "28.8",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "20",
+        "Inns": "34",
+        "Balls": "4126",
+        "Runs": "1741",
+        "Wkts": "67",
+        "BBI": "7/37",
+        "BBM": "8/106",
+        "Ave": "25.98",
+        "Econ": "2.53",
+        "SR": "61.5",
+        "4w": "1",
+        "5w": "5",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "107",
+        "Inns": "107",
+        "Balls": "5454",
+        "Runs": "3597",
+        "Wkts": "143",
+        "BBI": "5/26",
+        "BBM": "5/26",
+        "Ave": "25.15",
+        "Econ": "3.95",
+        "SR": "38.1",
+        "4w": "3",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "70",
+        "Inns": "69",
+        "Balls": "1357",
+        "Runs": "1451",
+        "Wkts": "50",
+        "BBI": "5/19",
+        "BBM": "5/19",
+        "Ave": "29.02",
+        "Econ": "6.41",
+        "SR": "27.1",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "53",
+        "Inns": "41",
+        "NO": "7",
+        "Runs": "409",
+        "HS": "50",
+        "Ave": "12.02",
+        "BF": "674",
+        "SR": "60.68",
+        "100s": "0",
+        "50s": "1",
+        "4s": "29",
+        "6s": "8",
+        "Ct": "25",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "55",
+        "Inns": "20",
+        "NO": "10",
+        "Runs": "122",
+        "HS": "22",
+        "Ave": "12.20",
+        "BF": "147",
+        "SR": "82.99",
+        "100s": "0",
+        "50s": "0",
+        "4s": "3",
+        "6s": "5",
+        "Ct": "20",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "20",
+        "Inns": "30",
+        "NO": "2",
+        "Runs": "391",
+        "HS": "46",
+        "Ave": "13.96",
+        "BF": "831",
+        "SR": "47.05",
+        "100s": "0",
+        "50s": "0",
+        "4s": "49",
+        "6s": "3",
+        "Ct": "17",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "107",
+        "Inns": "80",
+        "NO": "16",
+        "Runs": "764",
+        "HS": "50",
+        "Ave": "11.93",
+        "BF": "1300",
+        "SR": "58.76",
+        "100s": "0",
+        "50s": "1",
+        "4s": "55",
+        "6s": "10",
+        "Ct": "49",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "70",
+        "Inns": "26",
+        "NO": "12",
+        "Runs": "160",
+        "HS": "22",
+        "Ave": "11.42",
+        "BF": "177",
+        "SR": "90.39",
+        "100s": "0",
+        "50s": "0",
+        "4s": "4",
+        "6s": "6",
+        "Ct": "26",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {},
+  "records": {
+    "heading": "Records of Ahmed Raza",
+    "records": [
+      {
+        "rank": "6th\nBest figures in a innings by a captain (5)\nOne-Day Internationals",
+        "record": "Best figures in a innings by a captain (5)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283937.html"
+      },
+      {
+        "rank": "4th\nWorst career strike rate (28.8)\nTwenty20 Internationals",
+        "record": "Worst career strike rate (28.8)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283857.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Ahmed Raza",
+    "matches": [
+      {
+        "Match": "Samp Army vs Gladiators",
+        "Bat": "--",
+        "Bowl": "--",
+        "Date": "03-Dec-2022",
+        "Ground": "Abu Dhabi",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/abu-dhabi-t10-2022-23-1344972/samp-army-vs-deccan-gladiators-qualifier-2-1345015/full-scorecard"
+      },
+      {
+        "Match": "Samp Army vs Strikers",
+        "Bat": "--",
+        "Bowl": "--",
+        "Date": "03-Dec-2022",
+        "Ground": "Abu Dhabi",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/abu-dhabi-t10-2022-23-1344972/new-york-strikers-vs-samp-army-qualifier-1-1345013/full-scorecard"
+      },
+      {
+        "Match": "Samp Army vs Warriors",
+        "Bat": "--",
+        "Bowl": "0/28",
+        "Date": "02-Dec-2022",
+        "Ground": "Abu Dhabi",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/abu-dhabi-t10-2022-23-1344972/northern-warriors-vs-samp-army-27th-match-1345011/full-scorecard"
+      },
+      {
+        "Match": "Samp Army vs Gladiators",
+        "Bat": "--",
+        "Bowl": "0/8",
+        "Date": "01-Dec-2022",
+        "Ground": "Abu Dhabi",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/abu-dhabi-t10-2022-23-1344972/samp-army-vs-deccan-gladiators-25th-match-1345009/full-scorecard"
+      },
+      {
+        "Match": "Samp Army vs Abu Dhabi",
+        "Bat": "0*",
+        "Bowl": "1/19",
+        "Date": "29-Nov-2022",
+        "Ground": "Abu Dhabi",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/abu-dhabi-t10-2022-23-1344972/team-abu-dhabi-vs-samp-army-17th-match-1345001/full-scorecard"
+      }
+    ]
+  }
+}

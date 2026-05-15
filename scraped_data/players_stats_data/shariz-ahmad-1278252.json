@@ -1,0 +1,205 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/shariz-ahmad-1278252",
+  "scraped_at": "2026-05-11T13:05:58.300162Z",
+  "player_info": {
+    "name": "Shariz Ahmad",
+    "career_span": "INTL CAREER: 2022 - 2025",
+    "full_name": "Shariz Ahmad",
+    "born": "April 21, 2003",
+    "age": "23y 20d",
+    "batting_style": "Left hand Bat",
+    "bowling_style": "Legbreak Googly",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Shariz Ahmad Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "20",
+        "Inns": "18",
+        "Balls": "592",
+        "Runs": "593",
+        "Wkts": "18",
+        "BBI": "5/43",
+        "BBM": "5/43",
+        "Ave": "32.94",
+        "Econ": "6.01",
+        "SR": "32.8",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "14",
+        "Inns": "12",
+        "Balls": "168",
+        "Runs": "222",
+        "Wkts": "8",
+        "BBI": "2/15",
+        "BBM": "2/15",
+        "Ave": "27.75",
+        "Econ": "7.92",
+        "SR": "21.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "20",
+        "Inns": "18",
+        "Balls": "592",
+        "Runs": "593",
+        "Wkts": "18",
+        "BBI": "5/43",
+        "BBM": "5/43",
+        "Ave": "32.94",
+        "Econ": "6.01",
+        "SR": "32.8",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "14",
+        "Inns": "12",
+        "Balls": "168",
+        "Runs": "222",
+        "Wkts": "8",
+        "BBI": "2/15",
+        "BBM": "2/15",
+        "Ave": "27.75",
+        "Econ": "7.92",
+        "SR": "21.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "20",
+        "Inns": "17",
+        "NO": "2",
+        "Runs": "159",
+        "HS": "30",
+        "Ave": "10.60",
+        "BF": "281",
+        "SR": "56.58",
+        "100s": "0",
+        "50s": "0",
+        "4s": "11",
+        "6s": "0",
+        "Ct": "7",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "14",
+        "Inns": "7",
+        "NO": "2",
+        "Runs": "65",
+        "HS": "16*",
+        "Ave": "13.00",
+        "BF": "63",
+        "SR": "103.17",
+        "100s": "0",
+        "50s": "0",
+        "4s": "5",
+        "6s": "0",
+        "Ct": "2",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "20",
+        "Inns": "17",
+        "NO": "2",
+        "Runs": "159",
+        "HS": "30",
+        "Ave": "10.60",
+        "BF": "281",
+        "SR": "56.58",
+        "100s": "0",
+        "50s": "0",
+        "4s": "11",
+        "6s": "0",
+        "Ct": "7",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "14",
+        "Inns": "7",
+        "NO": "2",
+        "Runs": "65",
+        "HS": "16*",
+        "Ave": "13.00",
+        "BF": "63",
+        "SR": "103.17",
+        "100s": "0",
+        "50s": "0",
+        "4s": "5",
+        "6s": "0",
+        "Ct": "2",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {},
+  "records": {},
+  "recent_matches": {
+    "heading": "Recent Matches of Shariz Ahmad",
+    "matches": [
+      {
+        "Match": "Netherlands vs Bangladesh",
+        "Bat": "--",
+        "Bowl": "--",
+        "Date": "03-Sep-2025",
+        "Ground": "Sylhet",
+        "Format": "T20I # 3435",
+        "scorecard_url": "https://www.espncricinfo.com/series/netherlands-in-bangladesh-2025-1498660/bangladesh-vs-netherlands-3rd-t20i-1498664/full-scorecard"
+      },
+      {
+        "Match": "Netherlands vs Bangladesh",
+        "Bat": "12",
+        "Bowl": "--",
+        "Date": "01-Sep-2025",
+        "Ground": "Sylhet",
+        "Format": "T20I # 3431",
+        "scorecard_url": "https://www.espncricinfo.com/series/netherlands-in-bangladesh-2025-1498660/bangladesh-vs-netherlands-2nd-t20i-1498663/full-scorecard"
+      },
+      {
+        "Match": "Netherlands vs Bangladesh",
+        "Bat": "15",
+        "Bowl": "0/12",
+        "Date": "30-Aug-2025",
+        "Ground": "Sylhet",
+        "Format": "T20I # 3425",
+        "scorecard_url": "https://www.espncricinfo.com/series/netherlands-in-bangladesh-2025-1498660/bangladesh-vs-netherlands-1st-t20i-1498662/full-scorecard"
+      },
+      {
+        "Match": "Netherlands vs Oman",
+        "Bat": "7",
+        "Bowl": "1/25",
+        "Date": "14-Nov-2024",
+        "Ground": "Al Amerat",
+        "Format": "T20I # 2949",
+        "scorecard_url": "https://www.espncricinfo.com/series/netherlands-in-oman-2024-25-1454814/oman-vs-netherlands-2nd-t20i-1454820/full-scorecard"
+      },
+      {
+        "Match": "Netherlands vs U.A.E.",
+        "Bat": "0",
+        "Bowl": "--",
+        "Date": "09-Nov-2024",
+        "Ground": "Al Amerat",
+        "Format": "ODI # 4802",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/netherlands-vs-united-arab-emirates-47th-match-1457468/full-scorecard"
+      }
+    ]
+  }
+}

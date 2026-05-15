@@ -1,44 +1,41 @@
 from selenium import webdriver
 from selenium.webdriver.common.by import By
-from webdriver_manager.microsoft import EdgeChromiumDriverManager
-from selenium.webdriver.edge.service import Service
-from selenium.webdriver.edge.options import Options
+from webdriver_manager.firefox import GeckoDriverManager
+from selenium.webdriver.firefox.service import Service
+from selenium.webdriver.firefox.options import Options
 import time
 import json
 import random
 
-# -------- Random User Agents (Edge-based) --------
+# -------- Random User Agents (Firefox-based) --------
 user_agents = [
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0",
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.0.0",
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36 Edg/118.0.0.0",
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36 Edg/121.0.0.0"
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:122.0) Gecko/20100101 Firefox/122.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:121.0) Gecko/20100101 Firefox/121.0",
+    "Mozilla/5.0 (X11; Linux x86_64; rv:120.0) Gecko/20100101 Firefox/120.0",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:119.0) Gecko/20100101 Firefox/119.0"
 ]
 
-# -------- Edge Options --------
+# -------- Firefox Options --------
 options = Options()
 
 # Set random user agent
-options.add_argument(f"user-agent={random.choice(user_agents)}")
+options.set_preference("general.useragent.override", random.choice(user_agents))
 
 # -------- Disable WebDriver detection flags --------
-options.add_argument("--disable-blink-features=AutomationControlled")
-options.add_experimental_option("excludeSwitches", ["enable-automation"])
-options.add_experimental_option("useAutomationExtension", False)
+options.set_preference("dom.webdriver.enabled", False)
+options.set_preference("useAutomationExtension", False)
+options.set_preference("privacy.resistFingerprinting", False)
 
 # -------- Mimic real browser behavior --------
-options.add_argument("--disable-infobars")
-options.add_argument("--no-sandbox")
-options.add_argument("--disable-dev-shm-usage")
-options.add_argument("--disable-gpu")
+options.set_preference("media.peerconnection.enabled", False)   # Disable WebRTC leak
+options.set_preference("network.http.sendRefererHeader", 2)
+options.set_preference("javascript.enabled", True)
 
-service = Service(EdgeChromiumDriverManager().install())
-driver = webdriver.Edge(service=service, options=options)
+service = Service(GeckoDriverManager().install())
+driver = webdriver.Firefox(service=service, options=options)
 
-# -------- Remove WebDriver property via JS --------
-driver.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {
-    "source": "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
-})
+# -------- Remove WebDriver property via JS (Firefox CDP equivalent) --------
+driver.execute_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
 
 url = "https://www.espncricinfo.com/records/tournament/team-match-results/icc-men-s-t20-world-cup-2022-23-14450"
 
@@ -77,23 +74,12 @@ for match_url in match_links:
     driver.get(match_url)
 
     # Re-patch webdriver flag on every new page load
-    driver.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {
-        "source": "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
-    })
+    driver.execute_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
 
     blocks = driver.find_elements(By.CSS_SELECTOR, "div.ds-mb-2")
 
     for block in blocks:
         try:
-
-            if(--){
-
-            }
-                
-            if(--){
-                div-p --> key
-                div.div --> 
-            }
             team_name = block.find_element(By.CSS_SELECTOR, "span.ds-text-title-1").text
             tables = block.find_elements(By.TAG_NAME, "table")
 

@@ -1,0 +1,335 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/mehidy-hasan-miraz-629063",
+  "scraped_at": "2026-05-11T11:55:44.047450Z",
+  "player_info": {
+    "name": "Mehidy Hasan Miraz",
+    "career_span": "INTL CAREER: 2016 - 2026",
+    "full_name": "Mehidy Hasan Miraz",
+    "born": "October 25, 1997, Khulna",
+    "age": "28y 198d",
+    "nicknames": "Miraz",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Offbreak",
+    "playing_role": "Allrounder"
+  },
+  "career_stats": {
+    "heading": "Mehidy Hasan Miraz Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "56",
+        "Inns": "100",
+        "NO": "10",
+        "Runs": "2174",
+        "HS": "104",
+        "Ave": "24.15",
+        "BF": "4299",
+        "SR": "50.56",
+        "100s": "2",
+        "50s": "9",
+        "4s": "252",
+        "6s": "23",
+        "Ct": "41",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "120",
+        "Inns": "89",
+        "NO": "13",
+        "Runs": "1827",
+        "HS": "112*",
+        "Ave": "24.03",
+        "BF": "2409",
+        "SR": "75.84",
+        "100s": "2",
+        "50s": "7",
+        "4s": "150",
+        "6s": "29",
+        "Ct": "52",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "34",
+        "Inns": "29",
+        "NO": "4",
+        "Runs": "418",
+        "HS": "46",
+        "Ave": "16.72",
+        "BF": "358",
+        "SR": "116.75",
+        "100s": "0",
+        "50s": "0",
+        "4s": "37",
+        "6s": "10",
+        "Ct": "16",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "79",
+        "Inns": "130",
+        "NO": "16",
+        "Runs": "3124",
+        "HS": "104",
+        "Ave": "27.40",
+        "BF": "5876",
+        "SR": "53.16",
+        "100s": "2",
+        "50s": "18",
+        "4s": "369",
+        "6s": "34",
+        "Ct": "60",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "199",
+        "Inns": "158",
+        "NO": "23",
+        "Runs": "3291",
+        "HS": "112*",
+        "Ave": "24.37",
+        "BF": "4169",
+        "SR": "78.93",
+        "100s": "3",
+        "50s": "14",
+        "4s": "254",
+        "6s": "63",
+        "Ct": "86",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "172",
+        "Inns": "147",
+        "NO": "19",
+        "Runs": "2276",
+        "HS": "87*",
+        "Ave": "17.78",
+        "BF": "1943",
+        "SR": "117.13",
+        "100s": "0",
+        "50s": "7",
+        "4s": "200",
+        "6s": "81",
+        "Ct": "69",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "56",
+        "Inns": "98",
+        "Balls": "13164",
+        "Runs": "6820",
+        "Wkts": "210",
+        "BBI": "7/58",
+        "BBM": "12/117",
+        "Ave": "32.47",
+        "Econ": "3.10",
+        "SR": "62.6",
+        "4w": "9",
+        "5w": "13",
+        "10w": "3"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "120",
+        "Inns": "117",
+        "Balls": "5911",
+        "Runs": "4651",
+        "Wkts": "129",
+        "BBI": "4/25",
+        "BBM": "4/25",
+        "Ave": "36.05",
+        "Econ": "4.72",
+        "SR": "45.8",
+        "4w": "5",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "34",
+        "Inns": "31",
+        "Balls": "468",
+        "Runs": "667",
+        "Wkts": "18",
+        "BBI": "4/12",
+        "BBM": "4/12",
+        "Ave": "37.05",
+        "Econ": "8.55",
+        "SR": "26.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "79",
+        "Inns": "136",
+        "Balls": "19022",
+        "Runs": "9197",
+        "Wkts": "313",
+        "BBI": "7/24",
+        "BBM": "12/117",
+        "Ave": "29.38",
+        "Econ": "2.90",
+        "SR": "60.7",
+        "4w": "14",
+        "5w": "21",
+        "10w": "5"
+      },
+      {
+        "Format": "List A",
+        "Mat": "199",
+        "Inns": "195",
+        "Balls": "9479",
+        "Runs": "7261",
+        "Wkts": "233",
+        "BBI": "5/42",
+        "BBM": "5/42",
+        "Ave": "31.16",
+        "Econ": "4.59",
+        "SR": "40.6",
+        "4w": "6",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "172",
+        "Inns": "159",
+        "Balls": "2828",
+        "Runs": "3604",
+        "Wkts": "118",
+        "BBI": "4/12",
+        "BBM": "4/12",
+        "Ave": "30.54",
+        "Econ": "7.64",
+        "SR": "23.9",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Mehidy Hasan Miraz T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "BPL",
+        "Teams": "5 Teams",
+        "Mat": "116",
+        "Inns": "98",
+        "NO": "13",
+        "Runs": "1611",
+        "HS": "87*",
+        "Ave": "18.95",
+        "BF": "1326",
+        "SR": "121.49",
+        "100s": "0",
+        "50s": "6",
+        "4s": "140",
+        "6s": "64",
+        "Ct": "45",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "BPL",
+        "Teams": "5 Teams",
+        "Mat": "116",
+        "Inns": "106",
+        "Balls": "1920",
+        "Runs": "2458",
+        "Wkts": "84",
+        "BBI": "4/16",
+        "BBM": "4/16",
+        "Ave": "29.26",
+        "Econ": "7.68",
+        "SR": "22.8",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Mehidy Hasan Miraz",
+    "records": [
+      {
+        "rank": "5th\nYoungest player to take ten-wickets-in-a-match (19y 3d)\nTest matches",
+        "record": "Youngest player to take ten-wickets-in-a-match (19y 3d)",
+        "competition": "Test matches",
+        "url": "https://www.espncricinfo.com/ci/content/records/283789.html"
+      },
+      {
+        "rank": "6th\nMost runs conceded in an innings (246)\nTest matches",
+        "record": "Most runs conceded in an innings (246)",
+        "competition": "Test matches",
+        "url": "https://www.espncricinfo.com/ci/content/records/283434.html"
+      },
+      {
+        "rank": "A hundred and five wickets in an innings\nTest matches",
+        "record": "A hundred and five wickets in an innings",
+        "competition": "Test matches",
+        "url": "https://www.espncricinfo.com/ci/content/records/282793.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Mehidy Hasan Miraz",
+    "matches": [
+      {
+        "Match": "Bangladesh vs New Zealand",
+        "Bat": "22",
+        "Bowl": "2/36",
+        "Date": "23-Apr-2026",
+        "Ground": "Chattogram",
+        "Format": "ODI # 4953",
+        "scorecard_url": "https://www.espncricinfo.com/series/new-zealand-in-bangladesh-2026-1528267/bangladesh-vs-new-zealand-3rd-odi-1528274/full-scorecard"
+      },
+      {
+        "Match": "Bangladesh vs New Zealand",
+        "Bat": "8*",
+        "Bowl": "0/38",
+        "Date": "20-Apr-2026",
+        "Ground": "Mirpur",
+        "Format": "ODI # 4952",
+        "scorecard_url": "https://www.espncricinfo.com/series/new-zealand-in-bangladesh-2026-1528267/bangladesh-vs-new-zealand-2nd-odi-1528273/full-scorecard"
+      },
+      {
+        "Match": "Bangladesh vs New Zealand",
+        "Bat": "6",
+        "Bowl": "1/54",
+        "Date": "17-Apr-2026",
+        "Ground": "Mirpur",
+        "Format": "ODI # 4951",
+        "scorecard_url": "https://www.espncricinfo.com/series/new-zealand-in-bangladesh-2026-1528267/bangladesh-vs-new-zealand-1st-odi-1528272/full-scorecard"
+      },
+      {
+        "Match": "Bangladesh vs Pakistan",
+        "Bat": "--",
+        "Bowl": "0/37",
+        "Date": "15-Mar-2026",
+        "Ground": "Mirpur",
+        "Format": "ODI # 4945",
+        "scorecard_url": "https://www.espncricinfo.com/series/pakistan-in-bangladesh-2025-26-1525632/bangladesh-vs-pakistan-3rd-odi-1525654/full-scorecard"
+      },
+      {
+        "Match": "Bangladesh vs Pakistan",
+        "Bat": "1",
+        "Bowl": "2/34",
+        "Date": "13-Mar-2026",
+        "Ground": "Mirpur",
+        "Format": "ODI # 4944",
+        "scorecard_url": "https://www.espncricinfo.com/series/pakistan-in-bangladesh-2025-26-1525632/bangladesh-vs-pakistan-2nd-odi-1525653/full-scorecard"
+      }
+    ]
+  }
+}

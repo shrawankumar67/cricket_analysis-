@@ -1,0 +1,260 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/bernard-scholtz-330223",
+  "scraped_at": "2026-05-11T12:17:21.787912Z",
+  "player_info": {
+    "name": "Bernard Scholtz",
+    "career_span": "INTL CAREER: 2019 - 2026",
+    "full_name": "Bernard Martinus Scholtz",
+    "born": "October 03, 1990, Keetmanshoop, Namibia",
+    "age": "35y 220d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Slow Left arm Orthodox",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Bernard Scholtz Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "68",
+        "Inns": "67",
+        "Balls": "3533",
+        "Runs": "2017",
+        "Wkts": "101",
+        "BBI": "5/22",
+        "BBM": "5/22",
+        "Ave": "19.97",
+        "Econ": "3.42",
+        "SR": "34.9",
+        "4w": "4",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "81",
+        "Inns": "79",
+        "Balls": "1636",
+        "Runs": "1728",
+        "Wkts": "81",
+        "BBI": "4/12",
+        "BBM": "4/12",
+        "Ave": "21.33",
+        "Econ": "6.33",
+        "SR": "20.1",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "102",
+        "Inns": "143",
+        "Balls": "13396",
+        "Runs": "7796",
+        "Wkts": "235",
+        "BBI": "8/33",
+        "BBM": "13/182",
+        "Ave": "33.17",
+        "Econ": "3.49",
+        "SR": "57.0",
+        "4w": "9",
+        "5w": "15",
+        "10w": "2"
+      },
+      {
+        "Format": "List A",
+        "Mat": "184",
+        "Inns": "176",
+        "Balls": "8223",
+        "Runs": "5386",
+        "Wkts": "214",
+        "BBI": "5/22",
+        "BBM": "5/22",
+        "Ave": "25.16",
+        "Econ": "3.92",
+        "SR": "38.4",
+        "4w": "7",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "163",
+        "Inns": "154",
+        "Balls": "3119",
+        "Runs": "3317",
+        "Wkts": "164",
+        "BBI": "4/11",
+        "BBM": "4/11",
+        "Ave": "20.22",
+        "Econ": "6.38",
+        "SR": "19.0",
+        "4w": "5",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "68",
+        "Inns": "45",
+        "NO": "19",
+        "Runs": "322",
+        "HS": "31*",
+        "Ave": "12.38",
+        "BF": "495",
+        "SR": "65.05",
+        "100s": "0",
+        "50s": "0",
+        "4s": "24",
+        "6s": "4",
+        "Ct": "6",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "81",
+        "Inns": "24",
+        "NO": "16",
+        "Runs": "83",
+        "HS": "9",
+        "Ave": "10.37",
+        "BF": "95",
+        "SR": "87.36",
+        "100s": "0",
+        "50s": "0",
+        "4s": "7",
+        "6s": "0",
+        "Ct": "18",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "102",
+        "Inns": "170",
+        "NO": "54",
+        "Runs": "1363",
+        "HS": "63",
+        "Ave": "11.75",
+        "BF": "3712",
+        "SR": "36.71",
+        "100s": "0",
+        "50s": "3",
+        "4s": "175",
+        "6s": "4",
+        "Ct": "23",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "184",
+        "Inns": "112",
+        "NO": "41",
+        "Runs": "702",
+        "HS": "31*",
+        "Ave": "9.88",
+        "BF": "1184",
+        "SR": "59.29",
+        "100s": "0",
+        "50s": "0",
+        "4s": "48",
+        "6s": "10",
+        "Ct": "18",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "163",
+        "Inns": "53",
+        "NO": "32",
+        "Runs": "196",
+        "HS": "25*",
+        "Ave": "9.33",
+        "BF": "223",
+        "SR": "87.89",
+        "100s": "0",
+        "50s": "0",
+        "4s": "11",
+        "6s": "3",
+        "Ct": "28",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {},
+  "records": {
+    "heading": "Records of Bernard Scholtz",
+    "records": [
+      {
+        "rank": "9th\nMost ducks in a series (3)\nOne-Day Internationals",
+        "record": "Most ducks in a series (3)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284050.html"
+      },
+      {
+        "rank": "2nd\nMost wickets in a series (45)\nOne-Day Internationals",
+        "record": "Most wickets in a series (45)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283967.html"
+      },
+      {
+        "rank": "8th\nBest economy rate in an innings (0.56)\nOne-Day Internationals",
+        "record": "Best economy rate in an innings (0.56)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283293.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Bernard Scholtz",
+    "matches": [
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "5*",
+        "Bowl": "0/28",
+        "Date": "17-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3818",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-2nd-t20i-1529146/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "7*",
+        "Bowl": "0/35",
+        "Date": "12-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4950",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-96th-match-1529144/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Oman",
+        "Bat": "1",
+        "Bowl": "1/49",
+        "Date": "10-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4949",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-oman-95th-match-1529143/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Scotland",
+        "Bat": "--",
+        "Bowl": "--",
+        "Date": "06-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4947",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-93rd-match-1529141/full-scorecard"
+      },
+      {
+        "Match": "Namibia vs Oman",
+        "Bat": "1*",
+        "Bowl": "0/44",
+        "Date": "04-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4946",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-oman-92nd-match-1529140/full-scorecard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/soumya-sarkar-436677",
+  "scraped_at": "2026-05-11T12:09:25.850167Z",
+  "player_info": {
+    "name": "Soumya Sarkar",
+    "career_span": "INTL CAREER: 2014 - 2026",
+    "full_name": "Soumya Sarkar",
+    "born": "February 25, 1993, Satkhira",
+    "age": "33y 75d",
+    "batting_style": "Left hand Bat",
+    "bowling_style": "Right arm Medium fast",
+    "playing_role": "Batting Allrounder",
+    "height": "5ft 10in"
+  },
+  "career_stats": {
+    "heading": "Soumya Sarkar Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "16",
+        "Inns": "30",
+        "NO": "0",
+        "Runs": "831",
+        "HS": "149",
+        "Ave": "27.70",
+        "BF": "1442",
+        "SR": "57.62",
+        "100s": "1",
+        "50s": "4",
+        "4s": "109",
+        "6s": "9",
+        "Ct": "23",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "81",
+        "Inns": "76",
+        "NO": "4",
+        "Runs": "2364",
+        "HS": "169",
+        "Ave": "32.83",
+        "BF": "2500",
+        "SR": "94.56",
+        "100s": "3",
+        "50s": "14",
+        "4s": "270",
+        "6s": "58",
+        "Ct": "43",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "87",
+        "Inns": "86",
+        "NO": "4",
+        "Runs": "1462",
+        "HS": "68",
+        "Ave": "17.82",
+        "BF": "1197",
+        "SR": "122.13",
+        "100s": "0",
+        "50s": "5",
+        "4s": "145",
+        "6s": "55",
+        "Ct": "47",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "98",
+        "Inns": "171",
+        "NO": "9",
+        "Runs": "5456",
+        "HS": "186",
+        "Ave": "33.67",
+        "BF": "8721",
+        "SR": "62.56",
+        "100s": "6",
+        "50s": "35",
+        "4s": "713",
+        "6s": "82",
+        "Ct": "74",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "221",
+        "Inns": "209",
+        "NO": "12",
+        "Runs": "6089",
+        "HS": "208*",
+        "Ave": "30.90",
+        "BF": "6914",
+        "SR": "88.06",
+        "100s": "9",
+        "50s": "31",
+        "4s": "650",
+        "6s": "165",
+        "Ct": "111",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "255",
+        "Inns": "249",
+        "NO": "19",
+        "Runs": "4640",
+        "HS": "88*",
+        "Ave": "20.17",
+        "BF": "3856",
+        "SR": "120.33",
+        "100s": "0",
+        "50s": "23",
+        "4s": "453",
+        "6s": "183",
+        "Ct": "125",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "16",
+        "Inns": "12",
+        "Balls": "508",
+        "Runs": "336",
+        "Wkts": "4",
+        "BBI": "2/68",
+        "BBM": "2/68",
+        "Ave": "84.00",
+        "Econ": "3.96",
+        "SR": "127.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "81",
+        "Inns": "28",
+        "Balls": "582",
+        "Runs": "594",
+        "Wkts": "17",
+        "BBI": "3/18",
+        "BBM": "3/18",
+        "Ave": "34.94",
+        "Econ": "6.12",
+        "SR": "34.2",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "87",
+        "Inns": "28",
+        "Balls": "288",
+        "Runs": "451",
+        "Wkts": "12",
+        "BBI": "2/19",
+        "BBM": "2/19",
+        "Ave": "37.58",
+        "Econ": "9.39",
+        "SR": "24.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "98",
+        "Inns": "118",
+        "Balls": "4552",
+        "Runs": "2505",
+        "Wkts": "72",
+        "BBI": "5/34",
+        "BBM": "6/54",
+        "Ave": "34.79",
+        "Econ": "3.30",
+        "SR": "63.2",
+        "4w": "3",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "221",
+        "Inns": "134",
+        "Balls": "3559",
+        "Runs": "3372",
+        "Wkts": "110",
+        "BBI": "4/32",
+        "BBM": "4/32",
+        "Ave": "30.65",
+        "Econ": "5.68",
+        "SR": "32.3",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "255",
+        "Inns": "91",
+        "Balls": "1108",
+        "Runs": "1733",
+        "Wkts": "45",
+        "BBI": "2/12",
+        "BBM": "2/12",
+        "Ave": "38.51",
+        "Econ": "9.38",
+        "SR": "24.6",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Soumya Sarkar T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "BPL",
+        "Teams": "9 Teams",
+        "Mat": "110",
+        "Inns": "107",
+        "NO": "12",
+        "Runs": "1800",
+        "HS": "88*",
+        "Ave": "18.94",
+        "BF": "1550",
+        "SR": "116.12",
+        "100s": "0",
+        "50s": "8",
+        "4s": "183",
+        "6s": "65",
+        "Ct": "44",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "BPL",
+        "Teams": "9 Teams",
+        "Mat": "110",
+        "Inns": "38",
+        "Balls": "529",
+        "Runs": "820",
+        "Wkts": "25",
+        "BBI": "2/12",
+        "BBM": "2/12",
+        "Ave": "32.80",
+        "Econ": "9.30",
+        "SR": "21.1",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Soumya Sarkar",
+    "records": [
+      {
+        "rank": "9th\nMost runs in a match on the losing side (169)\nOne-Day Internationals",
+        "record": "Most runs in a match on the losing side (169)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284237.html"
+      },
+      {
+        "rank": "10th\nMost fours in an innings (22)\nOne-Day Internationals",
+        "record": "Most fours in an innings (22)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284017.html"
+      },
+      {
+        "rank": "3rd\nMost catches in an innings (4)\nOne-Day Internationals",
+        "record": "Most catches in an innings (4)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283642.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Soumya Sarkar",
+    "matches": [
+      {
+        "Match": "Abahani Ltd vs Brothers",
+        "Bat": "2",
+        "Bowl": "2/27",
+        "Date": "10-May-2026",
+        "Ground": "Atlapur",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/abahani-limited-vs-brothers-union-13th-match-1535008/full-scorecard"
+      },
+      {
+        "Match": "Abahani Ltd vs City Club",
+        "Bat": "14",
+        "Bowl": "1/13",
+        "Date": "07-May-2026",
+        "Ground": "Dhaka",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/abahani-limited-vs-city-club-7th-match-1535002/full-scorecard"
+      },
+      {
+        "Match": "Abahani Ltd vs Leopards",
+        "Bat": "0",
+        "Bowl": "0/17",
+        "Date": "04-May-2026",
+        "Ground": "Dhaka",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/abahani-limited-vs-dhaka-leopards-1st-match-1534996/full-scorecard"
+      },
+      {
+        "Match": "Bangladesh vs New Zealand",
+        "Bat": "18",
+        "Bowl": "--",
+        "Date": "23-Apr-2026",
+        "Ground": "Chattogram",
+        "Format": "ODI # 4953",
+        "scorecard_url": "https://www.espncricinfo.com/series/new-zealand-in-bangladesh-2026-1528267/bangladesh-vs-new-zealand-3rd-odi-1528274/full-scorecard"
+      },
+      {
+        "Match": "Bangladesh vs New Zealand",
+        "Bat": "8",
+        "Bowl": "1/27",
+        "Date": "20-Apr-2026",
+        "Ground": "Mirpur",
+        "Format": "ODI # 4952",
+        "scorecard_url": "https://www.espncricinfo.com/series/new-zealand-in-bangladesh-2026-1528267/bangladesh-vs-new-zealand-2nd-odi-1528273/full-scorecard"
+      }
+    ]
+  }
+}

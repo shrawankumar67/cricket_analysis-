@@ -1,0 +1,336 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/mark-watt-659081",
+  "scraped_at": "2026-05-11T08:58:06.402714Z",
+  "player_info": {
+    "name": "Mark Watt",
+    "career_span": "INTL CAREER: 2015 - 2026",
+    "full_name": "Mark Robert James Watt",
+    "born": "July 29, 1996, Eastern General Hospital, Edinburgh",
+    "age": "29y 286d",
+    "batting_style": "Left hand Bat",
+    "bowling_style": "Slow Left arm Orthodox",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Mark Watt Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "85",
+        "Inns": "83",
+        "Balls": "4390",
+        "Runs": "3084",
+        "Wkts": "114",
+        "BBI": "5/33",
+        "BBM": "5/33",
+        "Ave": "27.05",
+        "Econ": "4.21",
+        "SR": "38.5",
+        "4w": "3",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "83",
+        "Inns": "80",
+        "Balls": "1747",
+        "Runs": "2067",
+        "Wkts": "94",
+        "BBI": "5/27",
+        "BBM": "5/27",
+        "Ave": "21.98",
+        "Econ": "7.09",
+        "SR": "18.5",
+        "4w": "2",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "12",
+        "Inns": "19",
+        "Balls": "2238",
+        "Runs": "1137",
+        "Wkts": "32",
+        "BBI": "5/83",
+        "BBM": "9/157",
+        "Ave": "35.53",
+        "Econ": "3.04",
+        "SR": "69.9",
+        "4w": "1",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "116",
+        "Inns": "111",
+        "Balls": "5799",
+        "Runs": "4307",
+        "Wkts": "135",
+        "BBI": "5/33",
+        "BBM": "5/33",
+        "Ave": "31.90",
+        "Econ": "4.45",
+        "SR": "42.9",
+        "4w": "3",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "123",
+        "Inns": "120",
+        "Balls": "2568",
+        "Runs": "3252",
+        "Wkts": "119",
+        "BBI": "5/27",
+        "BBM": "5/27",
+        "Ave": "27.32",
+        "Econ": "7.59",
+        "SR": "21.5",
+        "4w": "3",
+        "5w": "1",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "85",
+        "Inns": "57",
+        "NO": "20",
+        "Runs": "760",
+        "HS": "60",
+        "Ave": "20.54",
+        "BF": "944",
+        "SR": "80.50",
+        "100s": "0",
+        "50s": "1",
+        "4s": "57",
+        "6s": "18",
+        "Ct": "29",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "83",
+        "Inns": "41",
+        "NO": "12",
+        "Runs": "321",
+        "HS": "31*",
+        "Ave": "11.06",
+        "BF": "283",
+        "SR": "113.42",
+        "100s": "0",
+        "50s": "0",
+        "4s": "28",
+        "6s": "7",
+        "Ct": "18",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "12",
+        "Inns": "13",
+        "NO": "3",
+        "Runs": "257",
+        "HS": "81*",
+        "Ave": "25.70",
+        "BF": "467",
+        "SR": "55.03",
+        "100s": "0",
+        "50s": "2",
+        "4s": "31",
+        "6s": "3",
+        "Ct": "4",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "116",
+        "Inns": "75",
+        "NO": "22",
+        "Runs": "938",
+        "HS": "60",
+        "Ave": "17.69",
+        "BF": "1162",
+        "SR": "80.72",
+        "100s": "0",
+        "50s": "1",
+        "4s": "66",
+        "6s": "25",
+        "Ct": "37",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "123",
+        "Inns": "55",
+        "NO": "16",
+        "Runs": "395",
+        "HS": "31*",
+        "Ave": "10.12",
+        "BF": "360",
+        "SR": "109.72",
+        "100s": "0",
+        "50s": "0",
+        "4s": "33",
+        "6s": "10",
+        "Ct": "25",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Mark Watt T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "2 Teams",
+        "Mat": "5",
+        "Inns": "5",
+        "Balls": "78",
+        "Runs": "124",
+        "Wkts": "1",
+        "BBI": "1/15",
+        "BBM": "1/15",
+        "Ave": "124.00",
+        "Econ": "9.53",
+        "SR": "78.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "33",
+        "Inns": "33",
+        "Balls": "727",
+        "Runs": "1049",
+        "Wkts": "23",
+        "BBI": "4/19",
+        "BBM": "4/19",
+        "Ave": "45.60",
+        "Econ": "8.65",
+        "SR": "31.6",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "2 Teams",
+        "Mat": "5",
+        "Inns": "3",
+        "NO": "0",
+        "Runs": "22",
+        "HS": "12",
+        "Ave": "7.33",
+        "BF": "27",
+        "SR": "81.48",
+        "100s": "0",
+        "50s": "0",
+        "4s": "1",
+        "6s": "1",
+        "Ct": "0",
+        "St": "0"
+      },
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "33",
+        "Inns": "10",
+        "NO": "3",
+        "Runs": "61",
+        "HS": "17*",
+        "Ave": "8.71",
+        "BF": "59",
+        "SR": "103.38",
+        "100s": "0",
+        "50s": "0",
+        "4s": "5",
+        "6s": "2",
+        "Ct": "6",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Mark Watt",
+    "records": [
+      {
+        "rank": "9th\nMost ducks in a series (3)\nOne-Day Internationals",
+        "record": "Most ducks in a series (3)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284050.html"
+      },
+      {
+        "rank": "5th\nMost catches in a series (13)\nOne-Day Internationals",
+        "record": "Most catches in a series (13)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283630.html"
+      },
+      {
+        "rank": "9th\nMost wickets taken lbw (16)\nTwenty20 Internationals",
+        "record": "Most wickets taken lbw (16)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283680.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Mark Watt",
+    "matches": [
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "--",
+        "Bowl": "1/23",
+        "Date": "18-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3819",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-3rd-t20i-1529147/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "--",
+        "Bowl": "2/24",
+        "Date": "15-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3817",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-1st-t20i-1529145/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "27*",
+        "Bowl": "2/21",
+        "Date": "12-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4950",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-96th-match-1529144/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Oman",
+        "Bat": "0",
+        "Bowl": "0/33",
+        "Date": "08-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4948",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/oman-vs-scotland-94th-match-1529142/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "--",
+        "Bowl": "2/25",
+        "Date": "06-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4947",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-93rd-match-1529141/full-scorecard"
+      }
+    ]
+  }
+}

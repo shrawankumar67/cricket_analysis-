@@ -1,0 +1,287 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/luke-jongwe-541224",
+  "scraped_at": "2026-05-11T13:05:17.538298Z",
+  "player_info": {
+    "name": "Luke Jongwe",
+    "career_span": "INTL CAREER: 2014 - 2024",
+    "full_name": "Luke Mafuwa Jongwe",
+    "born": "February 06, 1995, Harare",
+    "age": "31y 94d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Fast medium",
+    "playing_role": "Allrounder"
+  },
+  "career_stats": {
+    "heading": "Luke Jongwe Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "1",
+        "Inns": "2",
+        "NO": "0",
+        "Runs": "56",
+        "HS": "37",
+        "Ave": "28.00",
+        "BF": "94",
+        "SR": "59.57",
+        "100s": "0",
+        "50s": "0",
+        "4s": "10",
+        "6s": "0",
+        "Ct": "0",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "43",
+        "Inns": "36",
+        "NO": "5",
+        "Runs": "430",
+        "HS": "46",
+        "Ave": "13.87",
+        "BF": "513",
+        "SR": "83.82",
+        "100s": "0",
+        "50s": "0",
+        "4s": "42",
+        "6s": "7",
+        "Ct": "12",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "65",
+        "Inns": "48",
+        "NO": "15",
+        "Runs": "509",
+        "HS": "35",
+        "Ave": "15.42",
+        "BF": "419",
+        "SR": "121.47",
+        "100s": "0",
+        "50s": "0",
+        "4s": "45",
+        "6s": "15",
+        "Ct": "13",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "69",
+        "Inns": "105",
+        "NO": "10",
+        "Runs": "2735",
+        "HS": "132*",
+        "Ave": "28.78",
+        "BF": "4921",
+        "SR": "55.57",
+        "100s": "2",
+        "50s": "18",
+        "4s": "264",
+        "6s": "56",
+        "Ct": "35",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "109",
+        "Inns": "92",
+        "NO": "15",
+        "Runs": "1720",
+        "HS": "63*",
+        "Ave": "22.33",
+        "BF": "2130",
+        "SR": "80.75",
+        "100s": "0",
+        "50s": "9",
+        "4s": "126",
+        "6s": "30",
+        "Ct": "32",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "105",
+        "Inns": "84",
+        "NO": "22",
+        "Runs": "1188",
+        "HS": "60",
+        "Ave": "19.16",
+        "BF": "1021",
+        "SR": "116.35",
+        "100s": "0",
+        "50s": "1",
+        "4s": "93",
+        "6s": "36",
+        "Ct": "23",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "1",
+        "Inns": "1",
+        "Balls": "102",
+        "Runs": "68",
+        "Wkts": "1",
+        "BBI": "1/68",
+        "BBM": "1/68",
+        "Ave": "68.00",
+        "Econ": "4.00",
+        "SR": "102.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "43",
+        "Inns": "39",
+        "Balls": "1415",
+        "Runs": "1339",
+        "Wkts": "40",
+        "BBI": "5/6",
+        "BBM": "5/6",
+        "Ave": "33.47",
+        "Econ": "5.67",
+        "SR": "35.3",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "65",
+        "Inns": "57",
+        "Balls": "1020",
+        "Runs": "1469",
+        "Wkts": "66",
+        "BBI": "4/18",
+        "BBM": "4/18",
+        "Ave": "22.25",
+        "Econ": "8.64",
+        "SR": "15.4",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "69",
+        "Inns": "107",
+        "Balls": "7715",
+        "Runs": "4160",
+        "Wkts": "147",
+        "BBI": "5/32",
+        "BBM": "7/90",
+        "Ave": "28.29",
+        "Econ": "3.23",
+        "SR": "52.4",
+        "4w": "5",
+        "5w": "3",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "109",
+        "Inns": "97",
+        "Balls": "3440",
+        "Runs": "3326",
+        "Wkts": "97",
+        "BBI": "5/6",
+        "BBM": "5/6",
+        "Ave": "34.28",
+        "Econ": "5.80",
+        "SR": "35.4",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "105",
+        "Inns": "94",
+        "Balls": "1592",
+        "Runs": "2362",
+        "Wkts": "87",
+        "BBI": "4/18",
+        "BBM": "4/18",
+        "Ave": "27.14",
+        "Econ": "8.90",
+        "SR": "18.2",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {},
+  "records": {
+    "heading": "Records of Luke Jongwe",
+    "records": [
+      {
+        "rank": "2nd\nOutstanding bowling analyses in an innings (5/6)\nOne-Day Internationals",
+        "record": "Outstanding bowling analyses in an innings (5/6)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283953.html"
+      },
+      {
+        "rank": "Opening the batting and bowling in the same match\nOne-Day Internationals",
+        "record": "Opening the batting and bowling in the same match",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/287364.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Luke Jongwe",
+    "matches": [
+      {
+        "Match": "Tuskers vs Rhinos",
+        "Bat": "61*",
+        "Bowl": "1/44",
+        "Date": "24-Mar-2026",
+        "Ground": "Bulawayo",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/pro50-championship-2025-26-1508731/mid-west-rhinos-vs-matabeleland-tuskers-18th-match-1521519/full-scorecard"
+      },
+      {
+        "Match": "Tuskers vs Rhinos",
+        "Bat": "--",
+        "Bowl": "0/20",
+        "Date": "19-Mar-2026",
+        "Ground": "Bulawayo",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/logan-cup-2025-26-1508730/mid-west-rhinos-vs-matabeleland-tuskers-18th-match-1521509/full-scorecard"
+      },
+      {
+        "Match": "Tuskers vs Eagles",
+        "Bat": "8",
+        "Bowl": "1/18",
+        "Date": "13-Mar-2026",
+        "Ground": "Bulawayo",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/pro50-championship-2025-26-1508731/matabeleland-tuskers-vs-mashonaland-eagles-16th-match-1521517/full-scorecard"
+      },
+      {
+        "Match": "Tuskers vs Eagles",
+        "Bat": "0 & 57",
+        "Bowl": "1/60",
+        "Date": "08-Mar-2026",
+        "Ground": "Bulawayo",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/logan-cup-2025-26-1508730/matabeleland-tuskers-vs-mashonaland-eagles-16th-match-1521507/full-scorecard"
+      },
+      {
+        "Match": "Tuskers vs Mountaineers",
+        "Bat": "2",
+        "Bowl": "--",
+        "Date": "02-Mar-2026",
+        "Ground": "Bulawayo",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/pro50-championship-2025-26-1508731/mountaineers-vs-matabeleland-tuskers-13th-match-1521514/full-scorecard"
+      }
+    ]
+  }
+}

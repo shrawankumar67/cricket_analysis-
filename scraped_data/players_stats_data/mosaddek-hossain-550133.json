@@ -1,0 +1,335 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/mosaddek-hossain-550133",
+  "scraped_at": "2026-05-11T13:07:46.536918Z",
+  "player_info": {
+    "name": "Mosaddek Hossain",
+    "career_span": "INTL CAREER: 2016 - 2022",
+    "full_name": "Mosaddek Hossain Saikat",
+    "born": "December 10, 1995, Mymensingh",
+    "age": "30y 152d",
+    "nicknames": "Saikat",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Offbreak",
+    "playing_role": "Allrounder"
+  },
+  "career_stats": {
+    "heading": "Mosaddek Hossain Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "4",
+        "Inns": "8",
+        "NO": "2",
+        "Runs": "173",
+        "HS": "75",
+        "Ave": "28.83",
+        "BF": "375",
+        "SR": "46.13",
+        "100s": "0",
+        "50s": "1",
+        "4s": "13",
+        "6s": "4",
+        "Ct": "2",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "43",
+        "Inns": "35",
+        "NO": "10",
+        "Runs": "634",
+        "HS": "52*",
+        "Ave": "25.36",
+        "BF": "766",
+        "SR": "82.76",
+        "100s": "0",
+        "50s": "3",
+        "4s": "58",
+        "6s": "13",
+        "Ct": "18",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "33",
+        "Inns": "31",
+        "NO": "10",
+        "Runs": "389",
+        "HS": "48*",
+        "Ave": "18.52",
+        "BF": "341",
+        "SR": "114.07",
+        "100s": "0",
+        "50s": "0",
+        "4s": "26",
+        "6s": "11",
+        "Ct": "13",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "50",
+        "Inns": "80",
+        "NO": "8",
+        "Runs": "3429",
+        "HS": "282",
+        "Ave": "47.62",
+        "BF": "5307",
+        "SR": "64.61",
+        "100s": "11",
+        "50s": "14",
+        "4s": "317",
+        "6s": "103",
+        "Ct": "37",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "204",
+        "Inns": "179",
+        "NO": "49",
+        "Runs": "5538",
+        "HS": "133",
+        "Ave": "42.60",
+        "BF": "6039",
+        "SR": "91.70",
+        "100s": "5",
+        "50s": "38",
+        "4s": "408",
+        "6s": "188",
+        "Ct": "83",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "167",
+        "Inns": "144",
+        "NO": "40",
+        "Runs": "2320",
+        "HS": "64*",
+        "Ave": "22.30",
+        "BF": "2017",
+        "SR": "115.02",
+        "100s": "0",
+        "50s": "5",
+        "4s": "179",
+        "6s": "75",
+        "Ct": "63",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "4",
+        "Inns": "6",
+        "Balls": "162",
+        "Runs": "87",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "3.22",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "43",
+        "Inns": "41",
+        "Balls": "1130",
+        "Runs": "969",
+        "Wkts": "17",
+        "BBI": "3/13",
+        "BBM": "3/13",
+        "Ave": "57.00",
+        "Econ": "5.14",
+        "SR": "66.4",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "33",
+        "Inns": "26",
+        "Balls": "331",
+        "Runs": "398",
+        "Wkts": "18",
+        "BBI": "5/20",
+        "BBM": "5/20",
+        "Ave": "22.11",
+        "Econ": "7.21",
+        "SR": "18.3",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "50",
+        "Inns": "65",
+        "Balls": "3124",
+        "Runs": "1689",
+        "Wkts": "33",
+        "BBI": "4/33",
+        "BBM": "7/98",
+        "Ave": "51.18",
+        "Econ": "3.24",
+        "SR": "94.6",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "204",
+        "Inns": "171",
+        "Balls": "6170",
+        "Runs": "4695",
+        "Wkts": "147",
+        "BBI": "5/43",
+        "BBM": "5/43",
+        "Ave": "31.93",
+        "Econ": "4.56",
+        "SR": "41.9",
+        "4w": "4",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "167",
+        "Inns": "122",
+        "Balls": "1721",
+        "Runs": "2111",
+        "Wkts": "78",
+        "BBI": "5/20",
+        "BBM": "5/20",
+        "Ave": "27.06",
+        "Econ": "7.35",
+        "SR": "22.0",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Mosaddek Hossain T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "BPL",
+        "Teams": "6 Teams",
+        "Mat": "95",
+        "Inns": "80",
+        "NO": "23",
+        "Runs": "1323",
+        "HS": "60*",
+        "Ave": "23.21",
+        "BF": "1194",
+        "SR": "110.80",
+        "100s": "0",
+        "50s": "2",
+        "4s": "112",
+        "6s": "39",
+        "Ct": "28",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "BPL",
+        "Teams": "6 Teams",
+        "Mat": "95",
+        "Inns": "61",
+        "Balls": "857",
+        "Runs": "1137",
+        "Wkts": "33",
+        "BBI": "2/9",
+        "BBM": "2/9",
+        "Ave": "34.45",
+        "Econ": "7.96",
+        "SR": "25.9",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Mosaddek Hossain",
+    "records": [
+      {
+        "rank": "10th\nWorst career bowling average (57)\nOne-Day Internationals",
+        "record": "Worst career bowling average (57)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283880.html"
+      },
+      {
+        "rank": "1st\nOutstanding bowling analyses in an innings (1/0)\nTwenty20 Internationals",
+        "record": "Outstanding bowling analyses in an innings (1/0)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283952.html"
+      },
+      {
+        "rank": "7th\nHighest partnership for the seventh wicket (82)\nTwenty20 Internationals",
+        "record": "Highest partnership for the seventh wicket (82)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283565.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Mosaddek Hossain",
+    "matches": [
+      {
+        "Match": "Abahani Ltd vs Brothers",
+        "Bat": "62*",
+        "Bowl": "--",
+        "Date": "10-May-2026",
+        "Ground": "Atlapur",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/abahani-limited-vs-brothers-union-13th-match-1535008/full-scorecard"
+      },
+      {
+        "Match": "Abahani Ltd vs City Club",
+        "Bat": "101*",
+        "Bowl": "3/47",
+        "Date": "07-May-2026",
+        "Ground": "Dhaka",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/abahani-limited-vs-city-club-7th-match-1535002/full-scorecard"
+      },
+      {
+        "Match": "Abahani Ltd vs Leopards",
+        "Bat": "17",
+        "Bowl": "1/25",
+        "Date": "04-May-2026",
+        "Ground": "Dhaka",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/dhaka-premier-division-cricket-league-2026-1534991/abahani-limited-vs-dhaka-leopards-1st-match-1534996/full-scorecard"
+      },
+      {
+        "Match": "Cent Z (BD) vs East Z (BD)",
+        "Bat": "9 & 22",
+        "Bowl": "1/34",
+        "Date": "21-Apr-2026",
+        "Ground": "Sylhet",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/bangladesh-cricket-league-2026-1533065/central-zone-bangladesh-vs-east-zone-bangladesh-2nd-match-1533068/full-scorecard"
+      },
+      {
+        "Match": "Cent Z (BD) vs North Z (BD)",
+        "Bat": "0*",
+        "Bowl": "0/39",
+        "Date": "03-Mar-2026",
+        "Ground": "Mirpur",
+        "Format": "List A",
+        "scorecard_url": "https://www.espncricinfo.com/series/bangladesh-cricket-league-one-day-2025-26-1525578/north-zone-bangladesh-vs-central-zone-bangladesh-final-1525586/full-scorecard"
+      }
+    ]
+  }
+}

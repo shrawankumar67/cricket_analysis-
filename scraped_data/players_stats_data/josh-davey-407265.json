@@ -1,0 +1,297 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/josh-davey-407265",
+  "scraped_at": "2026-05-11T13:16:40.548947Z",
+  "player_info": {
+    "name": "Josh Davey",
+    "career_span": "INTL CAREER: 2010 - 2025",
+    "full_name": "Joshua Henry Davey",
+    "born": "August 03, 1990, Aberdeen",
+    "age": "35y 281d",
+    "nicknames": "Wavey",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Medium fast",
+    "playing_role": "Bowler",
+    "education": "Culford School"
+  },
+  "career_stats": {
+    "heading": "Josh Davey Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "33",
+        "Inns": "31",
+        "Balls": "1361",
+        "Runs": "1111",
+        "Wkts": "50",
+        "BBI": "6/28",
+        "BBM": "6/28",
+        "Ave": "22.22",
+        "Econ": "4.89",
+        "SR": "27.2",
+        "4w": "1",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "31",
+        "Inns": "30",
+        "Balls": "653",
+        "Runs": "887",
+        "Wkts": "37",
+        "BBI": "4/18",
+        "BBM": "4/18",
+        "Ave": "23.97",
+        "Econ": "8.15",
+        "SR": "17.6",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "85",
+        "Inns": "141",
+        "Balls": "10826",
+        "Runs": "5364",
+        "Wkts": "219",
+        "BBI": "5/21",
+        "BBM": "8/51",
+        "Ave": "24.49",
+        "Econ": "2.97",
+        "SR": "49.4",
+        "4w": "8",
+        "5w": "4",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "102",
+        "Inns": "92",
+        "Balls": "3822",
+        "Runs": "3345",
+        "Wkts": "129",
+        "BBI": "6/28",
+        "BBM": "6/28",
+        "Ave": "25.93",
+        "Econ": "5.25",
+        "SR": "29.6",
+        "4w": "3",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "97",
+        "Inns": "87",
+        "Balls": "1729",
+        "Runs": "2526",
+        "Wkts": "116",
+        "BBI": "4/18",
+        "BBM": "4/18",
+        "Ave": "21.77",
+        "Econ": "8.76",
+        "SR": "14.9",
+        "4w": "4",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "33",
+        "Inns": "29",
+        "NO": "6",
+        "Runs": "498",
+        "HS": "64",
+        "Ave": "21.65",
+        "BF": "745",
+        "SR": "66.84",
+        "100s": "0",
+        "50s": "2",
+        "4s": "45",
+        "6s": "2",
+        "Ct": "10",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "31",
+        "Inns": "16",
+        "NO": "8",
+        "Runs": "115",
+        "HS": "24",
+        "Ave": "14.37",
+        "BF": "88",
+        "SR": "130.68",
+        "100s": "0",
+        "50s": "0",
+        "4s": "7",
+        "6s": "4",
+        "Ct": "15",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "85",
+        "Inns": "123",
+        "NO": "28",
+        "Runs": "1908",
+        "HS": "75*",
+        "Ave": "20.08",
+        "BF": "4182",
+        "SR": "45.62",
+        "100s": "0",
+        "50s": "6",
+        "4s": "251",
+        "6s": "12",
+        "Ct": "24",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "102",
+        "Inns": "74",
+        "NO": "17",
+        "Runs": "1301",
+        "HS": "91",
+        "Ave": "22.82",
+        "BF": "1905",
+        "SR": "68.29",
+        "100s": "0",
+        "50s": "6",
+        "4s": "105",
+        "6s": "5",
+        "Ct": "27",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "97",
+        "Inns": "44",
+        "NO": "28",
+        "Runs": "342",
+        "HS": "24",
+        "Ave": "21.37",
+        "BF": "263",
+        "SR": "130.03",
+        "100s": "0",
+        "50s": "0",
+        "4s": "27",
+        "6s": "9",
+        "Ct": "42",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Josh Davey T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "64",
+        "Inns": "55",
+        "Balls": "1028",
+        "Runs": "1569",
+        "Wkts": "75",
+        "BBI": "4/34",
+        "BBM": "4/34",
+        "Ave": "20.92",
+        "Econ": "9.15",
+        "SR": "13.7",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "64",
+        "Inns": "28",
+        "NO": "20",
+        "Runs": "227",
+        "HS": "23*",
+        "Ave": "28.37",
+        "BF": "175",
+        "SR": "129.71",
+        "100s": "0",
+        "50s": "0",
+        "4s": "20",
+        "6s": "5",
+        "Ct": "25",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Josh Davey",
+    "records": [
+      {
+        "rank": "5th\nOutstanding bowling analyses in an innings (5/9)\nOne-Day Internationals",
+        "record": "Outstanding bowling analyses in an innings (5/9)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283953.html"
+      },
+      {
+        "rank": "A fifty and five wickets in an innings\nOne-Day Internationals",
+        "record": "A fifty and five wickets in an innings",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/282798.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Josh Davey",
+    "matches": [
+      {
+        "Match": "Leics vs Notts",
+        "Bat": "--",
+        "Bowl": "0/48",
+        "Date": "01-May-2026",
+        "Ground": "Leicester",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/county-championship-division-one-2026-1513323/leicestershire-vs-nottinghamshire-20th-match-1513345/full-scorecard"
+      },
+      {
+        "Match": "Leics vs Glamorgan",
+        "Bat": "15",
+        "Bowl": "1/79 & 1/12",
+        "Date": "24-Apr-2026",
+        "Ground": "Cardiff",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/county-championship-division-one-2026-1513323/glamorgan-vs-leicestershire-16th-match-1513341/full-scorecard"
+      },
+      {
+        "Match": "Somerset vs Yorkshire",
+        "Bat": "--",
+        "Bowl": "3/34",
+        "Date": "08-Sep-2025",
+        "Ground": "Taunton",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/county-championship-division-one-2025-1461819/somerset-vs-yorkshire-57th-match-1461880/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "1",
+        "Bowl": "0/9",
+        "Date": "04-Sep-2025",
+        "Ground": "King City (NW)",
+        "Format": "ODI # 4905",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-83rd-match-1498185/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Canada",
+        "Bat": "--",
+        "Bowl": "1/20",
+        "Date": "31-Aug-2025",
+        "Ground": "King City (NW)",
+        "Format": "ODI # 4901",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/canada-vs-scotland-81st-match-1498183/full-scorecard"
+      }
+    ]
+  }
+}

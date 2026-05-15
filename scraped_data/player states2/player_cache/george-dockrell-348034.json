@@ -1,0 +1,369 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/george-dockrell-348034",
+  "scraped_at": "2026-05-11T09:10:11.525043Z",
+  "player_info": {
+    "name": "George Dockrell",
+    "career_span": "INTL CAREER: 2010 - 2026",
+    "full_name": "George Henry Dockrell",
+    "born": "July 22, 1992, Dublin",
+    "age": "33y 293d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Slow Left arm Orthodox",
+    "playing_role": "Allrounder"
+  },
+  "career_stats": {
+    "heading": "George Dockrell Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "2",
+        "Inns": "4",
+        "NO": "0",
+        "Runs": "98",
+        "HS": "39",
+        "Ave": "24.50",
+        "BF": "257",
+        "SR": "38.13",
+        "100s": "0",
+        "50s": "0",
+        "4s": "14",
+        "6s": "0",
+        "Ct": "0",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "133",
+        "Inns": "94",
+        "NO": "29",
+        "Runs": "1459",
+        "HS": "91*",
+        "Ave": "22.44",
+        "BF": "1791",
+        "SR": "81.46",
+        "100s": "0",
+        "50s": "6",
+        "4s": "115",
+        "6s": "29",
+        "Ct": "49",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "157",
+        "Inns": "107",
+        "NO": "39",
+        "Runs": "1388",
+        "HS": "58*",
+        "Ave": "20.41",
+        "BF": "1042",
+        "SR": "133.20",
+        "100s": "0",
+        "50s": "2",
+        "4s": "102",
+        "6s": "54",
+        "Ct": "75",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "63",
+        "Inns": "80",
+        "NO": "22",
+        "Runs": "1128",
+        "HS": "92",
+        "Ave": "19.44",
+        "BF": "2654",
+        "SR": "42.50",
+        "100s": "0",
+        "50s": "4",
+        "4s": "149",
+        "6s": "6",
+        "Ct": "28",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "211",
+        "Inns": "147",
+        "NO": "52",
+        "Runs": "2876",
+        "HS": "101*",
+        "Ave": "30.27",
+        "BF": "3344",
+        "SR": "86.00",
+        "100s": "2",
+        "50s": "15",
+        "4s": "253",
+        "6s": "62",
+        "Ct": "93",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "255",
+        "Inns": "153",
+        "NO": "55",
+        "Runs": "2134",
+        "HS": "69*",
+        "Ave": "21.77",
+        "BF": "1545",
+        "SR": "138.12",
+        "100s": "0",
+        "50s": "5",
+        "4s": "166",
+        "6s": "89",
+        "Ct": "139",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "2",
+        "Inns": "3",
+        "Balls": "369",
+        "Runs": "233",
+        "Wkts": "3",
+        "BBI": "2/63",
+        "BBM": "2/121",
+        "Ave": "77.66",
+        "Econ": "3.78",
+        "SR": "123.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "133",
+        "Inns": "110",
+        "Balls": "4871",
+        "Runs": "3984",
+        "Wkts": "111",
+        "BBI": "4/24",
+        "BBM": "4/24",
+        "Ave": "35.89",
+        "Econ": "4.90",
+        "SR": "43.8",
+        "4w": "4",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "157",
+        "Inns": "100",
+        "Balls": "1730",
+        "Runs": "2012",
+        "Wkts": "91",
+        "BBI": "4/20",
+        "BBM": "4/20",
+        "Ave": "22.10",
+        "Econ": "6.97",
+        "SR": "19.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "63",
+        "Inns": "103",
+        "Balls": "11836",
+        "Runs": "5707",
+        "Wkts": "187",
+        "BBI": "6/27",
+        "BBM": "9/71",
+        "Ave": "30.51",
+        "Econ": "2.89",
+        "SR": "63.2",
+        "4w": "5",
+        "5w": "8",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "211",
+        "Inns": "171",
+        "Balls": "7415",
+        "Runs": "6065",
+        "Wkts": "180",
+        "BBI": "5/21",
+        "BBM": "5/21",
+        "Ave": "33.69",
+        "Econ": "4.90",
+        "SR": "41.1",
+        "4w": "6",
+        "5w": "3",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "255",
+        "Inns": "186",
+        "Balls": "3288",
+        "Runs": "3916",
+        "Wkts": "182",
+        "BBI": "4/20",
+        "BBM": "4/20",
+        "Ave": "21.51",
+        "Econ": "7.14",
+        "SR": "18.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "George Dockrell T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "19",
+        "Inns": "4",
+        "NO": "1",
+        "Runs": "48",
+        "HS": "45",
+        "Ave": "16.00",
+        "BF": "39",
+        "SR": "123.07",
+        "100s": "0",
+        "50s": "0",
+        "4s": "4",
+        "6s": "2",
+        "Ct": "10",
+        "St": "0"
+      },
+      {
+        "Tournament": "CLT20",
+        "Teams": "SOM",
+        "Mat": "3",
+        "Inns": "-",
+        "NO": "-",
+        "Runs": "-",
+        "HS": "-",
+        "Ave": "-",
+        "BF": "-",
+        "SR": "-",
+        "100s": "-",
+        "50s": "-",
+        "4s": "-",
+        "6s": "-",
+        "Ct": "1",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "19",
+        "Inns": "17",
+        "Balls": "302",
+        "Runs": "411",
+        "Wkts": "16",
+        "BBI": "2/17",
+        "BBM": "2/17",
+        "Ave": "25.68",
+        "Econ": "8.16",
+        "SR": "18.8",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Tournament": "CLT20",
+        "Teams": "SOM",
+        "Mat": "3",
+        "Inns": "2",
+        "Balls": "36",
+        "Runs": "60",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "10.00",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of George Dockrell",
+    "records": [
+      {
+        "rank": "1000 runs and 100 wickets\nOne-Day Internationals",
+        "record": "1000 runs and 100 wickets",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/282787.html"
+      },
+      {
+        "rank": "3rd\nMost matches in career (157)\nTwenty20 Internationals",
+        "record": "Most matches in career (157)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283684.html"
+      },
+      {
+        "rank": "10th\nHighest strike rate in an innings (388.88)\nTwenty20 Internationals",
+        "record": "Highest strike rate in an innings (388.88)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/284190.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of George Dockrell",
+    "matches": [
+      {
+        "Match": "Ireland vs Oman",
+        "Bat": "35*",
+        "Bowl": "1/6",
+        "Date": "14-Feb-2026",
+        "Ground": "Colombo (SSC)",
+        "Format": "T20I # 3708",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/ireland-vs-oman-22nd-match-group-b-1512740/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs Australia",
+        "Bat": "41",
+        "Bowl": "1/31",
+        "Date": "11-Feb-2026",
+        "Ground": "Colombo (RPS)",
+        "Format": "T20I # 3698",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/australia-vs-ireland-14th-match-group-b-1512732/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs Sri Lanka",
+        "Bat": "9",
+        "Bowl": "2/17",
+        "Date": "08-Feb-2026",
+        "Ground": "Colombo (RPS)",
+        "Format": "T20I # 3689",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/sri-lanka-vs-ireland-6th-match-group-b-1512724/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs U.A.E.",
+        "Bat": "0",
+        "Bowl": "2/12",
+        "Date": "31-Jan-2026",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20I # 3677",
+        "scorecard_url": "https://www.espncricinfo.com/series/ireland-in-united-arab-emirates-2025-26-1519123/united-arab-emirates-vs-ireland-2nd-t20i-1519140/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs U.A.E.",
+        "Bat": "22*",
+        "Bowl": "1/12",
+        "Date": "29-Jan-2026",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20I # 3674",
+        "scorecard_url": "https://www.espncricinfo.com/series/ireland-in-united-arab-emirates-2025-26-1519123/united-arab-emirates-vs-ireland-1st-t20i-1519139/full-scorecard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/bas-de-leede-1036191",
+  "scraped_at": "2026-05-11T08:59:55.225467Z",
+  "player_info": {
+    "name": "Bas de Leede",
+    "career_span": "INTL CAREER: 2018 - 2026",
+    "full_name": "Bas de Leede",
+    "born": "November 15, 1999",
+    "age": "26y 177d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Fast medium",
+    "playing_role": "Batting Allrounder"
+  },
+  "career_stats": {
+    "heading": "Bas de Leede Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "54",
+        "Inns": "50",
+        "NO": "5",
+        "Runs": "1239",
+        "HS": "123",
+        "Ave": "27.53",
+        "BF": "1789",
+        "SR": "69.25",
+        "100s": "1",
+        "50s": "6",
+        "4s": "90",
+        "6s": "24",
+        "Ct": "27",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "49",
+        "Inns": "44",
+        "NO": "12",
+        "Runs": "881",
+        "HS": "91*",
+        "Ave": "27.53",
+        "BF": "826",
+        "SR": "106.65",
+        "100s": "0",
+        "50s": "5",
+        "4s": "65",
+        "6s": "24",
+        "Ct": "23",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "18",
+        "Inns": "24",
+        "NO": "5",
+        "Runs": "604",
+        "HS": "103",
+        "Ave": "31.78",
+        "BF": "1101",
+        "SR": "54.85",
+        "100s": "1",
+        "50s": "4",
+        "4s": "71",
+        "6s": "3",
+        "Ct": "8",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "70",
+        "Inns": "66",
+        "NO": "7",
+        "Runs": "1541",
+        "HS": "123",
+        "Ave": "26.11",
+        "BF": "2248",
+        "SR": "68.54",
+        "100s": "1",
+        "50s": "7",
+        "4s": "116",
+        "6s": "27",
+        "Ct": "30",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "73",
+        "Inns": "63",
+        "NO": "16",
+        "Runs": "1284",
+        "HS": "91*",
+        "Ave": "27.31",
+        "BF": "1120",
+        "SR": "114.64",
+        "100s": "0",
+        "50s": "7",
+        "4s": "95",
+        "6s": "36",
+        "Ct": "33",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "54",
+        "Inns": "41",
+        "Balls": "1473",
+        "Runs": "1458",
+        "Wkts": "45",
+        "BBI": "5/52",
+        "BBM": "5/52",
+        "Ave": "32.40",
+        "Econ": "5.93",
+        "SR": "32.7",
+        "4w": "1",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "49",
+        "Inns": "38",
+        "Balls": "644",
+        "Runs": "855",
+        "Wkts": "44",
+        "BBI": "3/17",
+        "BBM": "3/17",
+        "Ave": "19.43",
+        "Econ": "7.96",
+        "SR": "14.6",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "18",
+        "Inns": "28",
+        "Balls": "1851",
+        "Runs": "1218",
+        "Wkts": "34",
+        "BBI": "4/76",
+        "BBM": "6/135",
+        "Ave": "35.82",
+        "Econ": "3.94",
+        "SR": "54.4",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "70",
+        "Inns": "53",
+        "Balls": "1957",
+        "Runs": "1930",
+        "Wkts": "58",
+        "BBI": "5/52",
+        "BBM": "5/52",
+        "Ave": "33.27",
+        "Econ": "5.91",
+        "SR": "33.7",
+        "4w": "1",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "73",
+        "Inns": "59",
+        "Balls": "924",
+        "Runs": "1299",
+        "Wkts": "58",
+        "BBI": "3/17",
+        "BBM": "3/17",
+        "Ave": "22.39",
+        "Econ": "8.43",
+        "SR": "15.9",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Bas de Leede T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "DUR",
+        "Mat": "16",
+        "Inns": "12",
+        "NO": "4",
+        "Runs": "200",
+        "HS": "58",
+        "Ave": "25.00",
+        "BF": "156",
+        "SR": "128.20",
+        "100s": "0",
+        "50s": "1",
+        "4s": "14",
+        "6s": "4",
+        "Ct": "9",
+        "St": "0"
+      },
+      {
+        "Tournament": "ILT20",
+        "Teams": "2 Teams",
+        "Mat": "2",
+        "Inns": "2",
+        "NO": "0",
+        "Runs": "16",
+        "HS": "14",
+        "Ave": "8.00",
+        "BF": "18",
+        "SR": "88.88",
+        "100s": "0",
+        "50s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Ct": "0",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "DUR",
+        "Mat": "16",
+        "Inns": "15",
+        "Balls": "210",
+        "Runs": "365",
+        "Wkts": "10",
+        "BBI": "2/24",
+        "BBM": "2/24",
+        "Ave": "36.50",
+        "Econ": "10.42",
+        "SR": "21.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Tournament": "ILT20",
+        "Teams": "2 Teams",
+        "Mat": "2",
+        "Inns": "1",
+        "Balls": "6",
+        "Runs": "22",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "22.00",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Bas de Leede",
+    "records": [
+      {
+        "rank": "5th\nWorst economy rate in an innings (13)\nOne-Day Internationals",
+        "record": "Worst economy rate in an innings (13)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283840.html"
+      },
+      {
+        "rank": "1st\nMost runs conceded in an innings (115)\nOne-Day Internationals",
+        "record": "Most runs conceded in an innings (115)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/102992.html"
+      },
+      {
+        "rank": "A fifty and five wickets in an innings\nOne-Day Internationals",
+        "record": "A fifty and five wickets in an innings",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/282798.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Bas de Leede",
+    "matches": [
+      {
+        "Match": "Netherlands vs India",
+        "Bat": "33",
+        "Bowl": "0/28",
+        "Date": "18-Feb-2026",
+        "Ground": "Ahmedabad",
+        "Format": "T20I # 3723",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/india-vs-netherlands-36th-match-group-a-1512754/full-scorecard"
+      },
+      {
+        "Match": "Netherlands vs U.S.A.",
+        "Bat": "23",
+        "Bowl": "3/37",
+        "Date": "13-Feb-2026",
+        "Ground": "Chennai",
+        "Format": "T20I # 3707",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/netherlands-vs-united-states-of-america-21st-match-group-a-1512739/full-scorecard"
+      },
+      {
+        "Match": "Netherlands vs Namibia",
+        "Bat": "72*",
+        "Bowl": "2/20",
+        "Date": "10-Feb-2026",
+        "Ground": "Delhi",
+        "Format": "T20I # 3693",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/namibia-vs-netherlands-10th-match-group-a-1512728/full-scorecard"
+      },
+      {
+        "Match": "Netherlands vs Pakistan",
+        "Bat": "30",
+        "Bowl": "0/13",
+        "Date": "07-Feb-2026",
+        "Ground": "Colombo (SSC)",
+        "Format": "T20I # 3684",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/netherlands-vs-pakistan-1st-match-group-a-1512719/full-scorecard"
+      },
+      {
+        "Match": "Netherlands vs Australia",
+        "Bat": "--",
+        "Bowl": "--",
+        "Date": "05-Feb-2026",
+        "Ground": "Colombo (RPS)",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-warm-up-matches-2025-26-1521126/australia-vs-netherlands-warm-up-1521147/full-scorecard"
+      }
+    ]
+  }
+}

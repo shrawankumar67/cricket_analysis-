@@ -1,0 +1,366 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/zahoor-khan-384525",
+  "scraped_at": "2026-05-11T08:57:27.621383Z",
+  "player_info": {
+    "name": "Zahoor Khan",
+    "career_span": "INTL CAREER: 2017 - 2024",
+    "full_name": "Zahoor Khan",
+    "born": "May 25, 1989, Faisalabad, Punjab",
+    "age": "36y 351d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Medium fast",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Zahoor Khan Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "62",
+        "Inns": "62",
+        "Balls": "2880",
+        "Runs": "2405",
+        "Wkts": "93",
+        "BBI": "6/34",
+        "BBM": "6/34",
+        "Ave": "25.86",
+        "Econ": "5.01",
+        "SR": "30.9",
+        "4w": "2",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "57",
+        "Inns": "57",
+        "Balls": "1239",
+        "Runs": "1406",
+        "Wkts": "72",
+        "BBI": "4/16",
+        "BBM": "4/16",
+        "Ave": "19.52",
+        "Econ": "6.80",
+        "SR": "17.2",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "30",
+        "Inns": "55",
+        "Balls": "5541",
+        "Runs": "3030",
+        "Wkts": "113",
+        "BBI": "7/86",
+        "BBM": "12/117",
+        "Ave": "26.81",
+        "Econ": "3.28",
+        "SR": "49.0",
+        "4w": "4",
+        "5w": "6",
+        "10w": "1"
+      },
+      {
+        "Format": "List A",
+        "Mat": "80",
+        "Inns": "80",
+        "Balls": "3674",
+        "Runs": "3133",
+        "Wkts": "115",
+        "BBI": "6/34",
+        "BBM": "6/34",
+        "Ave": "27.24",
+        "Econ": "5.11",
+        "SR": "31.9",
+        "4w": "3",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "92",
+        "Inns": "92",
+        "Balls": "1905",
+        "Runs": "2375",
+        "Wkts": "106",
+        "BBI": "4/16",
+        "BBM": "4/16",
+        "Ave": "22.40",
+        "Econ": "7.48",
+        "SR": "17.9",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "62",
+        "Inns": "40",
+        "NO": "17",
+        "Runs": "152",
+        "HS": "23",
+        "Ave": "6.60",
+        "BF": "269",
+        "SR": "56.50",
+        "100s": "0",
+        "50s": "0",
+        "4s": "11",
+        "6s": "4",
+        "Ct": "14",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "57",
+        "Inns": "9",
+        "NO": "5",
+        "Runs": "11",
+        "HS": "6",
+        "Ave": "2.75",
+        "BF": "23",
+        "SR": "47.82",
+        "100s": "0",
+        "50s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Ct": "8",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "30",
+        "Inns": "38",
+        "NO": "15",
+        "Runs": "73",
+        "HS": "10*",
+        "Ave": "3.17",
+        "BF": "260",
+        "SR": "28.07",
+        "100s": "0",
+        "50s": "0",
+        "4s": "6",
+        "6s": "0",
+        "Ct": "5",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "80",
+        "Inns": "48",
+        "NO": "18",
+        "Runs": "168",
+        "HS": "23",
+        "Ave": "5.60",
+        "BF": "313",
+        "SR": "53.67",
+        "100s": "0",
+        "50s": "0",
+        "4s": "14",
+        "6s": "4",
+        "Ct": "17",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "92",
+        "Inns": "15",
+        "NO": "10",
+        "Runs": "15",
+        "HS": "6",
+        "Ave": "3.00",
+        "BF": "29",
+        "SR": "51.72",
+        "100s": "0",
+        "50s": "0",
+        "4s": "1",
+        "6s": "0",
+        "Ct": "14",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Zahoor Khan T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "MIE",
+        "Mat": "26",
+        "Inns": "26",
+        "Balls": "486",
+        "Runs": "696",
+        "Wkts": "22",
+        "BBI": "3/16",
+        "BBM": "3/16",
+        "Ave": "31.63",
+        "Econ": "8.59",
+        "SR": "22.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Tournament": "LPL",
+        "Teams": "2 Teams",
+        "Mat": "10",
+        "Inns": "10",
+        "Balls": "210",
+        "Runs": "300",
+        "Wkts": "14",
+        "BBI": "3/34",
+        "BBM": "3/34",
+        "Ave": "21.42",
+        "Econ": "8.57",
+        "SR": "15.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Tournament": "PSL",
+        "Teams": "QG",
+        "Mat": "1",
+        "Inns": "1",
+        "Balls": "6",
+        "Runs": "23",
+        "Wkts": "0",
+        "BBI": "-",
+        "BBM": "-",
+        "Ave": "-",
+        "Econ": "23.00",
+        "SR": "-",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "ILT20",
+        "Teams": "MIE",
+        "Mat": "26",
+        "Inns": "3",
+        "NO": "3",
+        "Runs": "3",
+        "HS": "2*",
+        "Ave": "-",
+        "BF": "3",
+        "SR": "100.00",
+        "100s": "0",
+        "50s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Ct": "1",
+        "St": "0"
+      },
+      {
+        "Tournament": "LPL",
+        "Teams": "2 Teams",
+        "Mat": "10",
+        "Inns": "2",
+        "NO": "1",
+        "Runs": "1",
+        "HS": "1*",
+        "Ave": "1.00",
+        "BF": "3",
+        "SR": "33.33",
+        "100s": "0",
+        "50s": "0",
+        "4s": "0",
+        "6s": "0",
+        "Ct": "4",
+        "St": "0"
+      },
+      {
+        "Tournament": "PSL",
+        "Teams": "QG",
+        "Mat": "1",
+        "Inns": "-",
+        "NO": "-",
+        "Runs": "-",
+        "HS": "-",
+        "Ave": "-",
+        "BF": "-",
+        "SR": "-",
+        "100s": "-",
+        "50s": "-",
+        "4s": "-",
+        "6s": "-",
+        "Ct": "0",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Zahoor Khan",
+    "records": [
+      {
+        "rank": "1st\nBest figures in a innings when on the losing side (6)\nOne-Day Internationals",
+        "record": "Best figures in a innings when on the losing side (6)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283927.html"
+      },
+      {
+        "rank": "8th\nFastest to 50 wickets (25)\nOne-Day Internationals",
+        "record": "Fastest to 50 wickets (25)",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283529.html"
+      },
+      {
+        "rank": "2nd\nMost wickets taken hit wicket (1)\nTwenty20 Internationals",
+        "record": "Most wickets taken hit wicket (1)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283666.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Zahoor Khan",
+    "matches": [
+      {
+        "Match": "MI Emirates vs Vipers",
+        "Bowl": "0/51",
+        "Date": "30-Dec-2025",
+        "Ground": "Abu Dhabi",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/desert-vipers-vs-mi-emirates-qualifier-1-1501348/full-scorecard"
+      },
+      {
+        "Match": "MI Emirates vs DC",
+        "Bowl": "0/5",
+        "Date": "27-Dec-2025",
+        "Ground": "Abu Dhabi",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/dubai-capitals-vs-mi-emirates-29th-match-1501346/full-scorecard"
+      },
+      {
+        "Match": "MI Emirates vs Giants",
+        "Bowl": "1/40",
+        "Date": "23-Dec-2025",
+        "Ground": "Abu Dhabi",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/gulf-giants-vs-mi-emirates-26th-match-1501343/full-scorecard"
+      },
+      {
+        "Match": "MI Emirates vs Vipers",
+        "Bowl": "2/17",
+        "Date": "21-Dec-2025",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/desert-vipers-vs-mi-emirates-24th-match-1501341/full-scorecard"
+      },
+      {
+        "Match": "MI Emirates vs KnightRiders",
+        "Bowl": "3/16",
+        "Date": "20-Dec-2025",
+        "Ground": "Abu Dhabi",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/abu-dhabi-knight-riders-vs-mi-emirates-21st-match-1501338/full-scorecard"
+      }
+    ]
+  }
+}

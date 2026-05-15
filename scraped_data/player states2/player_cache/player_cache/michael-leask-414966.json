@@ -1,0 +1,295 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/michael-leask-414966",
+  "scraped_at": "2026-05-11T11:56:20.228349Z",
+  "player_info": {
+    "name": "Michael Leask",
+    "career_span": "INTL CAREER: 2013 - 2026",
+    "full_name": "Michael Alexander Leask",
+    "born": "October 29, 1990, Aberdeen",
+    "age": "35y 194d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Offbreak",
+    "playing_role": "Allrounder"
+  },
+  "career_stats": {
+    "heading": "Michael Leask Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "94",
+        "Inns": "73",
+        "NO": "14",
+        "Runs": "1564",
+        "HS": "107*",
+        "Ave": "26.50",
+        "BF": "1384",
+        "SR": "113.00",
+        "100s": "1",
+        "50s": "8",
+        "4s": "121",
+        "6s": "68",
+        "Ct": "38",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "80",
+        "Inns": "66",
+        "NO": "9",
+        "Runs": "901",
+        "HS": "58",
+        "Ave": "15.80",
+        "BF": "704",
+        "SR": "127.98",
+        "100s": "0",
+        "50s": "1",
+        "4s": "59",
+        "6s": "46",
+        "Ct": "32",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "2",
+        "Inns": "3",
+        "NO": "0",
+        "Runs": "95",
+        "HS": "58",
+        "Ave": "31.66",
+        "BF": "118",
+        "SR": "80.50",
+        "100s": "0",
+        "50s": "1",
+        "4s": "14",
+        "6s": "2",
+        "Ct": "4",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "120",
+        "Inns": "91",
+        "NO": "15",
+        "Runs": "1763",
+        "HS": "107*",
+        "Ave": "23.19",
+        "BF": "1584",
+        "SR": "111.30",
+        "100s": "1",
+        "50s": "8",
+        "4s": "136",
+        "6s": "76",
+        "Ct": "43",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "98",
+        "Inns": "80",
+        "NO": "11",
+        "Runs": "1034",
+        "HS": "58",
+        "Ave": "14.98",
+        "BF": "803",
+        "SR": "128.76",
+        "100s": "0",
+        "50s": "1",
+        "4s": "69",
+        "6s": "54",
+        "Ct": "39",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "94",
+        "Inns": "82",
+        "Balls": "2814",
+        "Runs": "2345",
+        "Wkts": "73",
+        "BBI": "4/24",
+        "BBM": "4/24",
+        "Ave": "32.12",
+        "Econ": "5.00",
+        "SR": "38.5",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "80",
+        "Inns": "61",
+        "Balls": "999",
+        "Runs": "1255",
+        "Wkts": "59",
+        "BBI": "4/17",
+        "BBM": "4/17",
+        "Ave": "21.27",
+        "Econ": "7.53",
+        "SR": "16.9",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "2",
+        "Inns": "3",
+        "Balls": "129",
+        "Runs": "131",
+        "Wkts": "3",
+        "BBI": "2/40",
+        "BBM": "3/113",
+        "Ave": "43.66",
+        "Econ": "6.09",
+        "SR": "43.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "120",
+        "Inns": "101",
+        "Balls": "3404",
+        "Runs": "2916",
+        "Wkts": "87",
+        "BBI": "4/24",
+        "BBM": "4/24",
+        "Ave": "33.51",
+        "Econ": "5.13",
+        "SR": "39.1",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "98",
+        "Inns": "68",
+        "Balls": "1083",
+        "Runs": "1358",
+        "Wkts": "63",
+        "BBI": "4/17",
+        "BBM": "4/17",
+        "Ave": "21.55",
+        "Econ": "7.52",
+        "SR": "17.1",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Michael Leask T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "SOM",
+        "Mat": "9",
+        "Inns": "7",
+        "NO": "1",
+        "Runs": "52",
+        "HS": "13",
+        "Ave": "8.66",
+        "BF": "45",
+        "SR": "115.55",
+        "100s": "0",
+        "50s": "0",
+        "4s": "3",
+        "6s": "3",
+        "Ct": "2",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "SOM",
+        "Mat": "9",
+        "Inns": "2",
+        "Balls": "18",
+        "Runs": "23",
+        "Wkts": "1",
+        "BBI": "1/11",
+        "BBM": "1/11",
+        "Ave": "23.00",
+        "Econ": "7.66",
+        "SR": "18.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Michael Leask",
+    "records": [
+      {
+        "rank": "Opening the batting and bowling in the same match\nOne-Day Internationals",
+        "record": "Opening the batting and bowling in the same match",
+        "competition": "One-Day Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/287364.html"
+      },
+      {
+        "rank": "1st\nMost catches by a substitute in an innings (3)\nTwenty20 Internationals",
+        "record": "Most catches by a substitute in an innings (3)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283625.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Michael Leask",
+    "matches": [
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "--",
+        "Bowl": "0/32",
+        "Date": "18-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3819",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-3rd-t20i-1529147/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "4",
+        "Bowl": "0/23",
+        "Date": "17-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "T20I # 3818",
+        "scorecard_url": "https://www.espncricinfo.com/series/scotland-in-namibia-2026-1529136/namibia-vs-scotland-2nd-t20i-1529146/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "--",
+        "Bowl": "0/8",
+        "Date": "12-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4950",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-96th-match-1529144/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Oman",
+        "Bat": "17",
+        "Bowl": "2/18",
+        "Date": "08-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4948",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/oman-vs-scotland-94th-match-1529142/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "--",
+        "Bowl": "0/18",
+        "Date": "06-Apr-2026",
+        "Ground": "Windhoek",
+        "Format": "ODI # 4947",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-93rd-match-1529141/full-scorecard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/logan-van-beek-440522",
+  "scraped_at": "2026-05-11T13:11:23.621031Z",
+  "player_info": {
+    "name": "Logan van Beek",
+    "career_span": "INTL CAREER: 2014 - 2026",
+    "full_name": "Logan Verjus van Beek",
+    "born": "September 07, 1990, Christchurch, Canterbury",
+    "age": "35y 246d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Medium fast",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Logan van Beek Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "33",
+        "Inns": "33",
+        "Balls": "1713",
+        "Runs": "1612",
+        "Wkts": "46",
+        "BBI": "4/24",
+        "BBM": "4/24",
+        "Ave": "35.04",
+        "Econ": "5.64",
+        "SR": "37.2",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "35",
+        "Inns": "33",
+        "Balls": "648",
+        "Runs": "841",
+        "Wkts": "43",
+        "BBI": "4/27",
+        "BBM": "4/27",
+        "Ave": "19.55",
+        "Econ": "7.78",
+        "SR": "15.0",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "107",
+        "Inns": "192",
+        "Balls": "16999",
+        "Runs": "9608",
+        "Wkts": "303",
+        "BBI": "6/46",
+        "BBM": "11/153",
+        "Ave": "31.70",
+        "Econ": "3.39",
+        "SR": "56.1",
+        "4w": "15",
+        "5w": "10",
+        "10w": "2"
+      },
+      {
+        "Format": "List A",
+        "Mat": "151",
+        "Inns": "147",
+        "Balls": "6626",
+        "Runs": "6311",
+        "Wkts": "194",
+        "BBI": "6/18",
+        "BBM": "6/18",
+        "Ave": "32.53",
+        "Econ": "5.71",
+        "SR": "34.1",
+        "4w": "7",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "197",
+        "Inns": "189",
+        "Balls": "3705",
+        "Runs": "5273",
+        "Wkts": "214",
+        "BBI": "4/15",
+        "BBM": "4/15",
+        "Ave": "24.64",
+        "Econ": "8.53",
+        "SR": "17.3",
+        "4w": "3",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "33",
+        "Inns": "32",
+        "NO": "10",
+        "Runs": "477",
+        "HS": "59",
+        "Ave": "21.68",
+        "BF": "596",
+        "SR": "80.03",
+        "100s": "0",
+        "50s": "1",
+        "4s": "31",
+        "6s": "12",
+        "Ct": "17",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "35",
+        "Inns": "23",
+        "NO": "8",
+        "Runs": "108",
+        "HS": "23",
+        "Ave": "7.20",
+        "BF": "134",
+        "SR": "80.59",
+        "100s": "0",
+        "50s": "0",
+        "4s": "4",
+        "6s": "1",
+        "Ct": "17",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "107",
+        "Inns": "156",
+        "NO": "35",
+        "Runs": "2989",
+        "HS": "111*",
+        "Ave": "24.70",
+        "BF": "5707",
+        "SR": "52.37",
+        "100s": "2",
+        "50s": "13",
+        "4s": "358",
+        "6s": "41",
+        "Ct": "63",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "151",
+        "Inns": "118",
+        "NO": "28",
+        "Runs": "1738",
+        "HS": "136",
+        "Ave": "19.31",
+        "BF": "2023",
+        "SR": "85.91",
+        "100s": "1",
+        "50s": "5",
+        "4s": "117",
+        "6s": "50",
+        "Ct": "80",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "197",
+        "Inns": "119",
+        "NO": "44",
+        "Runs": "1119",
+        "HS": "61*",
+        "Ave": "14.92",
+        "BF": "900",
+        "SR": "124.33",
+        "100s": "0",
+        "50s": "2",
+        "4s": "80",
+        "6s": "39",
+        "Ct": "96",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Logan van Beek T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "37",
+        "Inns": "37",
+        "Balls": "704",
+        "Runs": "1069",
+        "Wkts": "47",
+        "BBI": "4/17",
+        "BBM": "4/17",
+        "Ave": "22.74",
+        "Econ": "9.11",
+        "SR": "14.9",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "2 Teams",
+        "Mat": "37",
+        "Inns": "18",
+        "NO": "7",
+        "Runs": "199",
+        "HS": "42",
+        "Ave": "18.09",
+        "BF": "182",
+        "SR": "109.34",
+        "100s": "0",
+        "50s": "0",
+        "4s": "9",
+        "6s": "9",
+        "Ct": "17",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {},
+  "recent_matches": {
+    "heading": "Recent Matches of Logan van Beek",
+    "matches": [
+      {
+        "Match": "Yorkshire vs Warwickshire",
+        "Bat": "2 & 5",
+        "Bowl": "2/33 & 2/100",
+        "Date": "08-May-2026",
+        "Ground": "Birmingham",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/county-championship-division-one-2026-1513323/warwickshire-vs-yorkshire-22nd-match-1513347/full-scorecard"
+      },
+      {
+        "Match": "Yorkshire vs Somerset",
+        "Bat": "0 & 5",
+        "Bowl": "1/65 & 0/22",
+        "Date": "01-May-2026",
+        "Ground": "Taunton",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/county-championship-division-one-2026-1513323/somerset-vs-yorkshire-19th-match-1513344/full-scorecard"
+      },
+      {
+        "Match": "Yorkshire vs Sussex",
+        "Bat": "29",
+        "Bowl": "1/99 & 0/40",
+        "Date": "24-Apr-2026",
+        "Ground": "Leeds",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/county-championship-division-one-2026-1513323/yorkshire-vs-sussex-14th-match-1513339/full-scorecard"
+      },
+      {
+        "Match": "Yorkshire vs Hampshire",
+        "Bat": "6* & 12*",
+        "Bowl": "4/85",
+        "Date": "10-Apr-2026",
+        "Ground": "Leeds",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/county-championship-division-one-2026-1513323/yorkshire-vs-hampshire-8th-match-1513333/full-scorecard"
+      },
+      {
+        "Match": "Yorkshire vs Glamorgan",
+        "Bat": "6 & 5*",
+        "Bowl": "0/64 & 1/15",
+        "Date": "03-Apr-2026",
+        "Ground": "Cardiff",
+        "Format": "FC",
+        "scorecard_url": "https://www.espncricinfo.com/series/county-championship-division-one-2026-1513323/glamorgan-vs-yorkshire-3rd-match-1513328/full-scorecard"
+      }
+    ]
+  }
+}

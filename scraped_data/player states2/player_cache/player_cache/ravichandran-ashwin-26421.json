@@ -1,0 +1,369 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/ravichandran-ashwin-26421",
+  "scraped_at": "2026-05-11T12:02:20.116582Z",
+  "player_info": {
+    "name": "Ravichandran Ashwin",
+    "career_span": "INTL CAREER: 2010 - 2024",
+    "full_name": "Ravichandran Ashwin",
+    "born": "September 17, 1986, Madras (now Chennai), Tamil Nadu",
+    "age": "39y 236d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Right arm Offbreak",
+    "playing_role": "Bowling Allrounder"
+  },
+  "career_stats": {
+    "heading": "Ravichandran Ashwin Career Stats",
+    "section_1": [
+      {
+        "Format": "Tests",
+        "Mat": "106",
+        "Inns": "200",
+        "Balls": "27246",
+        "Runs": "12891",
+        "Wkts": "537",
+        "BBI": "7/59",
+        "BBM": "13/140",
+        "Ave": "24.00",
+        "Econ": "2.83",
+        "SR": "50.7",
+        "4w": "25",
+        "5w": "37",
+        "10w": "8"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "116",
+        "Inns": "114",
+        "Balls": "6303",
+        "Runs": "5180",
+        "Wkts": "156",
+        "BBI": "4/25",
+        "BBM": "4/25",
+        "Ave": "33.20",
+        "Econ": "4.93",
+        "SR": "40.4",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "65",
+        "Inns": "65",
+        "Balls": "1452",
+        "Runs": "1672",
+        "Wkts": "72",
+        "BBI": "4/8",
+        "BBM": "4/8",
+        "Ave": "23.22",
+        "Econ": "6.90",
+        "SR": "20.1",
+        "4w": "2",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "162",
+        "Inns": "292",
+        "Balls": "41782",
+        "Runs": "19446",
+        "Wkts": "779",
+        "BBI": "7/59",
+        "BBM": "13/140",
+        "Ave": "24.96",
+        "Econ": "2.79",
+        "SR": "53.6",
+        "4w": "33",
+        "5w": "56",
+        "10w": "12"
+      },
+      {
+        "Format": "List A",
+        "Mat": "176",
+        "Inns": "174",
+        "Balls": "9514",
+        "Runs": "7364",
+        "Wkts": "236",
+        "BBI": "4/25",
+        "BBM": "4/25",
+        "Ave": "31.20",
+        "Econ": "4.64",
+        "SR": "40.3",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "333",
+        "Inns": "329",
+        "Balls": "7200",
+        "Runs": "8543",
+        "Wkts": "317",
+        "BBI": "4/8",
+        "BBM": "4/8",
+        "Ave": "26.94",
+        "Econ": "7.11",
+        "SR": "22.7",
+        "4w": "4",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "Tests",
+        "Mat": "106",
+        "Inns": "151",
+        "NO": "15",
+        "Runs": "3503",
+        "HS": "124",
+        "Ave": "25.75",
+        "BF": "6423",
+        "SR": "54.53",
+        "100s": "6",
+        "50s": "14",
+        "4s": "399",
+        "6s": "23",
+        "Ct": "36",
+        "St": "0"
+      },
+      {
+        "Format": "ODIs",
+        "Mat": "116",
+        "Inns": "63",
+        "NO": "20",
+        "Runs": "707",
+        "HS": "65",
+        "Ave": "16.44",
+        "BF": "813",
+        "SR": "86.96",
+        "100s": "0",
+        "50s": "1",
+        "4s": "60",
+        "6s": "7",
+        "Ct": "31",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "65",
+        "Inns": "19",
+        "NO": "12",
+        "Runs": "184",
+        "HS": "31*",
+        "Ave": "26.28",
+        "BF": "160",
+        "SR": "114.99",
+        "100s": "0",
+        "50s": "0",
+        "4s": "17",
+        "6s": "4",
+        "Ct": "11",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "162",
+        "Inns": "228",
+        "NO": "32",
+        "Runs": "5415",
+        "HS": "124",
+        "Ave": "27.62",
+        "BF": "9889",
+        "SR": "54.75",
+        "100s": "8",
+        "50s": "25",
+        "4s": "661",
+        "6s": "29",
+        "Ct": "61",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "176",
+        "Inns": "103",
+        "NO": "27",
+        "Runs": "1346",
+        "HS": "79",
+        "Ave": "17.71",
+        "BF": "1740",
+        "SR": "77.35",
+        "100s": "0",
+        "50s": "4",
+        "4s": "104",
+        "6s": "13",
+        "Ct": "50",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "333",
+        "Inns": "139",
+        "NO": "54",
+        "Runs": "1233",
+        "HS": "50",
+        "Ave": "14.50",
+        "BF": "1031",
+        "SR": "119.59",
+        "100s": "0",
+        "50s": "1",
+        "4s": "103",
+        "6s": "39",
+        "Ct": "79",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Ravichandran Ashwin T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "IPL",
+        "Teams": "5 Teams",
+        "Mat": "221",
+        "Inns": "217",
+        "Balls": "4710",
+        "Runs": "5652",
+        "Wkts": "187",
+        "BBI": "4/34",
+        "BBM": "4/34",
+        "Ave": "30.22",
+        "Econ": "7.20",
+        "SR": "25.1",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Tournament": "CLT20",
+        "Teams": "CSK",
+        "Mat": "24",
+        "Inns": "24",
+        "Balls": "536",
+        "Runs": "665",
+        "Wkts": "30",
+        "BBI": "4/18",
+        "BBM": "4/18",
+        "Ave": "22.16",
+        "Econ": "7.44",
+        "SR": "17.8",
+        "4w": "1",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "IPL",
+        "Teams": "5 Teams",
+        "Mat": "221",
+        "Inns": "98",
+        "NO": "34",
+        "Runs": "833",
+        "HS": "50",
+        "Ave": "13.01",
+        "BF": "705",
+        "SR": "118.15",
+        "100s": "0",
+        "50s": "1",
+        "4s": "64",
+        "6s": "29",
+        "Ct": "52",
+        "St": "0"
+      },
+      {
+        "Tournament": "CLT20",
+        "Teams": "CSK",
+        "Mat": "24",
+        "Inns": "9",
+        "NO": "5",
+        "Runs": "98",
+        "HS": "46",
+        "Ave": "24.50",
+        "BF": "61",
+        "SR": "160.65",
+        "100s": "0",
+        "50s": "0",
+        "4s": "8",
+        "6s": "5",
+        "Ct": "7",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Ravichandran Ashwin",
+    "records": [
+      {
+        "rank": "1st\nMost player-of-the-series awards (11)\nTest matches",
+        "record": "Most player-of-the-series awards (11)",
+        "competition": "Test matches",
+        "url": "https://www.espncricinfo.com/ci/content/records/283469.html"
+      },
+      {
+        "rank": "8th\nMost wickets in career (537)\nTest matches",
+        "record": "Most wickets in career (537)",
+        "competition": "Test matches",
+        "url": "https://www.espncricinfo.com/ci/content/records/93276.html"
+      },
+      {
+        "rank": "2nd\nMost five-wickets-in-an-innings in a career (37)\nTest matches",
+        "record": "Most five-wickets-in-an-innings in a career (37)",
+        "competition": "Test matches",
+        "url": "https://www.espncricinfo.com/ci/content/records/283354.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Ravichandran Ashwin",
+    "matches": [
+      {
+        "Match": "Dindigul vs Tiruppur",
+        "Bat": "1",
+        "Bowl": "0/36",
+        "Date": "06-Jul-2025",
+        "Ground": "Dindigul",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/tamil-nadu-premier-league-2025-1489106/idream-tiruppur-tamizhans-vs-dindigul-dragons-final-1489138/full-scorecard"
+      },
+      {
+        "Match": "Dindigul vs Chepauk",
+        "Bat": "21",
+        "Bowl": "1/30",
+        "Date": "04-Jul-2025",
+        "Ground": "Dindigul",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/tamil-nadu-premier-league-2025-1489106/chepauk-super-gillies-vs-dindigul-dragons-qualifier-2-1489137/full-scorecard"
+      },
+      {
+        "Match": "Dindigul vs Trichy",
+        "Bat": "83",
+        "Bowl": "3/28",
+        "Date": "02-Jul-2025",
+        "Ground": "Dindigul",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/tamil-nadu-premier-league-2025-1489106/dindigul-dragons-vs-trichy-grand-cholas-eliminator-1489136/full-scorecard"
+      },
+      {
+        "Match": "Dindigul vs Trichy",
+        "Bat": "2",
+        "Bowl": "1/24",
+        "Date": "29-Jun-2025",
+        "Ground": "Dindigul",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/tamil-nadu-premier-league-2025-1489106/dindigul-dragons-vs-trichy-grand-cholas-28th-match-1489134/full-scorecard"
+      },
+      {
+        "Match": "Dindigul vs Nellai",
+        "Bat": "5",
+        "Bowl": "2/23",
+        "Date": "26-Jun-2025",
+        "Ground": "Tirunelveli",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/tamil-nadu-premier-league-2025-1489106/nellai-royal-kings-vs-dindigul-dragons-24th-match-1489130/full-scorecard"
+      }
+    ]
+  }
+}

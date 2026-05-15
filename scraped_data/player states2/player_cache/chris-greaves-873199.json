@@ -1,0 +1,205 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/chris-greaves-873199",
+  "scraped_at": "2026-05-11T09:19:30.335522Z",
+  "player_info": {
+    "name": "Chris Greaves",
+    "career_span": "INTL CAREER: 2021 - 2025",
+    "full_name": "Christopher Nicholas Greaves",
+    "born": "October 12, 1990",
+    "age": "35y 211d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Legbreak",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Chris Greaves Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "30",
+        "Inns": "22",
+        "Balls": "659",
+        "Runs": "600",
+        "Wkts": "28",
+        "BBI": "5/53",
+        "BBM": "5/53",
+        "Ave": "21.42",
+        "Econ": "5.46",
+        "SR": "23.5",
+        "4w": "1",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "35",
+        "Inns": "30",
+        "Balls": "480",
+        "Runs": "611",
+        "Wkts": "27",
+        "BBI": "3/26",
+        "BBM": "3/26",
+        "Ave": "22.62",
+        "Econ": "7.63",
+        "SR": "17.7",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "32",
+        "Inns": "23",
+        "Balls": "695",
+        "Runs": "649",
+        "Wkts": "28",
+        "BBI": "5/53",
+        "BBM": "5/53",
+        "Ave": "23.17",
+        "Econ": "5.60",
+        "SR": "24.8",
+        "4w": "1",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "35",
+        "Inns": "30",
+        "Balls": "480",
+        "Runs": "611",
+        "Wkts": "27",
+        "BBI": "3/26",
+        "BBM": "3/26",
+        "Ave": "22.62",
+        "Econ": "7.63",
+        "SR": "17.7",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "30",
+        "Inns": "23",
+        "NO": "6",
+        "Runs": "381",
+        "HS": "56*",
+        "Ave": "22.41",
+        "BF": "427",
+        "SR": "89.22",
+        "100s": "0",
+        "50s": "2",
+        "4s": "33",
+        "6s": "8",
+        "Ct": "11",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "35",
+        "Inns": "26",
+        "NO": "11",
+        "Runs": "290",
+        "HS": "45",
+        "Ave": "19.33",
+        "BF": "266",
+        "SR": "109.02",
+        "100s": "0",
+        "50s": "0",
+        "4s": "23",
+        "6s": "7",
+        "Ct": "13",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "32",
+        "Inns": "25",
+        "NO": "6",
+        "Runs": "386",
+        "HS": "56*",
+        "Ave": "20.31",
+        "BF": "436",
+        "SR": "88.53",
+        "100s": "0",
+        "50s": "2",
+        "4s": "33",
+        "6s": "8",
+        "Ct": "12",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "35",
+        "Inns": "26",
+        "NO": "11",
+        "Runs": "290",
+        "HS": "45",
+        "Ave": "19.33",
+        "BF": "266",
+        "SR": "109.02",
+        "100s": "0",
+        "50s": "0",
+        "4s": "23",
+        "6s": "7",
+        "Ct": "13",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {},
+  "records": {},
+  "recent_matches": {
+    "heading": "Recent Matches of Chris Greaves",
+    "matches": [
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "--",
+        "Bowl": "1/31",
+        "Date": "04-Feb-2026",
+        "Ground": "CoE 2, Bengaluru",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-warm-up-matches-2025-26-1521126/namibia-vs-scotland-warm-up-1521141/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Afghanistan",
+        "Bat": "6",
+        "Bowl": "0/35",
+        "Date": "02-Feb-2026",
+        "Ground": "CoE 1, Bengaluru",
+        "Format": "OTHERT20",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-warm-up-matches-2025-26-1521126/afghanistan-vs-scotland-warm-up-1521135/full-scorecard"
+      },
+      {
+        "Match": "BBZ vs Tigers",
+        "Bat": "--",
+        "Bowl": "3/16",
+        "Date": "13-Oct-2025",
+        "Ground": "Vancouver",
+        "Format": "OTHEROD",
+        "scorecard_url": "https://www.espncricinfo.com/series/canada-super-60-2025-26-1506162/montreal-royal-tigers-vs-brampton-blitz-final-1506219/full-scorecard"
+      },
+      {
+        "Match": "BBZ vs Tigers",
+        "Bat": "10*",
+        "Bowl": "3/24",
+        "Date": "12-Oct-2025",
+        "Ground": "Vancouver",
+        "Format": "OTHEROD",
+        "scorecard_url": "https://www.espncricinfo.com/series/canada-super-60-2025-26-1506162/brampton-blitz-vs-montreal-royal-tigers-13th-match-1506214/full-scorecard"
+      },
+      {
+        "Match": "Scotland vs Namibia",
+        "Bat": "2",
+        "Bowl": "3/24",
+        "Date": "04-Sep-2025",
+        "Ground": "King City (NW)",
+        "Format": "ODI # 4905",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525/namibia-vs-scotland-83rd-match-1498185/full-scorecard"
+      }
+    ]
+  }
+}

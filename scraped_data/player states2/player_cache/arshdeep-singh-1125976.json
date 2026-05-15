@@ -1,0 +1,295 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/arshdeep-singh-1125976",
+  "scraped_at": "2026-05-12T07:22:29.722987Z",
+  "player_info": {
+    "name": "Arshdeep Singh",
+    "career_span": "INTL CAREER: 2022 - 2026",
+    "full_name": "Arshdeep Singh",
+    "born": "February 05, 1999, Guna, Madhya Pradesh",
+    "age": "27y 96d",
+    "batting_style": "Left hand Bat",
+    "bowling_style": "Left arm Medium fast",
+    "playing_role": "Bowler"
+  },
+  "career_stats": {
+    "heading": "Arshdeep Singh Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "15",
+        "Inns": "14",
+        "Balls": "681",
+        "Runs": "611",
+        "Wkts": "25",
+        "BBI": "5/37",
+        "BBM": "5/37",
+        "Ave": "24.44",
+        "Econ": "5.38",
+        "SR": "27.2",
+        "4w": "1",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "84",
+        "Inns": "83",
+        "Balls": "1760",
+        "Runs": "2502",
+        "Wkts": "127",
+        "BBI": "5/51",
+        "BBM": "5/51",
+        "Ave": "19.70",
+        "Econ": "8.52",
+        "SR": "13.8",
+        "4w": "2",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "22",
+        "Inns": "38",
+        "Balls": "3860",
+        "Runs": "2056",
+        "Wkts": "67",
+        "BBI": "6/40",
+        "BBM": "9/90",
+        "Ave": "30.68",
+        "Econ": "3.19",
+        "SR": "57.6",
+        "4w": "1",
+        "5w": "2",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "45",
+        "Inns": "43",
+        "Balls": "2152",
+        "Runs": "1860",
+        "Wkts": "78",
+        "BBI": "5/34",
+        "BBM": "5/34",
+        "Ave": "23.84",
+        "Econ": "5.18",
+        "SR": "27.5",
+        "4w": "4",
+        "5w": "3",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "205",
+        "Inns": "203",
+        "Balls": "4329",
+        "Runs": "6246",
+        "Wkts": "269",
+        "BBI": "5/32",
+        "BBM": "5/32",
+        "Ave": "23.21",
+        "Econ": "8.65",
+        "SR": "16.0",
+        "4w": "5",
+        "5w": "2",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "15",
+        "Inns": "10",
+        "NO": "2",
+        "Runs": "56",
+        "HS": "18",
+        "Ave": "7.00",
+        "BF": "52",
+        "SR": "107.69",
+        "100s": "0",
+        "50s": "0",
+        "4s": "4",
+        "6s": "3",
+        "Ct": "3",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "84",
+        "Inns": "29",
+        "NO": "14",
+        "Runs": "89",
+        "HS": "12",
+        "Ave": "5.93",
+        "BF": "86",
+        "SR": "103.48",
+        "100s": "0",
+        "50s": "0",
+        "4s": "9",
+        "6s": "3",
+        "Ct": "19",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "22",
+        "Inns": "32",
+        "NO": "9",
+        "Runs": "262",
+        "HS": "36",
+        "Ave": "11.39",
+        "BF": "335",
+        "SR": "78.20",
+        "100s": "0",
+        "50s": "0",
+        "4s": "25",
+        "6s": "16",
+        "Ct": "8",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "45",
+        "Inns": "20",
+        "NO": "6",
+        "Runs": "141",
+        "HS": "49",
+        "Ave": "10.07",
+        "BF": "134",
+        "SR": "105.22",
+        "100s": "0",
+        "50s": "0",
+        "4s": "10",
+        "6s": "8",
+        "Ct": "10",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "205",
+        "Inns": "49",
+        "NO": "27",
+        "Runs": "162",
+        "HS": "23*",
+        "Ave": "7.36",
+        "BF": "160",
+        "SR": "101.25",
+        "100s": "0",
+        "50s": "0",
+        "4s": "16",
+        "6s": "5",
+        "Ct": "46",
+        "St": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Arshdeep Singh T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "IPL",
+        "Teams": "PBKS",
+        "Mat": "93",
+        "Inns": "92",
+        "Balls": "1966",
+        "Runs": "2987",
+        "Wkts": "110",
+        "BBI": "5/32",
+        "BBM": "5/32",
+        "Ave": "27.15",
+        "Econ": "9.11",
+        "SR": "17.8",
+        "4w": "2",
+        "5w": "1",
+        "10w": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "IPL",
+        "Teams": "PBKS",
+        "Mat": "93",
+        "Inns": "15",
+        "NO": "9",
+        "Runs": "32",
+        "HS": "10*",
+        "Ave": "5.33",
+        "BF": "47",
+        "SR": "68.08",
+        "100s": "0",
+        "50s": "0",
+        "4s": "4",
+        "6s": "0",
+        "Ct": "19",
+        "St": "0"
+      }
+    ]
+  },
+  "records": {
+    "heading": "Records of Arshdeep Singh",
+    "records": [
+      {
+        "rank": "4th\nMost wickets taken caught by a wicketkeeper (22)\nTwenty20 Internationals",
+        "record": "Most wickets taken caught by a wicketkeeper (22)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/283690.html"
+      },
+      {
+        "rank": "4th\nFastest to 100 wickets (64)\nTwenty20 Internationals",
+        "record": "Fastest to 100 wickets (64)",
+        "competition": "Twenty20 Internationals",
+        "url": "https://www.espncricinfo.com/ci/content/records/1286053.html"
+      }
+    ]
+  },
+  "recent_matches": {
+    "heading": "Recent Matches of Arshdeep Singh",
+    "matches": [
+      {
+        "Match": "PBKS vs DC",
+        "Bat": "--",
+        "Bowl": "2/21",
+        "Date": "11-May-2026",
+        "Ground": "Dharamsala",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/punjab-kings-vs-delhi-capitals-55th-match-1529298/full-scorecard"
+      },
+      {
+        "Match": "PBKS vs SRH",
+        "Bat": "--",
+        "Bowl": "1/43",
+        "Date": "06-May-2026",
+        "Ground": "Hyderabad",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/sunrisers-hyderabad-vs-punjab-kings-49th-match-1529292/full-scorecard"
+      },
+      {
+        "Match": "PBKS vs GT",
+        "Bat": "1*",
+        "Bowl": "2/24",
+        "Date": "03-May-2026",
+        "Ground": "Ahmedabad",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/gujarat-titans-vs-punjab-kings-46th-match-1529289/full-scorecard"
+      },
+      {
+        "Match": "PBKS vs RR",
+        "Bat": "--",
+        "Bowl": "1/68",
+        "Date": "28-Apr-2026",
+        "Ground": "New Chandigarh",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/punjab-kings-vs-rajasthan-royals-40th-match-1529283/full-scorecard"
+      },
+      {
+        "Match": "PBKS vs DC",
+        "Bat": "--",
+        "Bowl": "1/49",
+        "Date": "25-Apr-2026",
+        "Ground": "Delhi",
+        "Format": "T20",
+        "scorecard_url": "https://www.espncricinfo.com/series/ipl-2026-1510719/delhi-capitals-vs-punjab-kings-35th-match-1529278/full-scorecard"
+      }
+    ]
+  }
+}

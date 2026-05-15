@@ -1,0 +1,279 @@
+{
+  "source_url": "https://www.espncricinfo.com/cricketers/gareth-delany-1099379",
+  "scraped_at": "2026-05-11T11:53:49.330159Z",
+  "player_info": {
+    "name": "Gareth Delany",
+    "career_span": "INTL CAREER: 2019 - 2026",
+    "full_name": "Gareth James Delany",
+    "born": "April 28, 1997, Dublin",
+    "age": "29y 13d",
+    "batting_style": "Right hand Bat",
+    "bowling_style": "Legbreak Googly",
+    "playing_role": "Batting Allrounder"
+  },
+  "career_stats": {
+    "heading": "Gareth Delany Career Stats",
+    "section_1": [
+      {
+        "Format": "ODIs",
+        "Mat": "21",
+        "Inns": "18",
+        "NO": "5",
+        "Runs": "234",
+        "HS": "22",
+        "Ave": "18.00",
+        "BF": "246",
+        "SR": "95.12",
+        "100s": "0",
+        "50s": "0",
+        "4s": "20",
+        "6s": "6",
+        "Ct": "9",
+        "St": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "91",
+        "Inns": "77",
+        "NO": "16",
+        "Runs": "1245",
+        "HS": "89*",
+        "Ave": "20.40",
+        "BF": "930",
+        "SR": "133.87",
+        "100s": "0",
+        "50s": "4",
+        "4s": "97",
+        "6s": "58",
+        "Ct": "30",
+        "St": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "5",
+        "Inns": "6",
+        "NO": "0",
+        "Runs": "69",
+        "HS": "22",
+        "Ave": "11.50",
+        "BF": "119",
+        "SR": "57.98",
+        "100s": "0",
+        "50s": "0",
+        "4s": "9",
+        "6s": "1",
+        "Ct": "1",
+        "St": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "65",
+        "Inns": "58",
+        "NO": "7",
+        "Runs": "1305",
+        "HS": "104",
+        "Ave": "25.58",
+        "BF": "1508",
+        "SR": "86.53",
+        "100s": "1",
+        "50s": "8",
+        "4s": "96",
+        "6s": "55",
+        "Ct": "26",
+        "St": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "141",
+        "Inns": "125",
+        "NO": "20",
+        "Runs": "2453",
+        "HS": "89*",
+        "Ave": "23.36",
+        "BF": "1749",
+        "SR": "140.25",
+        "100s": "0",
+        "50s": "11",
+        "4s": "217",
+        "6s": "120",
+        "Ct": "45",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Format": "ODIs",
+        "Mat": "21",
+        "Inns": "13",
+        "Balls": "390",
+        "Runs": "410",
+        "Wkts": "7",
+        "BBI": "2/52",
+        "BBM": "2/52",
+        "Ave": "58.57",
+        "Econ": "6.30",
+        "SR": "55.7",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "T20Is",
+        "Mat": "91",
+        "Inns": "74",
+        "Balls": "1238",
+        "Runs": "1562",
+        "Wkts": "59",
+        "BBI": "3/16",
+        "BBM": "3/16",
+        "Ave": "26.47",
+        "Econ": "7.57",
+        "SR": "20.9",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "FC",
+        "Mat": "5",
+        "Inns": "5",
+        "Balls": "390",
+        "Runs": "193",
+        "Wkts": "5",
+        "BBI": "3/48",
+        "BBM": "4/106",
+        "Ave": "38.60",
+        "Econ": "2.96",
+        "SR": "78.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      },
+      {
+        "Format": "List A",
+        "Mat": "65",
+        "Inns": "49",
+        "Balls": "1620",
+        "Runs": "1606",
+        "Wkts": "41",
+        "BBI": "5/39",
+        "BBM": "5/39",
+        "Ave": "39.17",
+        "Econ": "5.94",
+        "SR": "39.5",
+        "4w": "0",
+        "5w": "1",
+        "10w": "0"
+      },
+      {
+        "Format": "T20s",
+        "Mat": "141",
+        "Inns": "110",
+        "Balls": "1796",
+        "Runs": "2280",
+        "Wkts": "92",
+        "BBI": "3/8",
+        "BBM": "3/8",
+        "Ave": "24.78",
+        "Econ": "7.61",
+        "SR": "19.5",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "t20_stats": {
+    "heading": "Gareth Delany T20 Stats",
+    "section_1": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "LEI",
+        "Mat": "9",
+        "Inns": "9",
+        "NO": "0",
+        "Runs": "193",
+        "HS": "68",
+        "Ave": "21.44",
+        "BF": "139",
+        "SR": "138.84",
+        "100s": "0",
+        "50s": "2",
+        "4s": "20",
+        "6s": "9",
+        "Ct": "1",
+        "St": "0"
+      }
+    ],
+    "section_2": [
+      {
+        "Tournament": "Vitality Blast",
+        "Teams": "LEI",
+        "Mat": "9",
+        "Inns": "8",
+        "Balls": "102",
+        "Runs": "148",
+        "Wkts": "6",
+        "BBI": "2/26",
+        "BBM": "2/26",
+        "Ave": "24.66",
+        "Econ": "8.70",
+        "SR": "17.0",
+        "4w": "0",
+        "5w": "0",
+        "10w": "0"
+      }
+    ]
+  },
+  "records": {},
+  "recent_matches": {
+    "heading": "Recent Matches of Gareth Delany",
+    "matches": [
+      {
+        "Match": "Ireland vs Oman",
+        "Bat": "56",
+        "Bowl": "0/13",
+        "Date": "14-Feb-2026",
+        "Ground": "Colombo (SSC)",
+        "Format": "T20I # 3708",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/ireland-vs-oman-22nd-match-group-b-1512740/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs Australia",
+        "Bat": "11",
+        "Bowl": "0/12",
+        "Date": "11-Feb-2026",
+        "Ground": "Colombo (RPS)",
+        "Format": "T20I # 3698",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/australia-vs-ireland-14th-match-group-b-1512732/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs Sri Lanka",
+        "Bat": "0",
+        "Bowl": "1/24",
+        "Date": "08-Feb-2026",
+        "Ground": "Colombo (RPS)",
+        "Format": "T20I # 3689",
+        "scorecard_url": "https://www.espncricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/sri-lanka-vs-ireland-6th-match-group-b-1512724/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs U.A.E.",
+        "Bat": "2",
+        "Bowl": "2/24",
+        "Date": "31-Jan-2026",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20I # 3677",
+        "scorecard_url": "https://www.espncricinfo.com/series/ireland-in-united-arab-emirates-2025-26-1519123/united-arab-emirates-vs-ireland-2nd-t20i-1519140/full-scorecard"
+      },
+      {
+        "Match": "Ireland vs U.A.E.",
+        "Bat": "8",
+        "Bowl": "3/26",
+        "Date": "29-Jan-2026",
+        "Ground": "Dubai (DICS)",
+        "Format": "T20I # 3674",
+        "scorecard_url": "https://www.espncricinfo.com/series/ireland-in-united-arab-emirates-2025-26-1519123/united-arab-emirates-vs-ireland-1st-t20i-1519139/full-scorecard"
+      }
+    ]
+  }
+}
